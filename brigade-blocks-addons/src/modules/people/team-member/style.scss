@@ -1,0 +1,170 @@
+// Team Member — photo, ink name, coral role, grey bio and tinted social
+// badges. Stacked (photo above), horizontal (photo beside) or overlay (name
+// over the photo).
+
+.wpbb-team {
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	font-family: var(--wpbb-font-family);
+
+	&.is-style-card {
+		border: 1px solid var(--wpbb-border);
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface);
+		transition: box-shadow var(--wpbb-duration) var(--wpbb-ease);
+
+		&:hover {
+			box-shadow: var(--wpbb-shadow-card);
+		}
+	}
+
+	&.is-style-tint {
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface-tint);
+	}
+
+	&.has-text-align-center {
+		text-align: center;
+	}
+}
+
+.wpbb-team__body {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: var(--wpbb-space-lg);
+}
+
+.wpbb-team__name {
+	margin: 0;
+	color: var(--wpbb-ink);
+	font-size: 20px;
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1.3;
+}
+
+.wpbb-team__role {
+	margin: 0;
+	color: var(--wpbb-brand-text);
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: 0.02em;
+}
+
+.wpbb-team__bio {
+	margin: 6px 0 0;
+	color: var(--wpbb-body-text);
+	font-size: var(--wpbb-small);
+	line-height: 1.6;
+}
+
+.wpbb-team__social {
+	margin-top: var(--wpbb-space-sm);
+}
+
+.wpbb-team.has-text-align-center .wpbb-team__social {
+	justify-content: center;
+}
+
+// Plain: no box, so the content sits against the photo.
+.wpbb-team.is-style-plain .wpbb-team__body {
+	padding: var(--wpbb-space-md) 0 0;
+}
+
+// Horizontal and overlay layouts.
+.wpbb-team.is-layout-horizontal {
+	flex-direction: row;
+	align-items: center;
+
+	.wpbb-team__body {
+		flex: 1;
+	}
+
+	@media (max-width: 599px) {
+		flex-direction: column;
+		align-items: stretch;
+	}
+}
+
+.wpbb-team.is-layout-overlay {
+	position: relative;
+	border: 0;
+
+	.wpbb-team__body {
+		position: absolute;
+		inset: auto 0 0;
+		padding-top: var(--wpbb-space-2xl);
+		background: linear-gradient(to top, rgb(35 36 57 / 92%) 65%, transparent);
+	}
+
+	.wpbb-team__name,
+	.wpbb-team__bio {
+		color: var(--wpbb-surface);
+	}
+
+	.wpbb-team__role {
+		color: var(--wpbb-accent-mint);
+	}
+}
+
+// Photo — every rule for it, in increasing specificity.
+.wpbb-team__media {
+	position: relative;
+	overflow: hidden;
+	background: var(--wpbb-surface-tint);
+
+	img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+}
+
+.wpbb-team.is-layout-overlay .wpbb-team__media {
+	min-height: 280px;
+}
+
+.wpbb-team.is-layout-horizontal .wpbb-team__media {
+	flex: 0 0 38%;
+	align-self: stretch;
+
+	@media (max-width: 599px) {
+		flex-basis: auto;
+	}
+}
+
+// Circle: a round portrait inside the card.
+.wpbb-team.is-shape-circle .wpbb-team__media {
+	width: 50%;
+	max-width: 180px;
+	margin: var(--wpbb-space-xl) var(--wpbb-space-xl) 0;
+	border-radius: var(--wpbb-radius-round);
+}
+
+.wpbb-team.is-shape-circle.has-text-align-center .wpbb-team__media {
+	margin-inline: auto;
+}
+
+.wpbb-team.is-shape-circle.is-style-plain .wpbb-team__media {
+	margin-top: 0;
+	margin-inline-start: 0;
+}
+
+.wpbb-team.is-shape-circle.is-style-plain.has-text-align-center
+.wpbb-team__media {
+	margin-inline: auto;
+}
+
+// Horizontal circle wins over the alignment rules above (higher specificity).
+.wpbb-team.is-layout-horizontal.is-shape-circle.is-shape-circle.is-shape-circle
+.wpbb-team__media {
+	flex-basis: 140px;
+	align-self: center;
+	margin: var(--wpbb-space-lg) 0 var(--wpbb-space-lg) var(--wpbb-space-lg);
+
+	@media (max-width: 599px) {
+		margin: var(--wpbb-space-lg) auto 0;
+	}
+}

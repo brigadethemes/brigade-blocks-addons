@@ -1,0 +1,380 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/posts",
+	"version": "1.0.0",
+	"title": "Posts",
+	"category": "brigade-blocks-addons",
+	"description": "Dynamic posts in a grid, list, masonry, carousel or slider — with AJAX load more and category filters. Works with any public post type.",
+	"keywords": [
+		"brigade",
+		"posts",
+		"blog",
+		"grid",
+		"list",
+		"carousel",
+		"slider",
+		"masonry",
+		"recent",
+		"related",
+		"query",
+		"post grid",
+		"post list",
+		"post carousel",
+		"post slider",
+		"recent posts",
+		"related posts"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"attributes": {
+		"source": {
+			"type": "string",
+			"enum": [
+				"query",
+				"recent",
+				"related"
+			],
+			"default": "query"
+		},
+		"postType": {
+			"type": "string",
+			"default": "post"
+		},
+		"perPage": {
+			"type": "integer",
+			"default": 6
+		},
+		"offset": {
+			"type": "integer",
+			"default": 0
+		},
+		"orderBy": {
+			"type": "string",
+			"default": "date"
+		},
+		"order": {
+			"type": "string",
+			"enum": [
+				"desc",
+				"asc"
+			],
+			"default": "desc"
+		},
+		"taxQuery": {
+			"type": "array",
+			"default": [],
+			"items": {
+				"type": "object"
+			}
+		},
+		"authors": {
+			"type": "array",
+			"default": [],
+			"items": {
+				"type": "integer"
+			}
+		},
+		"include": {
+			"type": "array",
+			"default": [],
+			"items": {
+				"type": "integer"
+			}
+		},
+		"exclude": {
+			"type": "array",
+			"default": [],
+			"items": {
+				"type": "integer"
+			}
+		},
+		"excludeCurrent": {
+			"type": "boolean",
+			"default": true
+		},
+		"layout": {
+			"type": "string",
+			"enum": [
+				"grid",
+				"list",
+				"masonry",
+				"carousel",
+				"slider"
+			],
+			"default": "grid"
+		},
+		"columns": {
+			"type": "integer",
+			"default": 3
+		},
+		"columnsTablet": {
+			"type": "integer",
+			"default": 2
+		},
+		"columnsMobile": {
+			"type": "integer",
+			"default": 1
+		},
+		"cardStyle": {
+			"type": "string",
+			"enum": [
+				"card",
+				"plain",
+				"overlay",
+				"compact"
+			],
+			"default": "card"
+		},
+		"imageSize": {
+			"type": "string",
+			"default": "medium_large"
+		},
+		"imageRatio": {
+			"type": "string",
+			"default": "3/2"
+		},
+		"showImage": {
+			"type": "boolean",
+			"default": true
+		},
+		"showTerms": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDate": {
+			"type": "boolean",
+			"default": true
+		},
+		"showAuthor": {
+			"type": "boolean",
+			"default": true
+		},
+		"showReadTime": {
+			"type": "boolean",
+			"default": false
+		},
+		"showExcerpt": {
+			"type": "boolean",
+			"default": true
+		},
+		"excerptLength": {
+			"type": "integer",
+			"default": 20
+		},
+		"showReadMore": {
+			"type": "boolean",
+			"default": true
+		},
+		"readMoreText": {
+			"type": "string",
+			"default": ""
+		},
+		"titleTag": {
+			"type": "string",
+			"default": "h3"
+		},
+		"pagination": {
+			"type": "string",
+			"enum": [
+				"none",
+				"load-more",
+				"infinite"
+			],
+			"default": "none"
+		},
+		"loadMoreText": {
+			"type": "string",
+			"default": ""
+		},
+		"filterTaxonomy": {
+			"type": "string",
+			"default": ""
+		},
+		"showArrows": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDots": {
+			"type": "boolean",
+			"default": true
+		},
+		"autoplay": {
+			"type": "boolean",
+			"default": false
+		},
+		"autoplayDelay": {
+			"type": "integer",
+			"default": 5000
+		},
+		"loop": {
+			"type": "boolean",
+			"default": true
+		},
+		"emptyMessage": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		],
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@container"
+				]
+			},
+			"elements": {
+				"card": {
+					"label": "Card",
+					"selector": ".wpbb-post",
+					"groups": [
+						"@box",
+						"margin"
+					],
+					"states": [
+						"hover"
+					],
+					"default": true
+				},
+				"media": {
+					"label": "Image",
+					"selector": ".wpbb-post__media",
+					"groups": [
+						"radius",
+						"dimensions",
+						"opacity"
+					],
+					"states": {
+						"hover": ".wpbb-post:hover &"
+					}
+				},
+				"body": {
+					"label": "Card content",
+					"selector": ".wpbb-post__body",
+					"groups": [
+						"background",
+						"padding"
+					]
+				},
+				"title": {
+					"label": "Title",
+					"selector": ".wpbb-post__title",
+					"groups": [
+						"@text"
+					],
+					"states": {
+						"hover": ".wpbb-post:hover &"
+					}
+				},
+				"meta": {
+					"label": "Meta (date, author)",
+					"selector": ".wpbb-post__meta",
+					"groups": [
+						"@text"
+					]
+				},
+				"excerpt": {
+					"label": "Excerpt",
+					"selector": ".wpbb-post__excerpt",
+					"groups": [
+						"@text"
+					]
+				},
+				"term": {
+					"label": "Category chips",
+					"selector": ".wpbb-post__term",
+					"groups": [
+						"@text",
+						"background",
+						"radius",
+						"padding",
+						"border"
+					],
+					"states": [
+						"hover"
+					]
+				},
+				"more": {
+					"label": "Read more",
+					"selector": ".wpbb-post__more",
+					"groups": [
+						"@text"
+					],
+					"states": {
+						"hover": ".wpbb-post:hover &"
+					}
+				},
+				"filter": {
+					"label": "Filter buttons",
+					"selector": ".wpbb-posts__filter-btn",
+					"groups": [
+						"@control"
+					],
+					"states": {
+						"hover": ":hover",
+						"focus": ":focus-visible",
+						"active": ".is-active"
+					}
+				},
+				"loadMore": {
+					"label": "Load more button",
+					"selector": ".wpbb-posts__load",
+					"groups": [
+						"@control"
+					],
+					"states": [
+						"hover",
+						"focus"
+					]
+				},
+				"arrows": {
+					"label": "Carousel arrows",
+					"selector": ".wpbb-carousel__arrow",
+					"groups": [
+						"color",
+						"background",
+						"border",
+						"radius",
+						"dimensions",
+						"shadow"
+					],
+					"states": [
+						"hover",
+						"focus"
+					]
+				},
+				"dots": {
+					"label": "Carousel dots",
+					"selector": ".wpbb-carousel__dot",
+					"groups": [
+						"background",
+						"dimensions",
+						"radius"
+					],
+					"states": {
+						"active": "[aria-current=\"true\"]"
+					}
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"wpbb-editor",
+		"file:./index.css"
+	],
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

@@ -1,0 +1,190 @@
+// Testimonials — quote cards with a coral quotation mark, gold stars, the
+// quote in ink and the author with a round photo. A grid, or a scroll-snap
+// carousel driven by the shared carousel (assets/js/carousel.js).
+
+.wpbb-testimonials {
+	--wpbb-cols: 3;
+	--wpbb-cols-t: 2;
+	--wpbb-cols-m: 1;
+	--wpbb-gap: 24px;
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-lg);
+	font-family: var(--wpbb-font-family);
+}
+
+.wpbb-testimonials__items {
+	display: grid;
+	grid-template-columns: repeat(var(--wpbb-cols), minmax(0, 1fr));
+	gap: var(--wpbb-gap);
+
+	@media (max-width: 1023px) {
+		grid-template-columns: repeat(var(--wpbb-cols-t), minmax(0, 1fr));
+	}
+
+	@media (max-width: 599px) {
+		grid-template-columns: repeat(var(--wpbb-cols-m), minmax(0, 1fr));
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wpbb-testimonials__items {
+		scroll-behavior: auto;
+	}
+}
+
+// Positioned so screen-reader-only text stays inside the carousel track.
+.wpbb-testimonial {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-md);
+	min-width: 0;
+	margin: 0;
+	padding: var(--wpbb-space-xl);
+	border-radius: var(--wpbb-radius);
+	transition: box-shadow var(--wpbb-duration) var(--wpbb-ease);
+}
+
+.wpbb-testimonials.is-style-card .wpbb-testimonial {
+	border: 1px solid var(--wpbb-border);
+	background: var(--wpbb-surface);
+}
+
+.wpbb-testimonials.is-style-tint .wpbb-testimonial {
+	background: var(--wpbb-surface-tint);
+}
+
+.wpbb-testimonials.is-style-plain .wpbb-testimonial {
+	padding: 0;
+}
+
+.wpbb-testimonial__mark {
+	display: block;
+	width: 32px;
+	height: 32px;
+	color: var(--wpbb-brand);
+}
+
+.wpbb-testimonial__rating {
+	margin: 0;
+	color: #f5a524;
+	line-height: 0;
+}
+
+.wpbb-testimonial__stars {
+	display: inline-flex;
+	gap: 2px;
+
+	.wpbb-icon.is-filled {
+		fill: currentcolor;
+	}
+
+	.wpbb-icon.is-empty {
+		opacity: 0.35;
+	}
+}
+
+// Typography is set on the blockquote (the styled element); the paragraph
+// inherits it.
+.wpbb-testimonial__quote {
+	flex: 1;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	color: var(--wpbb-ink);
+	font-size: var(--wpbb-paragraph-lg);
+	line-height: 1.6;
+
+	p {
+		margin: 0;
+		color: inherit;
+		font: inherit;
+	}
+}
+
+.wpbb-testimonial__author {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.wpbb-testimonial__avatar {
+	flex-shrink: 0;
+	width: 52px;
+	height: 52px;
+	border-radius: var(--wpbb-radius-round);
+	object-fit: cover;
+}
+
+.wpbb-testimonial__who {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+}
+
+.wpbb-testimonial__name {
+	color: var(--wpbb-ink);
+	font-size: var(--wpbb-body);
+	font-style: normal;
+	font-weight: var(--wpbb-weight-semibold);
+}
+
+.wpbb-testimonial__role {
+	color: var(--wpbb-body-text);
+	font-size: var(--wpbb-small);
+}
+
+.wpbb-testimonials.has-text-align-center {
+
+	.wpbb-testimonial {
+		align-items: center;
+		text-align: center;
+	}
+
+	.wpbb-testimonial__author {
+		flex-direction: column;
+	}
+}
+
+// Carousel: native scroll-snap row; the shared carousel adds arrows and dots.
+.wpbb-testimonials.is-layout-carousel .wpbb-testimonials__items {
+	--wpbb-per-view: var(--wpbb-cols);
+	grid-auto-columns: calc((100% - (var(--wpbb-per-view) - 1) * var(--wpbb-gap)) / var(--wpbb-per-view));
+	grid-auto-flow: column;
+	grid-template-columns: none;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+	scroll-behavior: smooth;
+	scrollbar-width: none;
+
+	&::-webkit-scrollbar {
+		display: none;
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 4px;
+	}
+
+	.wpbb-testimonial {
+		scroll-snap-align: start;
+	}
+
+	@media (max-width: 1023px) {
+		--wpbb-per-view: var(--wpbb-cols-t);
+		grid-template-columns: none;
+	}
+
+	@media (max-width: 599px) {
+		--wpbb-per-view: var(--wpbb-cols-m);
+		grid-template-columns: none;
+	}
+}
+
+.wpbb-testimonials.is-style-card .wpbb-testimonial:hover {
+	box-shadow: var(--wpbb-shadow-card);
+}

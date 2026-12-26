@@ -1,0 +1,133 @@
+/**
+ * Editor-only styles for shared inspector controls (icon picker, link settings).
+ * Registered as `wpbb-editor` and listed as editorStyle by each block.
+ */
+.wpbb-icon-picker {
+	margin-bottom: 16px;
+}
+
+.wpbb-icon-picker__label {
+	margin: 0 0 8px;
+	font-size: 11px;
+	font-weight: 500;
+	text-transform: uppercase;
+}
+
+.wpbb-icon-picker__toggle.components-button {
+	gap: 8px;
+	height: auto;
+	min-height: 36px;
+}
+
+.wpbb-icon-picker__panel {
+	width: 272px;
+	padding: 12px;
+}
+
+.wpbb-icon-picker__grid {
+	display: grid;
+	grid-template-columns: repeat(6, 1fr);
+	gap: 4px;
+	max-height: 240px;
+	margin-top: 8px;
+	overflow-y: auto;
+}
+
+.wpbb-icon-picker__item.components-button {
+	justify-content: center;
+	width: 100%;
+	height: 38px;
+	padding: 0;
+}
+
+.wpbb-link-settings {
+	display: grid;
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+.wpbb-editor-placeholder {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 120px;
+	padding: 24px;
+	border: 1px dashed #ebeced;
+	border-radius: 6px;
+	background: #f2f6f6;
+	color: #6d7174;
+	font-size: 13px;
+	text-align: center;
+}
+
+.wpbb-inline-fields {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+/* Repeater (src/shared/repeater.js): lists of items in the inspector. */
+.wpbb-repeater {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.wpbb-repeater__item {
+	border: 1px solid #e0e0e0;
+	border-radius: 4px;
+}
+
+.wpbb-repeater__head {
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	padding-right: 4px;
+}
+
+.wpbb-repeater__head .wpbb-repeater__toggle {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	font-weight: 500;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.wpbb-repeater__body {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	padding: 12px;
+	border-top: 1px solid #e0e0e0;
+}
+
+/* Data Visualization: paired number fields and colour pickers in the inspector. */
+.wpbb-progress-editor__pair {
+	display: flex;
+	gap: 12px;
+}
+
+.wpbb-progress-editor__pair > * {
+	flex: 1;
+}
+
+.wpbb-progress-editor__color {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 12px;
+}
+
+.wpbb-progress-editor__color input[type="color"] {
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	background: none;
+	cursor: pointer;
+}

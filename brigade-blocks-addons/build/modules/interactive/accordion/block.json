@@ -1,0 +1,159 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/accordion",
+  "version": "1.0.0",
+  "title": "Accordion",
+  "category": "brigade-blocks-addons",
+  "description": "Collapsible sections built on native <details> — no JavaScript. One-at-a-time or multiple open, FAQ schema, and nesting.",
+  "keywords": [
+    "brigade",
+    "faq",
+    "collapse",
+    "toggle",
+    "questions"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "variant": {
+      "type": "string",
+      "enum": [
+        "card",
+        "divided",
+        "boxed"
+      ],
+      "default": "card"
+    },
+    "iconStyle": {
+      "type": "string",
+      "enum": [
+        "plus",
+        "chevron"
+      ],
+      "default": "plus"
+    },
+    "iconPosition": {
+      "type": "string",
+      "enum": [
+        "right",
+        "left"
+      ],
+      "default": "right"
+    },
+    "titleTag": {
+      "type": "string",
+      "enum": [
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6",
+        "p"
+      ],
+      "default": "h3"
+    },
+    "exclusive": {
+      "type": "boolean",
+      "default": true
+    },
+    "firstOpen": {
+      "type": "boolean",
+      "default": true
+    },
+    "faqSchema": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "providesContext": {
+    "wpbb/accordionTitleTag": "titleTag",
+    "wpbb/accordionExclusive": "exclusive",
+    "wpbb/accordionFirstOpen": "firstOpen"
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "item": {
+          "label": "Item",
+          "selector": ".wpbb-accordion__item",
+          "groups": [
+            "@box",
+            "margin"
+          ],
+          "states": {
+            "hover": ":hover",
+            "active": ":is([open], .is-open)"
+          },
+          "default": true
+        },
+        "header": {
+          "label": "Header",
+          "selector": ".wpbb-accordion__header",
+          "groups": [
+            "background",
+            "padding"
+          ],
+          "states": {
+            "hover": ":hover",
+            "active": ":is([open], .is-open) > &"
+          }
+        },
+        "title": {
+          "label": "Title",
+          "selector": ".wpbb-accordion__title",
+          "groups": [
+            "@text"
+          ],
+          "states": {
+            "hover": ".wpbb-accordion__header:hover &",
+            "active": ":is([open], .is-open) > .wpbb-accordion__header &"
+          }
+        },
+        "icon": {
+          "label": "Icon",
+          "selector": ".wpbb-accordion__icon",
+          "groups": [
+            "color",
+            "background",
+            "dimensions",
+            "radius",
+            "border"
+          ],
+          "states": {
+            "hover": ".wpbb-accordion__header:hover &",
+            "active": ":is([open], .is-open) > .wpbb-accordion__header &"
+          }
+        },
+        "content": {
+          "label": "Content",
+          "selector": ".wpbb-accordion__content",
+          "groups": [
+            "@text",
+            "background",
+            "padding"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

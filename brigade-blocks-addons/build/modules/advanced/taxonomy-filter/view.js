@@ -1,0 +1,1 @@
+document.querySelectorAll(".wpbb-terms__form").forEach(e=>{e.classList.add("is-enhanced")}),document.addEventListener("change",e=>{const t=e.target.closest(".wpbb-terms__select");if(!t)return;const s=t.options[t.selectedIndex],n=s?.dataset.url||t.form.dataset.allUrl;n&&window.location.assign(n)});

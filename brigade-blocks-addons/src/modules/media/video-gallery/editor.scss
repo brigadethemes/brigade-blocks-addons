@@ -1,0 +1,19 @@
+// Video Gallery — editor only.
+.wpbb-vgallery-editor__row {
+	margin-bottom: 20px;
+	padding-bottom: 16px;
+	border-bottom: 1px solid #e0e0e0;
+
+	> * + * {
+		margin-top: 8px;
+	}
+}
+
+.wpbb-vgallery-editor__add {
+	width: 100%;
+	max-width: 520px;
+
+	.components-base-control {
+		flex: 1;
+	}
+}

@@ -1,0 +1,147 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/before-after",
+  "version": "1.0.0",
+  "title": "Before / After",
+  "category": "brigade-blocks-addons",
+  "description": "Compare two images with a draggable divider — keyboard and touch friendly.",
+  "keywords": [
+    "brigade",
+    "before after",
+    "comparison",
+    "compare",
+    "image slider",
+    "reveal"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "beforeId": {
+      "type": "integer",
+      "default": 0
+    },
+    "beforeUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "beforeAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "afterId": {
+      "type": "integer",
+      "default": 0
+    },
+    "afterUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "afterAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "sizeSlug": {
+      "type": "string",
+      "default": "large"
+    },
+    "aspectRatio": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "1/1",
+        "4/3",
+        "3/2",
+        "16/9",
+        "3/4"
+      ],
+      "default": "auto"
+    },
+    "orientation": {
+      "type": "string",
+      "enum": [
+        "horizontal",
+        "vertical"
+      ],
+      "default": "horizontal"
+    },
+    "start": {
+      "type": "integer",
+      "default": 50
+    },
+    "showLabels": {
+      "type": "boolean",
+      "default": true
+    },
+    "beforeLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "afterLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "followPointer": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "frame": {
+          "label": "Images",
+          "selector": ".wpbb-ba__frame",
+          "groups": [
+            "radius",
+            "border",
+            "shadow"
+          ],
+          "default": true
+        },
+        "handle": {
+          "label": "Divider handle",
+          "selector": ".wpbb-ba__knob",
+          "groups": [
+            "color",
+            "background",
+            "border",
+            "dimensions",
+            "shadow"
+          ]
+        },
+        "labels": {
+          "label": "Labels",
+          "selector": ".wpbb-ba__label",
+          "groups": [
+            "@text",
+            "background",
+            "radius",
+            "padding"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

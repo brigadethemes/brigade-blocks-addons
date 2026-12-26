@@ -1,0 +1,114 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/toggle",
+	"version": "1.0.0",
+	"title": "Content Toggle",
+	"category": "brigade-blocks-addons",
+	"description": "Switch between two sets of content with a toggle — e.g. monthly and yearly pricing, or before and after.",
+	"keywords": [
+		"brigade",
+		"toggle",
+		"switch",
+		"switcher",
+		"pricing",
+		"monthly",
+		"yearly"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"labelPrimary": {
+			"type": "string",
+			"default": "Monthly"
+		},
+		"labelSecondary": {
+			"type": "string",
+			"default": "Yearly"
+		},
+		"badge": {
+			"type": "string",
+			"default": "Save 20%"
+		},
+		"control": {
+			"type": "string",
+			"enum": [
+				"switch",
+				"segmented"
+			],
+			"default": "switch"
+		},
+		"justify": {
+			"type": "string",
+			"enum": [
+				"left",
+				"center",
+				"right"
+			],
+			"default": "center"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		],
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@container"
+				]
+			},
+			"elements": {
+				"label": {
+					"label": "Labels",
+					"selector": ".wpbb-toggle__label",
+					"groups": [
+						"@text",
+						"background",
+						"padding",
+						"radius"
+					],
+					"states": {
+						"hover": ":hover",
+						"active": ".is-active"
+					},
+					"default": true
+				},
+				"switch": {
+					"label": "Switch",
+					"selector": ".wpbb-toggle__switch",
+					"groups": [
+						"background",
+						"border",
+						"dimensions"
+					],
+					"states": {
+						"active": "[aria-checked=\"true\"]"
+					}
+				},
+				"badge": {
+					"label": "Badge",
+					"selector": ".wpbb-toggle__badge",
+					"groups": [
+						"@text",
+						"background",
+						"radius",
+						"padding"
+					]
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"wpbb-editor"
+	],
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

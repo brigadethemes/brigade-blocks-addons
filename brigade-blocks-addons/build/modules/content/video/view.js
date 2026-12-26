@@ -1,0 +1,1 @@
+document.addEventListener("click",e=>{const t=e.target.closest(".wpbb-video__facade[data-embed]");if(!t)return;e.preventDefault();const a=document.createElement("iframe");a.src=t.dataset.embed,a.title=t.dataset.title||"",a.allow=t.dataset.allow||"",a.allowFullscreen=!0,t.replaceWith(a),a.focus()});

@@ -1,0 +1,117 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/dynamic-content",
+	"version": "1.0.0",
+	"title": "Dynamic Content",
+	"category": "brigade-blocks-addons",
+	"description": "Show one field of the current post — title, date, author, terms, reading time, comment count or a custom field. Works in templates and inside the Query Loop.",
+	"keywords": [
+		"brigade",
+		"dynamic",
+		"field",
+		"meta",
+		"custom field",
+		"acf",
+		"post data"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"attributes": {
+		"field": {
+			"type": "string",
+			"enum": [
+				"title",
+				"excerpt",
+				"date",
+				"modified",
+				"author",
+				"terms",
+				"comments",
+				"reading-time",
+				"meta"
+			],
+			"default": "title"
+		},
+		"taxonomy": {
+			"type": "string",
+			"default": "category"
+		},
+		"metaKey": {
+			"type": "string",
+			"default": ""
+		},
+		"dateFormat": {
+			"type": "string",
+			"default": ""
+		},
+		"tagName": {
+			"type": "string",
+			"enum": [
+				"p",
+				"span",
+				"div",
+				"h1",
+				"h2",
+				"h3",
+				"h4",
+				"h5",
+				"h6"
+			],
+			"default": "p"
+		},
+		"prefix": {
+			"type": "string",
+			"default": ""
+		},
+		"suffix": {
+			"type": "string",
+			"default": ""
+		},
+		"icon": {
+			"type": "string",
+			"default": ""
+		},
+		"linkToPost": {
+			"type": "boolean",
+			"default": false
+		},
+		"fallback": {
+			"type": "string",
+			"default": ""
+		},
+		"textAlign": {
+			"type": "string",
+			"enum": [
+				"left",
+				"center",
+				"right"
+			],
+			"default": "left"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@container",
+					"@textLinks"
+				]
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"wpbb-editor"
+	],
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

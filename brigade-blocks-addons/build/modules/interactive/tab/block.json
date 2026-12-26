@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/tab",
+  "version": "1.0.0",
+  "title": "Tab",
+  "category": "brigade-blocks-addons",
+  "parent": [
+    "wpbb/tabs"
+  ],
+  "description": "One panel of a Tabs block. Holds any blocks.",
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "icon": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "usesContext": [
+    "wpbb/parentId",
+    "wpbb/index",
+    "wpbb/count",
+    "wpbb/tabsDefault"
+  ],
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "reusable": false
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

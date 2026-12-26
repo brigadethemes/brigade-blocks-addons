@@ -1,0 +1,67 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/add-to-cart",
+	"version": "1.0.0",
+	"title": "Add to Cart",
+	"category": "brigade-blocks-addons",
+	"description": "An add-to-cart button, with quantity and price, for any product or for the product being viewed.",
+	"keywords": [ "brigade", "woocommerce", "add to cart", "buy button", "product", "checkout" ],
+	"textdomain": "brigade-blocks-addons",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"productId": {
+			"type": "integer",
+			"default": 0
+		},
+		"showQuantity": {
+			"type": "boolean",
+			"default": true
+		},
+		"showPrice": {
+			"type": "boolean",
+			"default": false
+		},
+		"buttonText": {
+			"type": "string",
+			"default": ""
+		},
+		"fullWidth": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"wpbbStyle": {
+			"root": {
+				"groups": [ "@container" ]
+			},
+			"elements": {
+				"button": {
+					"label": "Button",
+					"selector": ".wpbb-add-to-cart__button",
+					"groups": [ "@control" ],
+					"states": [ "hover", "focus" ],
+					"default": true
+				},
+				"quantity": {
+					"label": "Quantity",
+					"selector": ".wpbb-add-to-cart .quantity input",
+					"groups": [ "@control" ]
+				},
+				"price": {
+					"label": "Price",
+					"selector": ".wpbb-add-to-cart__price",
+					"groups": [ "@text" ]
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [ "wpbb-editor", "file:./index.css" ],
+	"style": [ "wpbb-tokens", "file:./style-index.css" ],
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

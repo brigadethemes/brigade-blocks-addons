@@ -1,0 +1,102 @@
+// Button — Dinox: brand fill, surface label, 16/24 padding, 6px radius, 8px
+// icon gap.
+.wpbb-button {
+	display: flex;
+
+	&.is-justify-center {
+		justify-content: center;
+	}
+
+	&.is-justify-right {
+		justify-content: flex-end;
+	}
+}
+
+.wpbb-button__link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--wpbb-space-sm);
+	padding: var(--wpbb-space-md) var(--wpbb-space-lg);
+	border: 1px solid transparent;
+	border-radius: var(--wpbb-radius);
+	font-family: var(--wpbb-font-family);
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1.25;
+	text-decoration: none;
+	cursor: pointer;
+	transition:
+		background-color var(--wpbb-duration) var(--wpbb-ease),
+		border-color var(--wpbb-duration) var(--wpbb-ease),
+		color var(--wpbb-duration) var(--wpbb-ease);
+
+	.wpbb-icon {
+		transition: transform var(--wpbb-duration) var(--wpbb-ease);
+	}
+
+	&:hover .wpbb-button__text + .wpbb-icon {
+		transform: translateX(3px);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 3px;
+	}
+
+	&.is-size-sm {
+		padding: var(--wpbb-space-sm) var(--wpbb-space-md);
+		font-size: var(--wpbb-small);
+	}
+
+	&.is-size-lg {
+		padding: 20px var(--wpbb-space-xl);
+		font-size: var(--wpbb-paragraph-lg);
+	}
+
+	&.is-style-primary {
+		background: var(--wpbb-brand);
+		color: var(--wpbb-surface);
+
+		&:hover {
+			background: var(--wpbb-brand-hover);
+			color: var(--wpbb-surface);
+		}
+	}
+
+	&.is-style-dark {
+		background: var(--wpbb-ink);
+		color: var(--wpbb-surface);
+
+		&:hover {
+			background: var(--wpbb-ink-alt);
+			color: var(--wpbb-surface);
+		}
+	}
+
+	&.is-style-outline {
+		border-color: var(--wpbb-border);
+		background: transparent;
+		color: var(--wpbb-ink);
+
+		&:hover {
+			border-color: var(--wpbb-ink);
+			color: var(--wpbb-ink);
+		}
+	}
+
+	&.is-style-text {
+		padding-right: 0;
+		padding-left: 0;
+		background: transparent;
+		color: var(--wpbb-brand-text);
+
+		&:hover {
+			color: var(--wpbb-ink);
+		}
+	}
+}
+
+.wpbb-button.is-full-width .wpbb-button__link {
+	width: 100%;
+}

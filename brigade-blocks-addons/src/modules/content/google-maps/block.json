@@ -1,0 +1,141 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/google-maps",
+	"version": "1.0.0",
+	"title": "Google Maps",
+	"category": "brigade-blocks-addons",
+	"description": "Embed a Google Map for any address — no API key needed. Optional info card, directions link, grayscale style and click-to-load for privacy.",
+	"keywords": [
+		"brigade",
+		"map",
+		"google",
+		"location",
+		"address",
+		"directions"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"address": {
+			"type": "string",
+			"default": "Eiffel Tower, Paris"
+		},
+		"zoom": {
+			"type": "integer",
+			"default": 14
+		},
+		"mapType": {
+			"type": "string",
+			"enum": [
+				"roadmap",
+				"satellite"
+			],
+			"default": "roadmap"
+		},
+		"height": {
+			"type": "integer",
+			"default": 420
+		},
+		"heightMobile": {
+			"type": "integer",
+			"default": 0
+		},
+		"grayscale": {
+			"type": "boolean",
+			"default": false
+		},
+		"rounded": {
+			"type": "boolean",
+			"default": true
+		},
+		"clickToLoad": {
+			"type": "boolean",
+			"default": false
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"showCard": {
+			"type": "boolean",
+			"default": false
+		},
+		"cardTitle": {
+			"type": "string",
+			"default": ""
+		},
+		"cardText": {
+			"type": "string",
+			"default": ""
+		},
+		"showDirections": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		],
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@outer"
+				]
+			},
+			"elements": {
+				"frame": {
+					"label": "Map",
+					"selector": ".wpbb-map__frame",
+					"groups": [
+						"border",
+						"radius",
+						"shadow"
+					],
+					"default": true
+				},
+				"card": {
+					"label": "Info card",
+					"selector": ".wpbb-map__card",
+					"groups": [
+						"@box",
+						"@text"
+					]
+				},
+				"link": {
+					"label": "Directions link",
+					"selector": ".wpbb-map__directions",
+					"groups": [
+						"@text"
+					],
+					"states": [
+						"hover"
+					]
+				}
+			}
+		}
+	},
+	"example": {
+		"attributes": {
+			"address": "Eiffel Tower, Paris",
+			"height": 260,
+			"showCard": true,
+			"cardTitle": "Visit our studio",
+			"cardText": "Open Monday to Friday, 9:00–18:00"
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"wpbb-editor",
+		"file:./index.css"
+	],
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

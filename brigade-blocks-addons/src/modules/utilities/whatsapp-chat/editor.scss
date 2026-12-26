@@ -1,0 +1,45 @@
+// Editor only: the floating button is previewed in place (not fixed to
+// the corner), with its greeting card open above it.
+.wpbb-wa.is-editor-preview {
+	position: static;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+
+	&.is-position-right {
+		align-items: flex-end;
+	}
+
+	&.is-position-left,
+	&.is-inline {
+		align-items: flex-start;
+	}
+
+	.wpbb-wa__details {
+		display: flex;
+		flex-direction: column;
+		gap: 14px;
+		align-items: inherit;
+	}
+
+	.wpbb-wa__card {
+		position: static;
+		animation: none;
+	}
+
+	.wpbb-wa__button {
+		cursor: default;
+	}
+}
+
+.wpbb-wa__editor-note {
+	margin: 0;
+	color: var(--wpbb-body-text);
+	font-size: 12px;
+}
+
+.wpbb-wa__photo-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}

@@ -1,0 +1,93 @@
+{
+	"$comment": "Brigade Blocks Style & Layout Engine. Breakpoints can be changed with the wpbb_style_breakpoints filter (applied to PHP and the editor). Single source of truth for the PHP compiler (includes/styles) and the editor (src/styles). 'responsive' = may differ per device; 'stateful' = may differ in hover/focus/active states.",
+	"version": 1,
+	"breakpoints": {
+		"tablet": 1023,
+		"mobile": 599
+	},
+	"states": {
+		"normal": "",
+		"hover": ":hover",
+		"focus": ":focus-visible",
+		"active": ":active"
+	},
+	"props": {
+		"fontFamily": { "group": "typography", "css": "font-family", "type": "fontFamily" },
+		"fontSize": { "group": "typography", "css": "font-size", "type": "length", "responsive": true },
+		"fontWeight": { "group": "typography", "css": "font-weight", "type": "enum", "values": [ "100", "200", "300", "400", "500", "600", "700", "800", "900" ] },
+		"fontStyle": { "group": "typography", "css": "font-style", "type": "enum", "values": [ "normal", "italic" ] },
+		"lineHeight": { "group": "typography", "css": "line-height", "type": "lineHeight", "responsive": true },
+		"letterSpacing": { "group": "typography", "css": "letter-spacing", "type": "length", "responsive": true },
+		"textTransform": { "group": "typography", "css": "text-transform", "type": "enum", "values": [ "none", "uppercase", "lowercase", "capitalize" ] },
+		"textDecoration": { "group": "typography", "css": "text-decoration", "type": "enum", "values": [ "none", "underline", "overline", "line-through" ], "stateful": true },
+		"textAlign": { "group": "typography", "css": "text-align", "type": "enum", "values": [ "left", "center", "right", "justify" ], "responsive": true },
+
+		"color": { "group": "color", "css": "color", "type": "color", "stateful": true },
+		"linkColor": { "group": "link", "type": "color" },
+		"linkHoverColor": { "group": "link", "type": "color" },
+
+		"background": { "group": "background", "type": "background", "stateful": true },
+		"overlay": { "group": "overlay", "type": "overlay", "stateful": true },
+
+		"border": { "group": "border", "type": "border", "stateful": true },
+		"radius": { "group": "radius", "type": "radius", "responsive": true },
+
+		"shadow": { "group": "shadow", "type": "shadow", "stateful": true },
+
+		"margin": { "group": "margin", "type": "box", "responsive": true, "negative": true },
+		"padding": { "group": "padding", "type": "box", "responsive": true },
+
+		"width": { "group": "dimensions", "css": "width", "type": "length", "responsive": true },
+		"minWidth": { "group": "dimensions", "css": "min-width", "type": "length", "responsive": true },
+		"maxWidth": { "group": "dimensions", "css": "max-width", "type": "length", "keywords": [ "none" ], "responsive": true },
+		"height": { "group": "dimensions", "css": "height", "type": "length", "responsive": true },
+		"minHeight": { "group": "dimensions", "css": "min-height", "type": "length", "responsive": true },
+		"maxHeight": { "group": "dimensions", "css": "max-height", "type": "length", "keywords": [ "none" ], "responsive": true },
+
+		"alignSelf": { "group": "align", "type": "alignSelf", "responsive": true },
+		"position": { "group": "position", "css": "position", "type": "enum", "values": [ "static", "relative", "absolute", "fixed", "sticky" ], "responsive": true },
+		"top": { "group": "position", "css": "top", "type": "length", "responsive": true, "negative": true },
+		"right": { "group": "position", "css": "right", "type": "length", "responsive": true, "negative": true },
+		"bottom": { "group": "position", "css": "bottom", "type": "length", "responsive": true, "negative": true },
+		"left": { "group": "position", "css": "left", "type": "length", "responsive": true, "negative": true },
+		"zIndex": { "group": "position", "css": "z-index", "type": "integer", "min": -999, "max": 9999, "responsive": true },
+		"overflow": { "group": "position", "css": "overflow", "type": "enum", "values": [ "visible", "hidden", "clip", "auto", "scroll" ], "responsive": true },
+
+		"display": { "group": "flex", "css": "display", "type": "enum", "values": [ "block", "flex", "grid", "none" ], "responsive": true },
+		"flexDirection": { "group": "flex", "css": "flex-direction", "type": "enum", "values": [ "row", "column", "row-reverse", "column-reverse" ], "responsive": true },
+		"flexWrap": { "group": "flex", "css": "flex-wrap", "type": "enum", "values": [ "nowrap", "wrap", "wrap-reverse" ], "responsive": true },
+		"justifyContent": { "group": "flex", "css": "justify-content", "type": "enum", "values": [ "flex-start", "center", "flex-end", "space-between", "space-around", "space-evenly" ], "responsive": true },
+		"alignItems": { "group": "flex", "css": "align-items", "type": "enum", "values": [ "stretch", "flex-start", "center", "flex-end", "baseline" ], "responsive": true },
+		"alignContent": { "group": "flex", "css": "align-content", "type": "enum", "values": [ "flex-start", "center", "flex-end", "space-between", "space-around", "space-evenly", "stretch" ], "responsive": true },
+		"gap": { "group": "flex", "css": "gap", "type": "length", "responsive": true },
+		"rowGap": { "group": "flex", "css": "row-gap", "type": "length", "responsive": true },
+		"columnGap": { "group": "flex", "css": "column-gap", "type": "length", "responsive": true },
+		"gridColumns": { "group": "flex", "type": "integer", "min": 1, "max": 12, "responsive": true },
+
+		"contentWidth": { "group": "content", "css": "--wpbb-content-width", "type": "length", "responsive": true },
+
+		"flexGrow": { "group": "child", "css": "flex-grow", "type": "number", "min": 0, "max": 20, "responsive": true },
+		"flexShrink": { "group": "child", "css": "flex-shrink", "type": "number", "min": 0, "max": 20, "responsive": true },
+		"flexBasis": { "group": "child", "css": "flex-basis", "type": "length", "keywords": [ "content" ], "responsive": true },
+		"order": { "group": "child", "css": "order", "type": "integer", "min": -99, "max": 99, "responsive": true },
+		"selfAlign": { "group": "child", "css": "align-self", "type": "enum", "values": [ "auto", "flex-start", "center", "flex-end", "stretch", "baseline" ], "responsive": true },
+
+		"transform": { "group": "transform", "type": "transform", "stateful": true },
+
+		"opacity": { "group": "opacity", "css": "opacity", "type": "number", "min": 0, "max": 1, "stateful": true, "responsive": true },
+
+		"outlineColor": { "group": "outline", "css": "outline-color", "type": "color", "stateful": true },
+		"outlineStyle": { "group": "outline", "css": "outline-style", "type": "enum", "values": [ "solid", "dashed", "dotted", "double", "none" ], "stateful": true },
+		"outlineWidth": { "group": "outline", "css": "outline-width", "type": "length", "stateful": true },
+		"outlineOffset": { "group": "outline", "css": "outline-offset", "type": "length", "stateful": true, "negative": true }
+	},
+	"presets": {
+		"container": [ "background", "overlay", "border", "radius", "shadow", "margin", "padding", "dimensions", "align", "position", "opacity", "transform", "visibility", "transition", "attributes" ],
+		"layout": [ "flex", "content" ],
+		"box": [ "background", "border", "radius", "shadow", "padding", "dimensions", "opacity" ],
+		"text": [ "typography", "color" ],
+		"textLinks": [ "typography", "color", "link" ],
+		"control": [ "typography", "color", "background", "border", "radius", "shadow", "padding", "dimensions", "opacity", "outline" ],
+		"outer": [ "margin", "dimensions", "align", "position", "visibility", "transition", "attributes" ]
+	}
+}

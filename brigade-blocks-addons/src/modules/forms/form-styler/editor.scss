@@ -1,0 +1,12 @@
+// Form Styler — editor placeholder.
+
+.wpbb-form-styler-editor__pickers {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	width: 100%;
+
+	> * {
+		flex: 1 1 200px;
+	}
+}

@@ -1,0 +1,86 @@
+// Progress Bar — ink label, rounded tinted track, coral fill.
+.wpbb-progress {
+	--wpbb-progress: 0%;
+	--wpbb-progress-height: 10px;
+	--wpbb-progress-fill: var(--wpbb-brand);
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-sm);
+	font-family: var(--wpbb-font-family);
+
+	&.is-size-sm {
+		--wpbb-progress-height: 6px;
+	}
+
+	&.is-size-lg {
+		--wpbb-progress-height: 22px;
+	}
+
+	&.is-color-ink {
+		--wpbb-progress-fill: var(--wpbb-ink);
+	}
+
+	&.is-color-mint {
+		--wpbb-progress-fill: #5fbfb9; // Deeper mint: the #c5ebe9 tint alone is too pale on the track.
+	}
+}
+
+.wpbb-progress__head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--wpbb-space-md);
+}
+
+.wpbb-progress__label {
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-ink);
+}
+
+.wpbb-progress__value {
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	font-variant-numeric: tabular-nums;
+	color: var(--wpbb-body-text);
+}
+
+.wpbb-progress__track {
+	height: var(--wpbb-progress-height);
+	overflow: hidden;
+	border-radius: var(--wpbb-radius-round);
+	background: var(--wpbb-surface-tint);
+}
+
+.wpbb-progress__bar {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	width: var(--wpbb-progress);
+	height: 100%;
+	border-radius: inherit;
+	background-color: var(--wpbb-progress-fill);
+	transition: width 1200ms var(--wpbb-ease);
+
+	.is-pending & {
+		width: 0;
+	}
+
+	.is-striped & {
+		background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.18) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.18) 50%, rgba(255, 255, 255, 0.18) 75%, transparent 75%);
+		background-size: 16px 16px;
+	}
+
+	.wpbb-progress__value {
+		padding: 0 8px;
+		font-size: 0.75rem;
+		white-space: nowrap;
+		color: var(--wpbb-surface);
+	}
+
+	// Coral fill: ink text for contrast (white on coral fails).
+	.is-color-brand & .wpbb-progress__value,
+	.is-color-mint & .wpbb-progress__value {
+		color: var(--wpbb-ink);
+	}
+}

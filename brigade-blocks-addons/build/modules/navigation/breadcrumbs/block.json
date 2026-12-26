@@ -1,0 +1,115 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/breadcrumbs",
+  "version": "1.0.0",
+  "title": "Breadcrumbs",
+  "category": "brigade-blocks-addons",
+  "description": "Shows where the visitor is: Home › Category › Post. Builds itself for every page, post, archive and search, with breadcrumb structured data for search engines.",
+  "keywords": [
+    "brigade",
+    "breadcrumbs",
+    "breadcrumb",
+    "navigation",
+    "trail",
+    "path",
+    "schema"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "attributes": {
+    "separator": {
+      "type": "string",
+      "enum": [
+        "chevron",
+        "slash",
+        "arrow",
+        "pipe",
+        "dot"
+      ],
+      "default": "chevron"
+    },
+    "showHome": {
+      "type": "boolean",
+      "default": true
+    },
+    "homeLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "homeIcon": {
+      "type": "boolean",
+      "default": false
+    },
+    "showCurrent": {
+      "type": "boolean",
+      "default": true
+    },
+    "schema": {
+      "type": "boolean",
+      "default": true
+    },
+    "justify": {
+      "type": "string",
+      "enum": [
+        "left",
+        "center",
+        "right"
+      ],
+      "default": "left"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container",
+          "@text"
+        ]
+      },
+      "elements": {
+        "link": {
+          "label": "Links",
+          "selector": ".wpbb-breadcrumbs__link",
+          "groups": [
+            "@text"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ],
+          "default": true
+        },
+        "current": {
+          "label": "Current page",
+          "selector": ".wpbb-breadcrumbs__current",
+          "groups": [
+            "@text"
+          ]
+        },
+        "separator": {
+          "label": "Separator",
+          "selector": ".wpbb-breadcrumbs__sep",
+          "groups": [
+            "color",
+            "dimensions"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

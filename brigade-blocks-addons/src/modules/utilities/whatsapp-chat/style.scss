@@ -1,0 +1,239 @@
+// WhatsApp Chat — a round WhatsApp-green button fixed to a corner (with an
+// optional greeting card above it), or a green button in the content.
+// Green #1fa855 keeps the white icon above 3:1; the in-content button uses
+// ink text on #25d366.
+
+.wpbb-wa {
+	--wpbb-wa-green: #1fa855;
+	font-family: var(--wpbb-font-family);
+	z-index: 9990;
+}
+
+.wpbb-wa__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	box-sizing: border-box;
+	border: 0;
+	border-radius: var(--wpbb-radius-round);
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1;
+	text-decoration: none;
+	cursor: pointer;
+	transition: transform var(--wpbb-duration) var(--wpbb-ease), box-shadow var(--wpbb-duration) var(--wpbb-ease), background-color var(--wpbb-duration) var(--wpbb-ease);
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 3px;
+	}
+}
+
+.wpbb-wa__icon {
+	display: inline-flex;
+	flex-shrink: 0;
+
+	svg {
+		display: block;
+	}
+}
+
+// Floating: fixed to a bottom corner.
+.wpbb-wa.is-floating {
+	position: fixed;
+	bottom: 24px;
+
+	&.is-position-right {
+		right: 24px;
+	}
+
+	&.is-position-left {
+		left: 24px;
+	}
+
+	.wpbb-wa__button {
+		min-width: 60px;
+		height: 60px;
+		padding: 0 16px;
+		background: var(--wpbb-wa-green);
+		box-shadow: 0 8px 24px rgba(35, 36, 57, 0.22);
+		color: #fff;
+	}
+}
+
+// In content.
+.wpbb-wa.is-inline .wpbb-wa__button {
+	min-height: 48px;
+	padding: 12px 22px;
+	background: #25d366;
+	color: var(--wpbb-ink);
+}
+
+.wpbb-wa.is-floating.has-text .wpbb-wa__button {
+	padding: 0 22px 0 16px;
+}
+
+.wpbb-wa.is-floating .wpbb-wa__button:hover {
+	box-shadow: 0 12px 28px rgba(35, 36, 57, 0.28);
+	transform: translateY(-2px);
+}
+
+.wpbb-wa.is-inline .wpbb-wa__button:hover {
+	background: #1fc35c;
+	transform: translateY(-1px);
+}
+
+// Greeting card.
+.wpbb-wa__details {
+	position: relative;
+
+	> summary {
+		list-style: none;
+
+		&::-webkit-details-marker {
+			display: none;
+		}
+	}
+}
+
+.wpbb-wa__card {
+	position: absolute;
+	bottom: calc(100% + 14px);
+	width: min(320px, calc(100vw - 48px));
+	padding: var(--wpbb-space-lg);
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-surface);
+	box-shadow: 0 16px 40px rgba(35, 36, 57, 0.2);
+	animation: wpbb-wa-in var(--wpbb-duration) var(--wpbb-ease);
+}
+
+.wpbb-wa.is-position-right .wpbb-wa__card {
+	right: 0;
+}
+
+.wpbb-wa.is-position-left .wpbb-wa__card {
+	left: 0;
+}
+
+@keyframes wpbb-wa-in {
+
+	from {
+		opacity: 0;
+		transform: translateY(8px);
+	}
+}
+
+.wpbb-wa__head {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: var(--wpbb-space-md);
+}
+
+.wpbb-wa__avatar {
+	flex-shrink: 0;
+	width: 44px;
+	height: 44px;
+	border-radius: var(--wpbb-radius-round);
+	object-fit: cover;
+
+	&.is-icon {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		background: var(--wpbb-wa-green);
+		color: #fff;
+	}
+}
+
+.wpbb-wa__name {
+	margin: 0;
+	color: var(--wpbb-ink);
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1.3;
+}
+
+.wpbb-wa__role {
+	margin: 2px 0 0;
+	color: var(--wpbb-body-text);
+	font-size: 13px;
+	line-height: 1.4;
+}
+
+.wpbb-wa__greeting {
+	margin: 0 0 var(--wpbb-space-md);
+	padding: 12px 14px;
+	border-radius: 0 var(--wpbb-radius) var(--wpbb-radius) var(--wpbb-radius);
+	background: var(--wpbb-surface-tint);
+	color: var(--wpbb-ink);
+	font-size: var(--wpbb-small);
+	line-height: 1.55;
+}
+
+.wpbb-wa__start {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 44px;
+	padding: 10px 18px;
+	border-radius: var(--wpbb-radius-round);
+	background: #25d366;
+	color: var(--wpbb-ink);
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	text-decoration: none;
+	transition: background-color var(--wpbb-duration) var(--wpbb-ease);
+
+	&:hover {
+		background: #1fc35c;
+		color: var(--wpbb-ink);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+}
+
+// Visibility per device.
+@media (max-width: 599px) {
+
+	.wpbb-wa.is-show-desktop {
+		display: none;
+	}
+
+	.wpbb-wa.is-floating {
+		bottom: 16px;
+
+		&.is-position-right {
+			right: 16px;
+		}
+
+		&.is-position-left {
+			left: 16px;
+		}
+	}
+}
+
+@media (min-width: 600px) {
+
+	.wpbb-wa.is-show-mobile {
+		display: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wpbb-wa__button,
+	.wpbb-wa__card {
+		transition: none;
+		animation: none;
+	}
+
+	.wpbb-wa__button:hover {
+		transform: none;
+	}
+}

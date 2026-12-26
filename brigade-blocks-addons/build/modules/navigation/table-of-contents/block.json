@@ -1,0 +1,115 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/table-of-contents",
+  "version": "1.0.0",
+  "title": "Table of Contents",
+  "category": "brigade-blocks-addons",
+  "description": "A list of the headings in your post that jumps to each section. Builds and updates itself; highlights the section being read.",
+  "keywords": [
+    "brigade",
+    "table of contents",
+    "toc",
+    "contents",
+    "headings",
+    "jump links",
+    "anchor",
+    "navigation"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "showTitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "minLevel": {
+      "type": "integer",
+      "default": 2
+    },
+    "maxLevel": {
+      "type": "integer",
+      "default": 3
+    },
+    "listStyle": {
+      "type": "string",
+      "enum": [
+        "numbered",
+        "bullets",
+        "plain"
+      ],
+      "default": "numbered"
+    },
+    "boxStyle": {
+      "type": "string",
+      "enum": [
+        "tint",
+        "card",
+        "plain"
+      ],
+      "default": "tint"
+    },
+    "collapsible": {
+      "type": "boolean",
+      "default": false
+    },
+    "startCollapsed": {
+      "type": "boolean",
+      "default": false
+    },
+    "highlight": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "title": {
+          "label": "Title",
+          "selector": ".wpbb-toc__title",
+          "groups": [
+            "@text"
+          ]
+        },
+        "link": {
+          "label": "Links",
+          "selector": ".wpbb-toc__link",
+          "groups": [
+            "@text"
+          ],
+          "states": {
+            "hover": ":hover",
+            "focus": ":focus-visible",
+            "active": ".is-active"
+          },
+          "default": true
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

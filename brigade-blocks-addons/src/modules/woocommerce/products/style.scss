@@ -1,0 +1,415 @@
+// Products — Dinox product cards in grid, list, carousel and slider layouts.
+
+.wpbb-products {
+	--wpbb-cols: 4;
+	--wpbb-cols-t: 3;
+	--wpbb-cols-m: 2;
+	--wpbb-products-gap: var(--wpbb-space-lg);
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-lg);
+	font-family: var(--wpbb-font-family);
+}
+
+.wpbb-products__items {
+	display: grid;
+	grid-template-columns: repeat(var(--wpbb-cols), minmax(0, 1fr));
+	gap: var(--wpbb-products-gap);
+}
+
+@media (max-width: 1023px) {
+
+	.wpbb-products__items {
+		grid-template-columns: repeat(var(--wpbb-cols-t), minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 599px) {
+
+	.wpbb-products {
+		--wpbb-products-gap: var(--wpbb-space-md);
+	}
+
+	.wpbb-products__items {
+		grid-template-columns: repeat(var(--wpbb-cols-m), minmax(0, 1fr));
+	}
+}
+
+// Carousel & slider: native scroll-snap row; the shared carousel adds controls.
+.is-layout-carousel .wpbb-products__items,
+.is-layout-slider .wpbb-products__items {
+	--wpbb-per-view: var(--wpbb-cols);
+	grid-auto-columns: calc((100% - (var(--wpbb-per-view) - 1) * var(--wpbb-products-gap)) / var(--wpbb-per-view));
+	grid-auto-flow: column;
+	grid-template-columns: none;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+	scroll-behavior: smooth;
+	scrollbar-width: none;
+
+	&::-webkit-scrollbar {
+		display: none;
+	}
+
+	> * {
+		scroll-snap-align: start;
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 4px;
+	}
+
+	@media (max-width: 1023px) {
+		--wpbb-per-view: var(--wpbb-cols-t);
+		grid-template-columns: none;
+	}
+
+	@media (max-width: 599px) {
+		--wpbb-per-view: var(--wpbb-cols-m);
+		grid-template-columns: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wpbb-products__items {
+		scroll-behavior: auto;
+	}
+}
+
+.wpbb-products__empty {
+	margin: 0;
+	padding: var(--wpbb-space-lg);
+	border: 1px dashed var(--wpbb-border);
+	border-radius: var(--wpbb-radius);
+	color: var(--wpbb-body-text);
+}
+
+// ---------------------------------------------------------------- Card
+
+.wpbb-product {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	height: 100%;
+	box-sizing: border-box;
+	transition:
+		box-shadow var(--wpbb-duration) var(--wpbb-ease),
+		border-color var(--wpbb-duration) var(--wpbb-ease);
+}
+
+.wpbb-product__media {
+	position: relative;
+	display: block;
+	overflow: hidden;
+	aspect-ratio: var(--wpbb-product-ratio, auto);
+	background: var(--wpbb-surface-tint);
+
+	.is-style-plain & {
+		border-radius: var(--wpbb-radius);
+	}
+}
+
+.wpbb-product__img {
+	display: block;
+	width: 100%;
+	max-width: none;
+	height: 100%;
+	object-fit: cover;
+	transition:
+		opacity var(--wpbb-duration) var(--wpbb-ease),
+		transform 600ms var(--wpbb-ease);
+
+	&.is-hover {
+		position: absolute;
+		inset: 0;
+		opacity: 0;
+	}
+}
+
+.wpbb-product:hover {
+
+	.has-hover-image .wpbb-product__img.is-hover {
+		opacity: 1;
+	}
+
+	.wpbb-product__media:not(.has-hover-image) .wpbb-product__img {
+		transform: scale(1.04);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wpbb-product:hover .wpbb-product__img {
+		transform: none;
+	}
+}
+
+.wpbb-product__badge {
+	position: absolute;
+	top: 12px;
+	left: 12px;
+	padding: 4px 10px;
+	border-radius: var(--wpbb-radius-round);
+	background: var(--wpbb-brand);
+	font-size: 0.75rem;
+	font-weight: var(--wpbb-weight-bold);
+	line-height: 1.4;
+	color: var(--wpbb-ink);
+
+	&.is-out {
+		background: var(--wpbb-ink);
+		color: var(--wpbb-surface);
+	}
+}
+
+.wpbb-product__body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 6px;
+	padding: var(--wpbb-space-md) 0 0;
+
+	.is-style-card & {
+		padding: var(--wpbb-space-md) var(--wpbb-space-md) var(--wpbb-space-lg);
+	}
+}
+
+.wpbb-product__category {
+	position: relative;
+	z-index: 1;
+	font-size: 0.75rem;
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: 0.06em;
+	text-decoration: none;
+	text-transform: uppercase;
+	color: var(--wpbb-body-text);
+
+	&:hover {
+		color: var(--wpbb-brand-text);
+	}
+}
+
+.wpbb-products .wpbb-product__title {
+	margin: 0;
+	font-family: inherit;
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1.4;
+	color: var(--wpbb-ink);
+
+	a {
+		color: inherit;
+		text-decoration: none;
+
+		&::after {
+			// Whole card is clickable; other links sit above this layer.
+			content: "";
+			position: absolute;
+			inset: 0;
+		}
+
+		&:focus-visible {
+			outline: none;
+		}
+
+		&:focus-visible::after {
+			outline: 2px solid var(--wpbb-focus);
+			outline-offset: -2px;
+			border-radius: var(--wpbb-radius);
+		}
+	}
+}
+
+// Star rating — drawn here so it looks right on any page, with or without
+// WooCommerce's own stylesheet.
+.wpbb-product__rating .star-rating {
+	position: relative;
+	overflow: hidden;
+	width: 5.4em;
+	height: 1.1em;
+	margin: 0;
+	font-family: inherit;
+	font-size: 0.875rem;
+	line-height: 1.1;
+	letter-spacing: 0.08em;
+
+	&::before {
+		content: "\2605\2605\2605\2605\2605";
+		position: absolute;
+		top: 0;
+		left: 0;
+		color: var(--wpbb-border);
+	}
+
+	span {
+		position: absolute;
+		top: 0;
+		left: 0;
+		overflow: hidden;
+		height: 1.1em;
+		padding-top: 1.5em; // Hides the "Rated x out of 5" text visually.
+
+		&::before {
+			content: "\2605\2605\2605\2605\2605";
+			position: absolute;
+			top: 0;
+			left: 0;
+			color: #f5a524;
+		}
+	}
+}
+
+.wpbb-product__price {
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-bold);
+	color: var(--wpbb-ink);
+
+	del {
+		margin-right: 6px;
+		font-weight: var(--wpbb-weight-regular);
+		color: var(--wpbb-body-text);
+		opacity: 0.8;
+	}
+
+	ins {
+		text-decoration: none;
+	}
+}
+
+.wpbb-product__excerpt {
+	margin: 0;
+	font-size: var(--wpbb-small);
+	line-height: 1.6;
+	color: var(--wpbb-body-text);
+}
+
+.wpbb-product__actions {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin-top: auto;
+	padding-top: var(--wpbb-space-sm);
+
+	// "View cart" link WooCommerce adds after a successful AJAX add.
+	.added_to_cart {
+		font-size: var(--wpbb-small);
+		font-weight: var(--wpbb-weight-semibold);
+		color: var(--wpbb-brand-text);
+	}
+}
+
+.wpbb-products .wpbb-product__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 40px;
+	margin: 0;
+	padding: 8px 18px;
+	border: 1px solid var(--wpbb-ink);
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-surface);
+	font-family: inherit;
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1.2;
+	text-decoration: none;
+	white-space: nowrap;
+	color: var(--wpbb-ink);
+	transition: all var(--wpbb-duration) var(--wpbb-ease);
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+
+	&:hover {
+		background: var(--wpbb-ink);
+		color: var(--wpbb-surface);
+	}
+
+	&.loading {
+		opacity: 0.6;
+		pointer-events: none;
+	}
+
+	&.added::after {
+		content: "\2713";
+	}
+}
+
+// ---------------------------------------------------------------- List
+
+.is-layout-list .wpbb-product {
+	flex-direction: row;
+	align-items: stretch;
+
+	.wpbb-product__media {
+		flex: 0 0 min(260px, 38%);
+	}
+
+	.wpbb-product__body {
+		justify-content: center;
+		padding: var(--wpbb-space-md) var(--wpbb-space-lg);
+	}
+
+	.wpbb-product__actions {
+		margin-top: var(--wpbb-space-sm);
+	}
+}
+
+@media (max-width: 599px) {
+
+	.is-layout-list .wpbb-product {
+		flex-direction: column;
+
+		.wpbb-product__media {
+			flex-basis: auto;
+		}
+	}
+}
+
+// ---------------------------------------------------------------- Slider
+
+.is-layout-slider .wpbb-product {
+
+	@media (min-width: 782px) {
+		flex-direction: row;
+		align-items: center;
+
+		.wpbb-product__media {
+			flex: 0 0 55%;
+		}
+
+		.wpbb-product__body {
+			gap: 10px;
+			padding: var(--wpbb-space-xl);
+		}
+
+		.wpbb-product__title {
+			font-size: var(--wpbb-heading-md);
+		}
+	}
+}
+
+// ---------------------------------------------------------------- Card style
+// Last, so the hover state wins over the layout rules above.
+
+.is-style-card .wpbb-product {
+	overflow: hidden;
+	border: 1px solid var(--wpbb-border);
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-surface);
+
+	&:hover {
+		border-color: transparent;
+		box-shadow: var(--wpbb-shadow-hover);
+	}
+}

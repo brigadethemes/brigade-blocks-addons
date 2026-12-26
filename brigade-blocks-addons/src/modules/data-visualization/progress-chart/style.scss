@@ -1,0 +1,98 @@
+// Progress Chart — rings and half-circle gauges.
+
+.wpbb-progress-chart {
+	--wpbb-chart-1: var(--wpbb-brand);
+	--wpbb-chart-2: var(--wpbb-ink);
+	--wpbb-chart-3: #2a9d8f;
+	--wpbb-chart-4: #e9a23b;
+	--wpbb-chart-5: #4f7fd6;
+	--wpbb-chart-6: #9b6bc6;
+	--wpbb-chart-7: #6d7174;
+	--wpbb-chart-8: #d9486f;
+	--wpbb-dial-size: 160px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: var(--wpbb-space-xl);
+	font-family: var(--wpbb-font-family);
+	color: var(--wpbb-ink);
+}
+
+.wpbb-progress-chart__item {
+	display: flex;
+	flex: 0 1 var(--wpbb-dial-size);
+	flex-direction: column;
+	align-items: center;
+	gap: var(--wpbb-space-sm);
+	min-width: 0;
+	text-align: center;
+}
+
+.wpbb-progress-chart__dial {
+	position: relative;
+	width: min(var(--wpbb-dial-size), 100%);
+	container-type: inline-size;
+
+	svg {
+		display: block;
+		width: 100%;
+		height: auto;
+		overflow: visible;
+	}
+}
+
+.wpbb-progress-chart__track,
+.wpbb-progress-chart__bar {
+	fill: none;
+	stroke-width: var(--wpbb-dial-width, 10);
+}
+
+.wpbb-progress-chart__track {
+	stroke: var(--wpbb-surface-tint);
+}
+
+.wpbb-progress-chart__bar {
+	stroke: var(--wpbb-c);
+	stroke-dasharray: var(--wpbb-share) 100;
+	transition: stroke-dasharray 1200ms var(--wpbb-ease);
+
+	.has-round-caps & {
+		stroke-linecap: round;
+	}
+}
+
+.wpbb-progress-chart__value {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 20cqi;
+	font-weight: var(--wpbb-weight-bold);
+	line-height: 1;
+	font-variant-numeric: tabular-nums;
+
+	.is-shape-semicircle & {
+		align-items: flex-end;
+		padding-bottom: 4%;
+	}
+}
+
+.wpbb-progress-chart__label {
+	margin: 0;
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-semibold);
+}
+
+// Entrance animation (view.js adds .is-armed, then .is-visible).
+.wpbb-progress-chart.is-armed:not(.is-visible) .wpbb-progress-chart__bar {
+	stroke-dasharray: 0 100;
+	transition: none; // Snap to empty; only the fill animates.
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wpbb-progress-chart__bar {
+		transition: none;
+	}
+}

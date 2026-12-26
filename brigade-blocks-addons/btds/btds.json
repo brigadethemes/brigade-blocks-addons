@@ -1,0 +1,12 @@
+{
+	"btds": "1.2.0",
+	"namespace": "BlocksAddons",
+	"phpNamespace": "WPBB\\BTDS",
+	"textDomain": "brigade-blocks-addons",
+	"pluginCss": [
+		{
+			"from": "plugins/blocks-addons.css",
+			"to": "../assets/css/admin.css"
+		}
+	]
+}

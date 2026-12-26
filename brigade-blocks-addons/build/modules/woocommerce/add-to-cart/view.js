@@ -1,0 +1,1 @@
+document.addEventListener("input",t=>{const a=t.target.closest(".wpbb-add-to-cart .qty");if(!a)return;const e=a.closest(".wpbb-add-to-cart__form")?.querySelector(".ajax_add_to_cart");e&&(e.dataset.quantity=String(Math.max(1,parseInt(a.value,10)||1)))});

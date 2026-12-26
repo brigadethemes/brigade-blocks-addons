@@ -1,0 +1,131 @@
+// Icon Box — Dinox service card: white surface, 1px border, 6px radius, tinted
+// badge.
+.wpbb-icon-box {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-lg);
+	height: 100%;
+	box-sizing: border-box;
+	font-family: var(--wpbb-font-family);
+	transition:
+		box-shadow var(--wpbb-duration) var(--wpbb-ease),
+		border-color var(--wpbb-duration) var(--wpbb-ease),
+		transform var(--wpbb-duration) var(--wpbb-ease);
+
+	&.is-variant-card {
+		padding: min(var(--wpbb-space-xl), 11%); // % of the column: tighter in narrow grids.
+		border: 1px solid var(--wpbb-border);
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface);
+	}
+
+	&.is-variant-tinted {
+		padding: min(var(--wpbb-space-xl), 11%); // % of the column: tighter in narrow grids.
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface-tint);
+	}
+
+	&.is-layout-left {
+		flex-direction: row;
+		align-items: flex-start;
+		gap: var(--wpbb-space-md);
+	}
+
+	&.has-text-align-center {
+		align-items: center;
+		text-align: center;
+	}
+
+	&.is-linked:hover {
+		border-color: transparent;
+		box-shadow: var(--wpbb-shadow-hover);
+		transform: translateY(-4px);
+
+		.wpbb-badge.is-style-warm,
+		.wpbb-badge.is-style-cool {
+			background: var(--wpbb-brand);
+			color: var(--wpbb-surface);
+		}
+	}
+
+	// Plain boxes don't lift — there is no surface to lift.
+	&.is-variant-plain.is-linked:hover {
+		box-shadow: none;
+		transform: none;
+	}
+}
+
+.wpbb-icon-box__body {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-sm);
+	min-width: 0;
+
+	.has-text-align-center & {
+		align-items: center;
+	}
+}
+
+.wpbb-icon-box .wpbb-icon-box__title {
+	margin: 0;
+	font-family: inherit;
+	font-size: var(--wpbb-heading-md);
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: -0.01em;
+	line-height: 1.33;
+	color: var(--wpbb-ink);
+	overflow-wrap: break-word;
+	hyphens: auto;
+
+	a {
+		color: inherit;
+		text-decoration: none;
+	}
+}
+
+.wpbb-icon-box .wpbb-icon-box__text {
+	margin: 0;
+	font-size: var(--wpbb-body);
+	line-height: 1.5;
+	color: var(--wpbb-body-text);
+}
+
+.wpbb-icon-box__more {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--wpbb-space-sm);
+	margin-top: var(--wpbb-space-sm);
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-brand-text);
+	text-decoration: none;
+
+	.wpbb-icon {
+		transition: transform var(--wpbb-duration) var(--wpbb-ease);
+	}
+
+	.wpbb-icon-box:hover & .wpbb-icon {
+		transform: translateX(3px);
+	}
+}
+
+// Stretched link: the single anchor covers the whole card.
+.wpbb-icon-box__stretched {
+
+	&::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		z-index: 1;
+		border-radius: var(--wpbb-radius);
+	}
+
+	&:focus-visible {
+		outline: none;
+
+		&::after {
+			outline: 2px solid var(--wpbb-focus);
+			outline-offset: 2px;
+		}
+	}
+}

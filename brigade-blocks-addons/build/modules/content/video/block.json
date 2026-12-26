@@ -1,0 +1,124 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/video",
+  "version": "1.0.0",
+  "title": "Video",
+  "category": "brigade-blocks-addons",
+  "description": "YouTube, Vimeo or self-hosted video. External players load only when clicked, keeping pages fast and privacy-friendly.",
+  "keywords": [
+    "brigade",
+    "video",
+    "youtube",
+    "vimeo",
+    "embed"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "url": {
+      "type": "string",
+      "default": ""
+    },
+    "videoId": {
+      "type": "integer",
+      "default": 0
+    },
+    "posterId": {
+      "type": "integer",
+      "default": 0
+    },
+    "poster": {
+      "type": "string",
+      "default": ""
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "aspectRatio": {
+      "type": "string",
+      "enum": [
+        "16/9",
+        "4/3",
+        "1/1",
+        "9/16",
+        "21/9"
+      ],
+      "default": "16/9"
+    },
+    "facade": {
+      "type": "boolean",
+      "default": true
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": false
+    },
+    "muted": {
+      "type": "boolean",
+      "default": false
+    },
+    "loop": {
+      "type": "boolean",
+      "default": false
+    },
+    "controls": {
+      "type": "boolean",
+      "default": true
+    },
+    "rounded": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@outer"
+        ]
+      },
+      "elements": {
+        "frame": {
+          "label": "Player",
+          "selector": ".wpbb-video__frame",
+          "groups": [
+            "border",
+            "radius",
+            "shadow"
+          ],
+          "default": true
+        },
+        "play": {
+          "label": "Play button",
+          "selector": ".wpbb-video__play",
+          "groups": [
+            "color",
+            "background",
+            "dimensions",
+            "shadow",
+            "border",
+            "radius"
+          ],
+          "states": {
+            "hover": ".wpbb-video__facade:hover &"
+          }
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "wpbb-editor",
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

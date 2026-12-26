@@ -1,0 +1,67 @@
+// Breadcrumbs — small grey links, ink current page, light separators.
+
+.wpbb-breadcrumbs {
+	font-family: var(--wpbb-font-family);
+	font-size: var(--wpbb-small);
+	line-height: 1.5;
+}
+
+.wpbb-breadcrumbs__list {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 0;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.wpbb-breadcrumbs.is-justify-center .wpbb-breadcrumbs__list {
+	justify-content: center;
+}
+
+.wpbb-breadcrumbs.is-justify-right .wpbb-breadcrumbs__list {
+	justify-content: flex-end;
+}
+
+.wpbb-breadcrumbs__item {
+	display: inline-flex;
+	align-items: center;
+	margin: 0;
+	padding: 0;
+}
+
+.wpbb-breadcrumbs__link {
+	display: inline-flex;
+	align-items: center;
+	color: var(--wpbb-body-text);
+	text-decoration: none;
+
+	&:hover {
+		color: var(--wpbb-brand-text);
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+
+	.wpbb-icon {
+		display: block;
+	}
+}
+
+.wpbb-breadcrumbs__current {
+	display: inline-flex;
+	align-items: center;
+	color: var(--wpbb-ink);
+	font-weight: var(--wpbb-weight-medium);
+}
+
+.wpbb-breadcrumbs__sep {
+	margin: 0 10px;
+	color: var(--wpbb-border);
+	color: color-mix(in srgb, var(--wpbb-body-text) 55%, transparent);
+}

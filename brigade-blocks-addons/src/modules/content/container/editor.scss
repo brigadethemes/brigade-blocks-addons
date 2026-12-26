@@ -1,0 +1,71 @@
+// Container — editor-only affordances. Kept quiet: a faint outline shows each
+// container's bounds, and only the selected one (or the one being edited
+// inside)
+// is highlighted.
+.editor-styles-wrapper {
+
+	.wpbb-container {
+		outline: 1px dashed rgba(35, 36, 57, 0.12);
+		outline-offset: -1px;
+	}
+
+	.wpbb-container.is-hovered:not(.is-selected) {
+		outline-color: rgba(242, 100, 64, 0.45);
+	}
+
+	.wpbb-container.has-child-selected {
+		outline-color: rgba(242, 100, 64, 0.3);
+	}
+
+	// Nested containers use the cool accent so levels read apart.
+	.wpbb-container--nested.is-hovered:not(.is-selected) {
+		outline-color: rgba(44, 45, 69, 0.4);
+	}
+
+	// Empty: keep the container visible and easy to fill.
+	.wpbb-container--empty {
+		min-height: 96px;
+		padding: 16px;
+		align-items: center;
+		justify-content: center;
+		background-color: rgba(242, 246, 246, 0.6);
+	}
+
+	.wpbb-container--empty.wpbb-container--boxed > .wpbb-container__inner {
+		justify-content: center;
+	}
+
+	// The appender is not a real item: don't let it take a flex share or a grid
+	// cell (directly in the container, or in the boxed inner wrapper).
+	.wpbb-container--flex > .block-list-appender {
+		align-self: center;
+	}
+
+	.wpbb-container--grid > .block-list-appender {
+		grid-column: 1 / -1;
+	}
+
+	.wpbb-container--flex > .wpbb-container__inner > .block-list-appender {
+		align-self: center;
+	}
+
+	.wpbb-container--grid > .wpbb-container__inner > .block-list-appender {
+		grid-column: 1 / -1;
+	}
+}
+
+// Layout summary in the block toolbar.
+.wpbb-container-summary {
+	display: inline-flex;
+	align-items: center;
+	height: 100%;
+	padding: 0 8px;
+	font-size: 12px;
+	white-space: nowrap;
+	color: #6d7174;
+}
+
+// Preset picker.
+.wp-block-wpbb-container .block-editor-block-variation-picker__variations svg {
+	fill: currentcolor;
+}

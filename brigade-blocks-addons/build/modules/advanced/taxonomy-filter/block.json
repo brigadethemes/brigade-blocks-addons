@@ -1,0 +1,123 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/taxonomy-filter",
+  "version": "1.0.0",
+  "title": "Taxonomy Filter",
+  "category": "brigade-blocks-addons",
+  "description": "Categories, tags or any taxonomy as chips, a list or a dropdown, linking to their archives and highlighting the current one.",
+  "keywords": [
+    "brigade",
+    "taxonomy",
+    "filter",
+    "categories",
+    "tags",
+    "terms",
+    "category list",
+    "chips",
+    "archive"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "taxonomy": {
+      "type": "string",
+      "default": "category"
+    },
+    "display": {
+      "type": "string",
+      "enum": [
+        "chips",
+        "list",
+        "dropdown"
+      ],
+      "default": "chips"
+    },
+    "include": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "integer"
+      }
+    },
+    "parentOnly": {
+      "type": "boolean",
+      "default": false
+    },
+    "hideEmpty": {
+      "type": "boolean",
+      "default": true
+    },
+    "orderBy": {
+      "type": "string",
+      "enum": [
+        "name",
+        "count"
+      ],
+      "default": "name"
+    },
+    "number": {
+      "type": "integer",
+      "default": 20
+    },
+    "showCount": {
+      "type": "boolean",
+      "default": false
+    },
+    "showAll": {
+      "type": "boolean",
+      "default": true
+    },
+    "allLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "label": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "item": {
+          "label": "Items",
+          "selector": ".wpbb-terms__link",
+          "groups": [
+            "@control"
+          ],
+          "states": {
+            "hover": ":hover",
+            "active": "[aria-current]"
+          },
+          "default": true
+        },
+        "count": {
+          "label": "Counts",
+          "selector": ".wpbb-terms__count",
+          "groups": [
+            "@text"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "wpbb-editor",
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

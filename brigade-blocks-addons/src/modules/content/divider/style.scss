@@ -1,0 +1,58 @@
+// Divider — Dinox line-grey by default; brand or ink for emphasis.
+.wpbb-divider {
+	--wpbb-divider-color: var(--wpbb-border);
+	--wpbb-divider-style: solid;
+	--wpbb-divider-weight: 1px;
+	--wpbb-divider-width: 100%;
+	display: flex;
+	justify-content: center;
+	padding: var(--wpbb-space-sm) 0;
+
+	&.is-justify-left {
+		justify-content: flex-start;
+	}
+
+	&.is-justify-right {
+		justify-content: flex-end;
+	}
+
+	&.is-color-brand {
+		--wpbb-divider-color: var(--wpbb-brand);
+	}
+
+	&.is-color-ink {
+		--wpbb-divider-color: var(--wpbb-ink);
+	}
+}
+
+.wpbb-divider__inner {
+	display: flex;
+	align-items: center;
+	gap: var(--wpbb-space-md);
+	width: var(--wpbb-divider-width);
+}
+
+.wpbb-divider__line {
+	flex: 1 1 auto;
+	border-top: var(--wpbb-divider-weight) var(--wpbb-divider-style) var(--wpbb-divider-color);
+}
+
+// "double" needs room for two strokes.
+.wpbb-divider.is-line-double .wpbb-divider__line {
+	border-top-width: max(3px, var(--wpbb-divider-weight));
+}
+
+.wpbb-divider__text {
+	flex: 0 0 auto;
+	font-family: var(--wpbb-font-family);
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--wpbb-ink);
+}
+
+.wpbb-divider__icon {
+	flex: 0 0 auto;
+	color: var(--wpbb-brand);
+}

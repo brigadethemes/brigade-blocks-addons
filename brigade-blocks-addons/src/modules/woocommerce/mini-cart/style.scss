@@ -1,0 +1,305 @@
+// Mini Cart — header cart button and slide-in cart drawer.
+
+.wpbb-minicart {
+	position: relative;
+	// Block-level, so it lines up with the content column in constrained layouts
+	// (an inline box ignores their auto margins); in header rows it is a normal
+	// flex item and sizes to its content.
+	display: flex;
+	font-family: var(--wpbb-font-family);
+}
+
+.wpbb-minicart__toggle {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px;
+	border-radius: var(--wpbb-radius);
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	text-decoration: none;
+	color: var(--wpbb-ink);
+	cursor: pointer;
+	transition: background var(--wpbb-duration) var(--wpbb-ease);
+
+	&:hover {
+		background: var(--wpbb-surface-tint);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+
+	svg {
+		display: block;
+		flex: 0 0 auto;
+	}
+}
+
+.wpbb-minicart__count {
+	position: absolute;
+	top: 0;
+	left: 22px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	min-width: 18px;
+	height: 18px;
+	padding: 0 5px;
+	border-radius: var(--wpbb-radius-round);
+	background: var(--wpbb-brand);
+	font-size: 0.6875rem;
+	font-weight: var(--wpbb-weight-bold);
+	line-height: 1;
+	color: var(--wpbb-ink);
+}
+
+.hide-empty-count .wpbb-minicart__count[data-count="0"] {
+	display: none;
+}
+
+.wpbb-minicart__total .amount {
+	font-weight: var(--wpbb-weight-bold);
+}
+
+// ---------------------------------------------------------------- Drawer
+
+.wpbb-minicart-open,
+.wpbb-minicart-open body {
+	overflow: hidden;
+}
+
+.wpbb-minicart__drawer {
+	position: fixed;
+	z-index: 100000;
+	inset: 0;
+
+	&[hidden] {
+		display: none;
+	}
+}
+
+.wpbb-minicart__backdrop {
+	position: absolute;
+	inset: 0;
+	background: rgba(15, 18, 32, 0.5);
+	opacity: 0;
+	transition: opacity 250ms var(--wpbb-ease);
+
+	.is-open & {
+		opacity: 1;
+	}
+}
+
+.wpbb-minicart__panel {
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	width: min(420px, 100vw);
+	overflow-y: auto;
+	padding: var(--wpbb-space-lg);
+	background: var(--wpbb-surface);
+	box-shadow: -12px 0 40px rgba(15, 18, 32, 0.18);
+	color: var(--wpbb-ink);
+	transform: translateX(100%);
+	transition: transform 300ms var(--wpbb-ease);
+
+	&:focus {
+		outline: none;
+	}
+
+	.is-open & {
+		transform: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wpbb-minicart__backdrop,
+	.wpbb-minicart__panel {
+		transition: none;
+	}
+}
+
+.wpbb-minicart__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: var(--wpbb-space-md);
+	padding-bottom: var(--wpbb-space-md);
+	border-bottom: 1px solid var(--wpbb-border);
+}
+
+.wpbb-minicart .wpbb-minicart__title {
+	margin: 0;
+	font-family: inherit;
+	font-size: 1.25rem;
+	font-weight: var(--wpbb-weight-bold);
+	color: var(--wpbb-ink);
+}
+
+.wpbb-minicart .wpbb-minicart__close {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: var(--wpbb-radius);
+	background: transparent;
+	color: var(--wpbb-ink);
+	cursor: pointer;
+
+	&:hover {
+		background: var(--wpbb-surface-tint);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+}
+
+// WooCommerce's mini cart template, styled here so it looks right with
+// any theme.
+.wpbb-minicart .widget_shopping_cart_content {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	font-size: var(--wpbb-small);
+
+	.woocommerce-mini-cart {
+		flex: 1;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.woocommerce-mini-cart-item {
+		position: relative;
+		display: block;
+		min-height: 64px;
+		margin: 0;
+		padding: 12px 32px 12px 80px;
+		border-bottom: 1px solid var(--wpbb-border);
+
+		> a:not(.remove) {
+			display: block;
+			font-weight: var(--wpbb-weight-semibold);
+			text-decoration: none;
+			color: var(--wpbb-ink);
+		}
+
+		img {
+			position: absolute;
+			top: 12px;
+			left: 0;
+			width: 64px;
+			height: 64px;
+			margin: 0;
+			border-radius: calc(var(--wpbb-radius) - 2px);
+			object-fit: cover;
+		}
+
+		.quantity {
+			display: block;
+			margin-top: 4px;
+			color: var(--wpbb-body-text);
+		}
+
+		dl.variation {
+			margin: 4px 0 0;
+			color: var(--wpbb-body-text);
+
+			dt,
+			dd,
+			p {
+				display: inline;
+				margin: 0;
+			}
+		}
+	}
+
+	a.remove {
+		position: absolute;
+		top: 12px;
+		right: 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 24px;
+		height: 24px;
+		border-radius: var(--wpbb-radius-round);
+		font-size: 1.125rem;
+		line-height: 1;
+		text-decoration: none;
+		color: var(--wpbb-body-text);
+
+		&:hover {
+			background: var(--wpbb-surface-tint);
+			color: var(--wpbb-ink);
+		}
+	}
+
+	.woocommerce-mini-cart__total {
+		display: flex;
+		justify-content: space-between;
+		margin: 0;
+		padding: var(--wpbb-space-md) 0;
+		font-size: var(--wpbb-body);
+		color: var(--wpbb-ink);
+	}
+
+	.woocommerce-mini-cart__buttons {
+		display: flex;
+		flex-direction: column;
+		gap: 10px;
+		margin: 0;
+
+		.button {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			min-height: 48px;
+			margin: 0;
+			border: 1px solid var(--wpbb-ink);
+			border-radius: var(--wpbb-radius);
+			background: var(--wpbb-surface);
+			font-weight: var(--wpbb-weight-semibold);
+			text-decoration: none;
+			color: var(--wpbb-ink);
+
+			&.checkout {
+				background: var(--wpbb-ink);
+				color: var(--wpbb-surface);
+			}
+
+			&:hover {
+				border-color: var(--wpbb-brand);
+				background: var(--wpbb-brand);
+				color: var(--wpbb-ink);
+			}
+
+			&:focus-visible {
+				outline: 2px solid var(--wpbb-focus);
+				outline-offset: 2px;
+			}
+		}
+	}
+
+	.woocommerce-mini-cart__empty-message {
+		margin: var(--wpbb-space-xl) 0;
+		text-align: center;
+		color: var(--wpbb-body-text);
+	}
+}

@@ -1,0 +1,133 @@
+// Product Search — one field with an optional category dropdown and a button.
+
+.wpbb-product-search {
+	font-family: var(--wpbb-font-family);
+}
+
+.wpbb-product-search__form {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin: 0;
+}
+
+.wpbb-product-search__label {
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-ink);
+}
+
+.wpbb-product-search__field {
+	display: flex;
+	align-items: stretch;
+	overflow: hidden;
+	min-height: 48px;
+	border: 1px solid var(--wpbb-border);
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-surface);
+	transition:
+		border-color var(--wpbb-duration) var(--wpbb-ease),
+		box-shadow var(--wpbb-duration) var(--wpbb-ease);
+
+	&:focus-within {
+		border-color: var(--wpbb-ink);
+		box-shadow: 0 0 0 3px color-mix(in srgb, var(--wpbb-focus) 25%, transparent);
+	}
+
+	.is-shape-pill & {
+		border-radius: var(--wpbb-radius-round);
+	}
+
+	.is-shape-square & {
+		border-radius: 0;
+	}
+
+	input[type="search"] {
+		flex: 1;
+		padding: 0 16px;
+
+		&::placeholder {
+			color: var(--wpbb-body-text);
+			opacity: 0.8;
+		}
+	}
+
+	input[type="search"],
+	select {
+		min-width: 0;
+		margin: 0;
+		border: 0;
+		border-radius: 0;
+		background: transparent;
+		box-shadow: none;
+		font-family: inherit;
+		font-size: var(--wpbb-body);
+		color: var(--wpbb-ink);
+
+		&:focus {
+			outline: none;
+		}
+	}
+}
+
+.is-shape-pill .wpbb-product-search__field input[type="search"]:first-child {
+	padding-left: 22px;
+}
+
+.wpbb-product-search__field .wpbb-product-search__cat {
+	flex: 0 1 180px;
+	padding: 0 12px 0 16px;
+	border-right: 1px solid var(--wpbb-border);
+	cursor: pointer;
+}
+
+.wpbb-product-search .wpbb-product-search__button {
+	display: inline-flex;
+	flex: 0 0 auto;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	min-width: 40px;
+	margin: 4px;
+	padding: 0 16px;
+	border: 0;
+	border-radius: calc(var(--wpbb-radius) - 3px);
+	background: var(--wpbb-ink);
+	font-family: inherit;
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-surface);
+	cursor: pointer;
+	transition:
+		background var(--wpbb-duration) var(--wpbb-ease),
+		color var(--wpbb-duration) var(--wpbb-ease);
+
+	.is-shape-pill & {
+		border-radius: var(--wpbb-radius-round);
+	}
+
+	.is-shape-square & {
+		border-radius: 0;
+	}
+
+	&:hover {
+		background: var(--wpbb-brand);
+		color: var(--wpbb-ink);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+
+	svg {
+		display: block;
+	}
+}
+
+@media (max-width: 599px) {
+
+	.wpbb-product-search__field .wpbb-product-search__cat {
+		flex-basis: 110px;
+	}
+}

@@ -1,0 +1,10 @@
+// Editor: headers are not <summary>, so restore the pointer only on the
+// collapse button.
+.editor-styles-wrapper .wpbb-accordion__header {
+	cursor: default;
+}
+
+.editor-styles-wrapper .wpbb-accordion__icon:focus-visible {
+	outline: 2px solid var(--wpbb-focus, #232439);
+	outline-offset: 2px;
+}

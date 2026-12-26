@@ -1,0 +1,111 @@
+// Dinox form controls, shared by the Login Form and Form Styler blocks.
+
+@mixin label {
+	display: block;
+	margin: 0 0 6px;
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1.4;
+	color: var(--wpbb-ink);
+}
+
+// Field variants, set on the block wrapper through its .is-fields-* class:
+// outline (default), filled, underline. The field mixin reads these variables.
+@mixin field-variants {
+
+	&.is-fields-filled {
+		--wpbb-field-border: transparent;
+		--wpbb-field-bg: var(--wpbb-surface-tint);
+		--wpbb-field-bg-focus: var(--wpbb-surface);
+	}
+
+	&.is-fields-underline {
+		--wpbb-field-border-width: 0 0 1px;
+		--wpbb-field-radius: 0;
+		--wpbb-field-padding-x: 0;
+		--wpbb-field-bg: transparent;
+		--wpbb-field-ring: 0 1px 0 0 var(--wpbb-ink);
+	}
+}
+
+// A text-like field.
+@mixin field {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 100%;
+	min-height: 48px;
+	margin: 0;
+	padding: 10px var(--wpbb-field-padding-x, 14px);
+	border-width: var(--wpbb-field-border-width, 1px);
+	border-style: solid;
+	border-color: var(--wpbb-field-border, var(--wpbb-border));
+	border-radius: var(--wpbb-field-radius, var(--wpbb-radius));
+	background: var(--wpbb-field-bg, var(--wpbb-surface));
+	box-shadow: none;
+	font-family: inherit;
+	font-size: var(--wpbb-body);
+	line-height: 1.4;
+	color: var(--wpbb-ink);
+	transition:
+		border-color var(--wpbb-duration) var(--wpbb-ease),
+		box-shadow var(--wpbb-duration) var(--wpbb-ease),
+		background var(--wpbb-duration) var(--wpbb-ease);
+
+	&::placeholder {
+		color: var(--wpbb-body-text);
+		opacity: 0.75;
+	}
+
+	&:focus {
+		border-color: var(--wpbb-ink);
+		outline: none;
+		background: var(--wpbb-field-bg-focus, var(--wpbb-field-bg, var(--wpbb-surface)));
+		box-shadow: var(--wpbb-field-ring, 0 0 0 3px color-mix(in srgb, var(--wpbb-focus) 25%, transparent));
+	}
+}
+
+@mixin button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	box-sizing: border-box;
+	min-height: 48px;
+	margin: 0;
+	padding: 0 28px;
+	border: 1px solid var(--wpbb-ink);
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-ink);
+	font-family: inherit;
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1.2;
+	text-decoration: none;
+	color: var(--wpbb-surface);
+	cursor: pointer;
+	transition: all var(--wpbb-duration) var(--wpbb-ease);
+
+	&:hover {
+		border-color: var(--wpbb-brand);
+		background: var(--wpbb-brand);
+		color: var(--wpbb-ink);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+
+	&:disabled {
+		opacity: 0.6;
+		cursor: wait;
+	}
+}
+
+@mixin notice {
+	margin: 0;
+	padding: 12px 16px;
+	border-radius: var(--wpbb-radius);
+	font-size: var(--wpbb-small);
+	line-height: 1.5;
+}

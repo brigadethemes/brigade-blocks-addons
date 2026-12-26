@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/shortcode",
+  "version": "1.0.0",
+  "title": "Shortcode",
+  "category": "brigade-blocks-addons",
+  "description": "Run a shortcode from any plugin or theme, with spacing controls.",
+  "keywords": [
+    "brigade",
+    "shortcode",
+    "embed"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "text": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "className": true,
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container",
+          "@textLinks"
+        ]
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "render": "file:./render.php"
+}

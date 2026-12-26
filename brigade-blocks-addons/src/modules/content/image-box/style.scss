@@ -1,0 +1,146 @@
+.wpbb-image-box__media {
+	overflow: hidden;
+	background: var(--wpbb-surface-tint);
+
+	img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		max-width: none;
+		object-fit: cover;
+		transition: transform 600ms var(--wpbb-ease);
+	}
+}
+
+.wpbb-image-box__body {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-sm);
+	padding: min(var(--wpbb-space-lg), 9%);
+}
+
+// Image Box — stacked card (image over white body) or overlay (text on overlay
+// scrim).
+.wpbb-image-box {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	overflow: hidden;
+	border: 1px solid var(--wpbb-border);
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-surface);
+	font-family: var(--wpbb-font-family);
+	transition:
+		box-shadow var(--wpbb-duration) var(--wpbb-ease),
+		transform var(--wpbb-duration) var(--wpbb-ease);
+
+	&.has-text-align-center {
+		text-align: center;
+
+		.wpbb-image-box__body {
+			align-items: center;
+		}
+	}
+
+	&.is-linked:hover {
+		box-shadow: var(--wpbb-shadow-hover);
+		transform: translateY(-4px);
+
+		.wpbb-image-box__media img {
+			transform: scale(1.04);
+		}
+	}
+}
+
+.wpbb-image-box__pick.components-button {
+	flex-direction: column;
+	justify-content: center;
+	gap: var(--wpbb-space-sm);
+	width: 100%;
+	height: 100%;
+	min-height: 160px;
+	color: var(--wpbb-body-text);
+}
+
+.wpbb-image-box .wpbb-image-box__title {
+	margin: 0;
+	font-family: inherit;
+	font-size: var(--wpbb-heading-md);
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: -0.01em;
+	line-height: 1.33;
+	color: var(--wpbb-ink);
+	overflow-wrap: break-word;
+	hyphens: auto;
+
+	a {
+		color: inherit;
+		text-decoration: none;
+	}
+}
+
+.wpbb-image-box .wpbb-image-box__text {
+	margin: 0;
+	font-size: var(--wpbb-body);
+	line-height: 1.5;
+	color: var(--wpbb-body-text);
+}
+
+.wpbb-image-box__more {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--wpbb-space-sm);
+	margin-top: var(--wpbb-space-sm);
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-brand-text);
+	text-decoration: none;
+}
+
+.wpbb-image-box__stretched {
+
+	&::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		z-index: 2;
+	}
+
+	&:focus-visible {
+		outline: none;
+
+		&::after {
+			outline: 2px solid var(--wpbb-focus);
+			outline-offset: -2px;
+			border-radius: var(--wpbb-radius);
+		}
+	}
+}
+
+// Overlay: text sits on the Dinox scrim over the image.
+.wpbb-image-box.is-layout-overlay {
+	border: 0;
+	background: var(--wpbb-ink);
+
+	.wpbb-image-box__media {
+		min-height: 100%;
+	}
+
+	.wpbb-image-box__body {
+		position: absolute;
+		inset: auto 0 0;
+		z-index: 1;
+		padding: var(--wpbb-space-xl) var(--wpbb-space-lg) var(--wpbb-space-lg);
+		background: linear-gradient(to top, var(--wpbb-overlay) 40%, rgba(11, 18, 24, 0));
+	}
+
+	.wpbb-image-box__title,
+	.wpbb-image-box__text,
+	.wpbb-image-box__more {
+		color: var(--wpbb-surface);
+	}
+
+	.wpbb-image-box__text {
+		opacity: 0.88;
+	}
+}

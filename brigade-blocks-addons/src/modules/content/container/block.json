@@ -1,0 +1,63 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/container",
+	"version": "1.1.0",
+	"title": "Container",
+	"category": "brigade-blocks-addons",
+	"description": "A flexible layout wrapper for any blocks: flex or grid, full-width or boxed content, nesting, backgrounds, overlays, borders, shadows, positioning and per-device settings.",
+	"keywords": [
+		"brigade",
+		"container",
+		"section",
+		"wrapper",
+		"row",
+		"column",
+		"flex",
+		"grid",
+		"layout",
+		"columns"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"tagName": {
+			"type": "string",
+			"enum": [
+				"div",
+				"section",
+				"article",
+				"aside",
+				"header",
+				"footer",
+				"main",
+				"nav"
+			],
+			"default": "div"
+		},
+		"layoutType": { "type": "string", "enum": [ "flex", "grid" ] },
+		"contentWidth": {
+			"type": "string",
+			"enum": [ "full", "boxed" ],
+			"default": "full"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [ "wide", "full" ],
+		"wpbbStyle": {
+			"root": {
+				"label": "Container",
+				"groups": [ "@container", "@textLinks", "@layout" ],
+				"states": [ "hover", "focus" ],
+				"overlay": true,
+				"layoutAttribute": "layoutType",
+				"contentAttribute": "contentWidth"
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [ "wpbb-editor", "file:./index.css" ],
+	"style": [ "wpbb-tokens", "file:./style-index.css" ],
+	"render": "file:./render.php"
+}

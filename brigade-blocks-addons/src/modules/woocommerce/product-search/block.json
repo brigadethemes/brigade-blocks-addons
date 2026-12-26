@@ -1,0 +1,70 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/product-search",
+	"version": "1.0.0",
+	"title": "Product Search",
+	"category": "brigade-blocks-addons",
+	"description": "A WooCommerce product search box, with an optional category dropdown.",
+	"keywords": [ "brigade", "woocommerce", "search", "product search", "shop" ],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"placeholder": {
+			"type": "string",
+			"default": ""
+		},
+		"buttonText": {
+			"type": "string",
+			"default": ""
+		},
+		"buttonStyle": {
+			"type": "string",
+			"enum": [ "icon", "text" ],
+			"default": "icon"
+		},
+		"showCategories": {
+			"type": "boolean",
+			"default": false
+		},
+		"shape": {
+			"type": "string",
+			"enum": [ "rounded", "pill", "square" ],
+			"default": "rounded"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [ "wide", "full" ],
+		"wpbbStyle": {
+			"root": {
+				"groups": [ "@container" ]
+			},
+			"elements": {
+				"field": {
+					"label": "Field",
+					"selector": ".wpbb-product-search__field",
+					"groups": [ "@control" ],
+					"states": {
+						"focus": ":focus-within"
+					},
+					"default": true
+				},
+				"button": {
+					"label": "Button",
+					"selector": ".wpbb-product-search__button",
+					"groups": [ "@control" ],
+					"states": [ "hover", "focus" ]
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [ "wpbb-editor", "file:./index.css" ],
+	"style": [ "wpbb-tokens", "file:./style-index.css" ],
+	"render": "file:./render.php"
+}

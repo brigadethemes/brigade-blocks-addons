@@ -1,0 +1,122 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/progress-bar",
+	"version": "1.0.0",
+	"title": "Progress Bar",
+	"category": "brigade-blocks-addons",
+	"description": "A labelled progress or skill bar that fills when scrolled into view.",
+	"keywords": [
+		"brigade",
+		"progress",
+		"skill",
+		"bar",
+		"percentage"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"value": {
+			"type": "integer",
+			"default": 75
+		},
+		"showValue": {
+			"type": "boolean",
+			"default": true
+		},
+		"valuePosition": {
+			"type": "string",
+			"enum": [
+				"above",
+				"inside"
+			],
+			"default": "above"
+		},
+		"color": {
+			"type": "string",
+			"enum": [
+				"brand",
+				"ink",
+				"mint"
+			],
+			"default": "brand"
+		},
+		"size": {
+			"type": "string",
+			"enum": [
+				"sm",
+				"md",
+				"lg"
+			],
+			"default": "md"
+		},
+		"striped": {
+			"type": "boolean",
+			"default": false
+		},
+		"animate": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@outer"
+				]
+			},
+			"elements": {
+				"bar": {
+					"label": "Bar",
+					"selector": ".wpbb-progress__bar",
+					"groups": [
+						"background",
+						"radius",
+						"shadow"
+					],
+					"default": true
+				},
+				"track": {
+					"label": "Track",
+					"selector": ".wpbb-progress__track",
+					"groups": [
+						"background",
+						"radius",
+						"border",
+						"dimensions"
+					]
+				},
+				"label": {
+					"label": "Label",
+					"selector": ".wpbb-progress__label",
+					"groups": [
+						"@text"
+					]
+				},
+				"value": {
+					"label": "Percentage",
+					"selector": ".wpbb-progress__value",
+					"groups": [
+						"@text"
+					]
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"wpbb-editor"
+	],
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

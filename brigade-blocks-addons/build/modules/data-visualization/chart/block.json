@@ -1,0 +1,227 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/chart",
+  "version": "1.0.0",
+  "title": "Chart",
+  "category": "brigade-blocks-addons",
+  "description": "Bar, horizontal bar, line, area, pie, doughnut or radar chart, from your own numbers or a CSV / Google Sheets link. Lightweight SVG, readable by screen readers, no chart library.",
+  "keywords": [
+    "brigade",
+    "chart",
+    "graph",
+    "bar chart",
+    "line chart",
+    "pie chart",
+    "doughnut",
+    "donut",
+    "radar",
+    "spider chart",
+    "google sheets",
+    "csv",
+    "area chart",
+    "data",
+    "statistics"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "chartType": {
+      "type": "string",
+      "enum": [
+        "bar",
+        "bar-horizontal",
+        "line",
+        "area",
+        "pie",
+        "doughnut",
+        "radar"
+      ],
+      "default": "bar"
+    },
+    "labels": {
+      "type": "array",
+      "default": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "datasets": {
+      "type": "array",
+      "default": [
+        {
+          "label": "2025",
+          "color": "",
+          "values": [
+            12,
+            19,
+            14,
+            22,
+            28,
+            31
+          ]
+        },
+        {
+          "label": "2026",
+          "color": "",
+          "values": [
+            15,
+            23,
+            18,
+            27,
+            33,
+            40
+          ]
+        }
+      ],
+      "items": {
+        "type": "object"
+      }
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "caption": {
+      "type": "string",
+      "default": ""
+    },
+    "height": {
+      "type": "integer",
+      "default": 320
+    },
+    "stacked": {
+      "type": "boolean",
+      "default": false
+    },
+    "smooth": {
+      "type": "boolean",
+      "default": true
+    },
+    "showPoints": {
+      "type": "boolean",
+      "default": true
+    },
+    "showValues": {
+      "type": "boolean",
+      "default": false
+    },
+    "showLegend": {
+      "type": "boolean",
+      "default": true
+    },
+    "showGrid": {
+      "type": "boolean",
+      "default": true
+    },
+    "beginAtZero": {
+      "type": "boolean",
+      "default": true
+    },
+    "valuePrefix": {
+      "type": "string",
+      "default": ""
+    },
+    "valueSuffix": {
+      "type": "string",
+      "default": ""
+    },
+    "centerLabel": {
+      "type": "string",
+      "enum": [
+        "total",
+        "none",
+        "custom"
+      ],
+      "default": "total"
+    },
+    "centerText": {
+      "type": "string",
+      "default": ""
+    },
+    "animate": {
+      "type": "boolean",
+      "default": true
+    },
+    "dataSource": {
+      "type": "string",
+      "enum": [
+        "manual",
+        "url"
+      ],
+      "default": "manual"
+    },
+    "sourceUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "cacheMinutes": {
+      "type": "integer",
+      "default": 60
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container",
+          "@box"
+        ]
+      },
+      "elements": {
+        "title": {
+          "label": "Title",
+          "selector": ".wpbb-chart__title",
+          "groups": [
+            "@text"
+          ],
+          "default": true
+        },
+        "axis": {
+          "label": "Axis labels",
+          "selector": ".wpbb-chart__axis",
+          "groups": [
+            "@text"
+          ]
+        },
+        "legend": {
+          "label": "Legend",
+          "selector": ".wpbb-chart__legend",
+          "groups": [
+            "@text"
+          ]
+        },
+        "caption": {
+          "label": "Caption",
+          "selector": ".wpbb-chart__caption",
+          "groups": [
+            "@text"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

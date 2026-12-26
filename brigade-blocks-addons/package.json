@@ -1,0 +1,44 @@
+{
+	"name": "brigade-blocks-addons",
+	"version": "1.2.0",
+	"description": "Brigade Blocks Addons — modular blocks for the native WordPress Block Editor, styled with the Dinox design system.",
+	"author": "Brigade Themes",
+	"license": "GPL-2.0-or-later",
+	"private": true,
+	"scripts": {
+		"build": "wp-scripts build --webpack-copy-php --source-path=src/modules --output-path=build/modules && wp-scripts build index.js --source-path=src/styles --output-path=build/styles && wp-scripts build index.js --source-path=src/editor-kit --output-path=build/editor-kit && node bin/copy-fonts.js",
+		"start": "wp-scripts start --webpack-copy-php --source-path=src/modules --output-path=build/modules",
+		"lint:js": "wp-scripts lint-js src bin tests assets/js",
+		"lint:css": "wp-scripts lint-style \"src/**/*.scss\"",
+		"lint:php": "echo \"Run phpcs --standard=WordPress includes brigade-blocks-addons.php\"",
+		"plugin-zip": "node bin/plugin-zip.js",
+		"start:styles": "wp-scripts start index.js --source-path=src/styles --output-path=build/styles",
+		"start:editor-kit": "wp-scripts start index.js --source-path=src/editor-kit --output-path=build/editor-kit",
+		"test:styles": "node tests/style-parity/run.js",
+		"test:editor": "node tests/editor-smoke/run.js",
+		"docs:build": "node bin/docs/build.js",
+		"docs:examples": "npm run build && node bin/docs/examples.js && node bin/docs/build.js",
+		"docs:verify": "node bin/docs/verify.js"
+	},
+	"files": [
+		"brigade-blocks-addons.php",
+		"uninstall.php",
+		"readme.txt",
+		"includes/**",
+		"btds/**",
+		"assets/**",
+		"build/**",
+		"languages/*.pot",
+		"src/**",
+		"bin/copy-fonts.js",
+		"package.json",
+		"package-lock.json"
+	],
+	"devDependencies": {
+		"@fontsource/urbanist": "^5.0.0",
+		"@wordpress/scripts": "^30.0.0",
+		"jszip": "^3.10.2",
+		"playwright": "1.63.0",
+		"typescript": "~5.6"
+	}
+}

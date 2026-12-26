@@ -1,0 +1,139 @@
+// Process Steps — equal columns joined by a connector through the markers.
+.wpbb-steps {
+	--wpbb-step-marker: 64px;
+	display: grid;
+	grid-auto-columns: minmax(0, 1fr);
+	grid-auto-flow: column;
+	gap: var(--wpbb-space-lg);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	font-family: var(--wpbb-font-family);
+	counter-reset: wpbb-step;
+}
+
+.wpbb-step {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-sm);
+	margin: 0;
+	counter-increment: wpbb-step;
+
+	.has-text-align-center > & {
+		align-items: center;
+		text-align: center;
+	}
+
+	// Connector to the next step, drawn from this marker's edge to the next
+	// one's.
+	&:not(:last-child)::after {
+		content: "";
+		position: absolute;
+		top: calc(var(--wpbb-step-marker) / 2);
+		left: calc(var(--wpbb-step-marker) + var(--wpbb-space-sm));
+		right: calc(-1 * var(--wpbb-space-lg) + var(--wpbb-space-sm));
+		border-top: 2px dashed var(--wpbb-border);
+
+		.is-connector-solid > & {
+			border-top-style: solid;
+		}
+
+		.is-connector-none > & {
+			display: none;
+		}
+
+		.has-text-align-center > & {
+			left: calc(50% + var(--wpbb-step-marker) / 2 + var(--wpbb-space-sm));
+			right: calc(-50% - var(--wpbb-space-lg) + var(--wpbb-step-marker) / 2 + var(--wpbb-space-sm));
+		}
+	}
+}
+
+.wpbb-step__marker {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	width: var(--wpbb-step-marker);
+	height: var(--wpbb-step-marker);
+	margin-bottom: var(--wpbb-space-sm);
+	border-radius: var(--wpbb-radius-round);
+	background: var(--wpbb-brand-tint);
+	font-size: 1.375rem;
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-brand-text);
+	transition:
+		background-color var(--wpbb-duration) var(--wpbb-ease),
+		color var(--wpbb-duration) var(--wpbb-ease);
+
+	.is-marker-number &::before {
+		content: counter(wpbb-step, decimal-leading-zero);
+	}
+
+	.wpbb-step:hover & {
+		background: var(--wpbb-brand);
+		color: var(--wpbb-surface);
+	}
+}
+
+.wpbb-steps .wpbb-step__title {
+	margin: 0;
+	font-family: inherit;
+	font-size: 1.25rem;
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1.35;
+	color: var(--wpbb-ink);
+}
+
+.wpbb-steps .wpbb-step__text {
+	margin: 0;
+	font-size: var(--wpbb-body);
+	line-height: 1.55;
+	color: var(--wpbb-body-text);
+}
+
+// Stack vertically on small screens; the connector runs down the marker column.
+@media (max-width: 781px) {
+
+	.wpbb-steps {
+		grid-auto-flow: row;
+		gap: var(--wpbb-space-xl);
+	}
+
+	.wpbb-step {
+		display: grid;
+		grid-template-columns: var(--wpbb-step-marker) 1fr;
+		column-gap: var(--wpbb-space-md);
+		align-items: start;
+		text-align: left;
+
+		.has-text-align-center > & {
+			align-items: start;
+			text-align: left;
+		}
+
+		> :not(.wpbb-step__marker) {
+			grid-column: 2;
+		}
+
+		.wpbb-step__marker {
+			grid-row: 1 / span 2;
+			margin: 0;
+		}
+
+		&:not(:last-child)::after,
+		.has-text-align-center > &:not(:last-child)::after {
+			top: calc(var(--wpbb-step-marker) + var(--wpbb-space-xs));
+			right: auto;
+			bottom: calc(-1 * var(--wpbb-space-xl) + var(--wpbb-space-xs));
+			left: calc(var(--wpbb-step-marker) / 2 - 1px);
+			border-top: 0;
+			border-left: 2px dashed var(--wpbb-border);
+		}
+
+		.is-connector-solid > &:not(:last-child)::after {
+			border-left-style: solid;
+		}
+	}
+}

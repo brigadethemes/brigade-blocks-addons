@@ -1,0 +1,45 @@
+// Slider — editor only: one slide on the canvas, a bar to move between slides.
+
+.wpbb-slider.is-editor {
+
+	.wpbb-slider__track {
+		display: block;
+		overflow: visible;
+	}
+
+	// The real controls are rendered on the page only.
+	.wpbb-carousel__controls {
+		display: none;
+	}
+
+	// Fade stacks slides on the page; in the editor the visible one is a
+	// normal block.
+	&.is-effect-fade .wpbb-slider__track > .wpbb-slide {
+		opacity: 1;
+		visibility: visible;
+		transition: none;
+	}
+}
+
+.wpbb-slider__editor-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 12px;
+	border: 1px dashed #c9cccf;
+	border-radius: 6px;
+	background: #fff;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	font-size: 13px;
+	color: #232439;
+}
+
+.wpbb-slider__editor-count {
+	min-width: 88px;
+	text-align: center;
+}
+
+.wpbb-slider__editor-spacer {
+	flex: 1;
+}

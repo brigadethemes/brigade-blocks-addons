@@ -1,0 +1,239 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/testimonials",
+  "version": "1.0.0",
+  "title": "Testimonials",
+  "category": "brigade-blocks-addons",
+  "description": "What your customers say: quotes with name, role, photo and star rating, in a grid or a carousel.",
+  "keywords": [
+    "brigade",
+    "testimonials",
+    "reviews",
+    "quotes",
+    "customers",
+    "feedback",
+    "rating",
+    "carousel"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "items": {
+      "type": "array",
+      "default": [
+        {
+          "quote": "",
+          "name": "",
+          "role": "",
+          "id": 0,
+          "url": "",
+          "rating": 5
+        },
+        {
+          "quote": "",
+          "name": "",
+          "role": "",
+          "id": 0,
+          "url": "",
+          "rating": 5
+        },
+        {
+          "quote": "",
+          "name": "",
+          "role": "",
+          "id": 0,
+          "url": "",
+          "rating": 5
+        }
+      ],
+      "items": {
+        "type": "object"
+      }
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "grid",
+        "carousel"
+      ],
+      "default": "grid"
+    },
+    "columns": {
+      "type": "integer",
+      "default": 3
+    },
+    "columnsTablet": {
+      "type": "integer",
+      "default": 2
+    },
+    "columnsMobile": {
+      "type": "integer",
+      "default": 1
+    },
+    "gap": {
+      "type": "integer",
+      "default": 24
+    },
+    "cardStyle": {
+      "type": "string",
+      "enum": [
+        "card",
+        "tint",
+        "plain"
+      ],
+      "default": "card"
+    },
+    "textAlign": {
+      "type": "string",
+      "enum": [
+        "left",
+        "center"
+      ],
+      "default": "left"
+    },
+    "showRating": {
+      "type": "boolean",
+      "default": true
+    },
+    "showAvatar": {
+      "type": "boolean",
+      "default": true
+    },
+    "showQuoteIcon": {
+      "type": "boolean",
+      "default": true
+    },
+    "showArrows": {
+      "type": "boolean",
+      "default": true
+    },
+    "showDots": {
+      "type": "boolean",
+      "default": true
+    },
+    "loop": {
+      "type": "boolean",
+      "default": true
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": false
+    },
+    "autoplayDelay": {
+      "type": "integer",
+      "default": 5000
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "card": {
+          "label": "Cards",
+          "selector": ".wpbb-testimonial",
+          "groups": [
+            "@box"
+          ],
+          "states": [
+            "hover"
+          ],
+          "default": true
+        },
+        "quote": {
+          "label": "Quote",
+          "selector": ".wpbb-testimonial__quote",
+          "groups": [
+            "@text"
+          ]
+        },
+        "name": {
+          "label": "Name",
+          "selector": ".wpbb-testimonial__name",
+          "groups": [
+            "@text"
+          ]
+        },
+        "role": {
+          "label": "Role",
+          "selector": ".wpbb-testimonial__role",
+          "groups": [
+            "@text"
+          ]
+        },
+        "avatar": {
+          "label": "Photo",
+          "selector": ".wpbb-testimonial__avatar",
+          "groups": [
+            "radius",
+            "border",
+            "dimensions"
+          ]
+        },
+        "rating": {
+          "label": "Stars",
+          "selector": ".wpbb-testimonial__rating",
+          "groups": [
+            "color"
+          ]
+        },
+        "icon": {
+          "label": "Quote mark",
+          "selector": ".wpbb-testimonial__mark",
+          "groups": [
+            "color",
+            "dimensions"
+          ]
+        },
+        "arrows": {
+          "label": "Carousel arrows",
+          "selector": ".wpbb-carousel__arrow",
+          "groups": [
+            "color",
+            "background",
+            "border",
+            "radius",
+            "dimensions",
+            "shadow"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ]
+        },
+        "dots": {
+          "label": "Carousel dots",
+          "selector": ".wpbb-carousel__dot",
+          "groups": [
+            "background",
+            "dimensions",
+            "radius"
+          ],
+          "states": {
+            "active": "[aria-current=\"true\"]"
+          }
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "wpbb-carousel",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

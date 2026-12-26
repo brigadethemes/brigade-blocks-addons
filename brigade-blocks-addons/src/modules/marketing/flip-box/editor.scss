@@ -1,0 +1,14 @@
+// Editor: flip only via the Front/Back toolbar, never on hover, so the front
+// stays editable.
+.editor-styles-wrapper .wpbb-flip:not(.is-flipped) {
+
+	.wpbb-flip__inner {
+		transform: none !important;
+	}
+
+	&.is-effect-fade .wpbb-flip__back,
+	&.is-effect-slide .wpbb-flip__back {
+		opacity: 0 !important;
+		pointer-events: none !important;
+	}
+}

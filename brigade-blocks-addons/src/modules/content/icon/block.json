@@ -1,0 +1,112 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/icon",
+	"version": "1.0.0",
+	"title": "Icon",
+	"category": "brigade-blocks-addons",
+	"description": "A single line icon, plain or inside a Dinox tinted badge, with an optional link.",
+	"keywords": [
+		"brigade",
+		"icon",
+		"badge",
+		"symbol"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"icon": {
+			"type": "string",
+			"default": "star"
+		},
+		"iconStyle": {
+			"type": "string",
+			"enum": [
+				"warm",
+				"cool",
+				"brand",
+				"dark",
+				"outline",
+				"plain"
+			],
+			"default": "warm"
+		},
+		"iconShape": {
+			"type": "string",
+			"enum": [
+				"circle",
+				"square"
+			],
+			"default": "circle"
+		},
+		"iconSize": {
+			"type": "integer",
+			"default": 24
+		},
+		"badgeSize": {
+			"type": "integer",
+			"default": 56
+		},
+		"justify": {
+			"type": "string",
+			"enum": [
+				"left",
+				"center",
+				"right"
+			],
+			"default": "left"
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"nofollow": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@outer"
+				]
+			},
+			"elements": {
+				"badge": {
+					"label": "Icon",
+					"selector": ".wpbb-badge",
+					"groups": [
+						"color",
+						"background",
+						"border",
+						"radius",
+						"shadow",
+						"dimensions",
+						"padding"
+					],
+					"states": [
+						"hover"
+					],
+					"default": true
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "wpbb-editor",
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

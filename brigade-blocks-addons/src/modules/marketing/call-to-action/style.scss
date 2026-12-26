@@ -1,0 +1,179 @@
+// Call to Action — Dinox: ink panel with a coral primary button by default.
+.wpbb-cta {
+	--wpbb-cta-overlay: 0.6;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-xl);
+	padding: clamp(32px, 5vw, 64px);
+	overflow: hidden;
+	border-radius: var(--wpbb-radius);
+	font-family: var(--wpbb-font-family);
+	isolation: isolate;
+
+	&.is-layout-split {
+		flex-direction: row;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+	}
+
+	&.has-text-align-center {
+		align-items: center;
+		text-align: center;
+
+		&.is-layout-split {
+			flex-direction: column;
+		}
+	}
+
+	// Backgrounds and their text colors (each pair meets WCAG AA).
+	&.is-bg-ink {
+		background: var(--wpbb-ink);
+		color: var(--wpbb-surface);
+	}
+
+	&.is-bg-brand {
+		background: var(--wpbb-brand);
+		color: var(--wpbb-ink);
+	}
+
+	&.is-bg-tint {
+		background: var(--wpbb-surface-tint);
+		color: var(--wpbb-ink);
+	}
+
+	&.is-bg-image {
+		background-color: var(--wpbb-ink);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		color: var(--wpbb-surface);
+
+		&::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			z-index: -1;
+			background: rgb(11 18 24 / var(--wpbb-cta-overlay));
+		}
+	}
+
+	// Subtle Dinox accent shape in the corner of the dark panel.
+	&.is-bg-ink::after {
+		content: "";
+		position: absolute;
+		top: -60px;
+		right: -60px;
+		z-index: -1;
+		width: 220px;
+		height: 220px;
+		border-radius: 50%;
+		background: var(--wpbb-brand);
+		opacity: 0.14;
+	}
+}
+
+.wpbb-cta__body {
+	display: flex;
+	flex: 1 1 420px;
+	flex-direction: column;
+	gap: var(--wpbb-space-md);
+	max-width: 680px;
+
+	.has-text-align-center & {
+		align-items: center;
+		flex-basis: auto;
+	}
+}
+
+.wpbb-cta__eyebrow {
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	opacity: 0.8;
+}
+
+.wpbb-cta .wpbb-cta__title {
+	margin: 0;
+	font-family: inherit;
+	font-size: var(--wpbb-display-md);
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	color: inherit;
+}
+
+.wpbb-cta .wpbb-cta__text {
+	margin: 0;
+	font-size: var(--wpbb-paragraph-lg);
+	line-height: 1.7;
+	color: inherit;
+	opacity: 0.85;
+}
+
+.wpbb-cta__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--wpbb-space-md);
+
+	.has-text-align-center & {
+		justify-content: center;
+	}
+
+	> .wpbb-button {
+		margin: 0;
+	}
+}
+
+// Button variants adapted to each background.
+.wpbb-cta.is-bg-ink,
+.wpbb-cta.is-bg-image {
+
+	.wpbb-button__link.is-style-outline {
+		border-color: rgba(255, 255, 255, 0.35);
+		color: var(--wpbb-surface);
+	}
+
+	.wpbb-button__link.is-style-text {
+		color: var(--wpbb-surface);
+	}
+
+	.wpbb-button__link.is-style-dark {
+		background: var(--wpbb-surface);
+		color: var(--wpbb-ink);
+	}
+
+	.wpbb-button__link:focus-visible {
+		outline-color: var(--wpbb-surface);
+	}
+}
+
+.wpbb-cta.is-bg-brand .wpbb-button__link {
+
+	&.is-style-primary {
+		background: var(--wpbb-ink);
+		color: var(--wpbb-surface);
+
+		&:hover {
+			background: var(--wpbb-ink-alt);
+		}
+	}
+
+	&.is-style-outline {
+		border-color: var(--wpbb-ink);
+		color: var(--wpbb-ink);
+	}
+
+	&.is-style-text {
+		color: var(--wpbb-ink);
+	}
+}
+
+// Outline button hover on dark backgrounds, after the base variants.
+.wpbb-cta.is-bg-ink .wpbb-button__link.is-style-outline:hover,
+.wpbb-cta.is-bg-image .wpbb-button__link.is-style-outline:hover {
+	border-color: var(--wpbb-surface);
+}

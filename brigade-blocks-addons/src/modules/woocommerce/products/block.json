@@ -1,0 +1,226 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/products",
+	"version": "1.0.0",
+	"title": "Products",
+	"category": "brigade-blocks-addons",
+	"description": "WooCommerce products in a grid, list, carousel or slider — latest, featured, on sale, best selling, top rated, hand-picked, related, upsells or cross-sells.",
+	"keywords": [
+		"brigade",
+		"woocommerce",
+		"products",
+		"shop",
+		"product grid",
+		"product list",
+		"product carousel",
+		"product slider",
+		"related products",
+		"upsells",
+		"cross-sells"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"source": {
+			"type": "string",
+			"enum": [ "latest", "featured", "sale", "best-selling", "top-rated", "handpicked", "related", "upsells", "cross-sells" ],
+			"default": "latest"
+		},
+		"categories": {
+			"type": "array",
+			"default": [],
+			"items": { "type": "integer" }
+		},
+		"tags": {
+			"type": "array",
+			"default": [],
+			"items": { "type": "integer" }
+		},
+		"include": {
+			"type": "array",
+			"default": [],
+			"items": { "type": "integer" }
+		},
+		"perPage": {
+			"type": "integer",
+			"default": 8
+		},
+		"orderBy": {
+			"type": "string",
+			"enum": [ "date", "title", "price", "popularity", "rating", "menu_order", "rand" ],
+			"default": "date"
+		},
+		"order": {
+			"type": "string",
+			"enum": [ "desc", "asc" ],
+			"default": "desc"
+		},
+		"hideOutOfStock": {
+			"type": "boolean",
+			"default": false
+		},
+		"layout": {
+			"type": "string",
+			"enum": [ "grid", "list", "carousel", "slider" ],
+			"default": "grid"
+		},
+		"columns": {
+			"type": "integer",
+			"default": 4
+		},
+		"columnsTablet": {
+			"type": "integer",
+			"default": 3
+		},
+		"columnsMobile": {
+			"type": "integer",
+			"default": 2
+		},
+		"cardStyle": {
+			"type": "string",
+			"enum": [ "card", "plain" ],
+			"default": "card"
+		},
+		"imageRatio": {
+			"type": "string",
+			"enum": [ "1/1", "auto", "3/4", "4/3" ],
+			"default": "1/1"
+		},
+		"titleTag": {
+			"type": "string",
+			"enum": [ "h3", "h2", "h4", "h5", "h6", "p" ],
+			"default": "h3"
+		},
+		"showImage": {
+			"type": "boolean",
+			"default": true
+		},
+		"hoverImage": {
+			"type": "boolean",
+			"default": true
+		},
+		"showBadge": {
+			"type": "boolean",
+			"default": true
+		},
+		"showCategory": {
+			"type": "boolean",
+			"default": true
+		},
+		"showRating": {
+			"type": "boolean",
+			"default": true
+		},
+		"showPrice": {
+			"type": "boolean",
+			"default": true
+		},
+		"showButton": {
+			"type": "boolean",
+			"default": true
+		},
+		"showExcerpt": {
+			"type": "boolean",
+			"default": false
+		},
+		"showArrows": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDots": {
+			"type": "boolean",
+			"default": true
+		},
+		"autoplay": {
+			"type": "boolean",
+			"default": false
+		},
+		"autoplayDelay": {
+			"type": "integer",
+			"default": 5000
+		},
+		"loop": {
+			"type": "boolean",
+			"default": true
+		},
+		"emptyMessage": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [ "wide", "full" ],
+		"wpbbStyle": {
+			"root": {
+				"groups": [ "@container" ]
+			},
+			"elements": {
+				"card": {
+					"label": "Card",
+					"selector": ".wpbb-product",
+					"groups": [ "@box", "margin" ],
+					"states": [ "hover" ],
+					"default": true
+				},
+				"media": {
+					"label": "Image",
+					"selector": ".wpbb-product__media",
+					"groups": [ "radius", "background", "opacity" ],
+					"states": {
+						"hover": ".wpbb-product:hover &"
+					}
+				},
+				"badge": {
+					"label": "Sale badge",
+					"selector": ".wpbb-product__badge",
+					"groups": [ "@text", "background", "radius", "padding" ]
+				},
+				"category": {
+					"label": "Category",
+					"selector": ".wpbb-product__category",
+					"groups": [ "@text" ]
+				},
+				"title": {
+					"label": "Title",
+					"selector": ".wpbb-product__title",
+					"groups": [ "@text" ],
+					"states": {
+						"hover": ".wpbb-product:hover &"
+					}
+				},
+				"price": {
+					"label": "Price",
+					"selector": ".wpbb-product__price",
+					"groups": [ "@text" ]
+				},
+				"button": {
+					"label": "Button",
+					"selector": ".wpbb-product__button",
+					"groups": [ "@control" ],
+					"states": [ "hover", "focus" ]
+				},
+				"arrows": {
+					"label": "Carousel arrows",
+					"selector": ".wpbb-carousel__arrow",
+					"groups": [ "color", "background", "border", "radius", "dimensions", "shadow" ],
+					"states": [ "hover", "focus" ]
+				},
+				"dots": {
+					"label": "Carousel dots",
+					"selector": ".wpbb-carousel__dot",
+					"groups": [ "background", "dimensions", "radius" ],
+					"states": {
+						"active": "[aria-current=\"true\"]"
+					}
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [ "wpbb-editor", "file:./index.css" ],
+	"style": [ "wpbb-tokens", "file:./style-index.css" ],
+	"render": "file:./render.php"
+}

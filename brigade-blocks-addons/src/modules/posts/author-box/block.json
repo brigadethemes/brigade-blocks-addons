@@ -1,0 +1,142 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/author-box",
+	"version": "1.0.0",
+	"title": "Author Box",
+	"category": "brigade-blocks-addons",
+	"description": "The post author's avatar, name, bio, website and a link to their posts — or a chosen author.",
+	"keywords": [
+		"brigade",
+		"author",
+		"bio",
+		"byline",
+		"about"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"attributes": {
+		"source": {
+			"type": "string",
+			"enum": [
+				"current",
+				"user"
+			],
+			"default": "current"
+		},
+		"userId": {
+			"type": "integer",
+			"default": 0
+		},
+		"label": {
+			"type": "string",
+			"default": "Written by"
+		},
+		"layout": {
+			"type": "string",
+			"enum": [
+				"horizontal",
+				"vertical"
+			],
+			"default": "horizontal"
+		},
+		"boxStyle": {
+			"type": "string",
+			"enum": [
+				"card",
+				"tint",
+				"plain"
+			],
+			"default": "tint"
+		},
+		"avatarSize": {
+			"type": "integer",
+			"default": 88
+		},
+		"showBio": {
+			"type": "boolean",
+			"default": true
+		},
+		"showWebsite": {
+			"type": "boolean",
+			"default": true
+		},
+		"showPostsLink": {
+			"type": "boolean",
+			"default": true
+		},
+		"postsLinkText": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@container",
+					"@text"
+				]
+			},
+			"elements": {
+				"avatar": {
+					"label": "Avatar",
+					"selector": ".wpbb-author__media img",
+					"groups": [
+						"radius",
+						"border",
+						"shadow",
+						"dimensions"
+					]
+				},
+				"label": {
+					"label": "Label",
+					"selector": ".wpbb-author__label",
+					"groups": [
+						"@text"
+					]
+				},
+				"name": {
+					"label": "Name",
+					"selector": ".wpbb-author__name",
+					"groups": [
+						"@text"
+					],
+					"default": true
+				},
+				"bio": {
+					"label": "Bio",
+					"selector": ".wpbb-author__bio",
+					"groups": [
+						"@text"
+					]
+				},
+				"links": {
+					"label": "Links",
+					"selector": ".wpbb-author__links a",
+					"groups": [
+						"@text"
+					],
+					"states": [
+						"hover",
+						"focus"
+					]
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"wpbb-editor"
+	],
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

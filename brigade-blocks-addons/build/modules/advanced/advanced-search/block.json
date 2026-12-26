@@ -1,0 +1,130 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/advanced-search",
+  "version": "1.0.0",
+  "title": "Advanced Search",
+  "category": "brigade-blocks-addons",
+  "description": "A search box with post type and taxonomy filters, and live results as you type.",
+  "keywords": [
+    "brigade",
+    "search",
+    "ajax search",
+    "live search",
+    "advanced search",
+    "filter",
+    "search form"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "placeholder": {
+      "type": "string",
+      "default": ""
+    },
+    "buttonText": {
+      "type": "string",
+      "default": ""
+    },
+    "buttonStyle": {
+      "type": "string",
+      "enum": [
+        "icon",
+        "text"
+      ],
+      "default": "icon"
+    },
+    "postTypes": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "string"
+      }
+    },
+    "showTypeSelect": {
+      "type": "boolean",
+      "default": false
+    },
+    "taxonomies": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "string"
+      }
+    },
+    "live": {
+      "type": "boolean",
+      "default": true
+    },
+    "liveCount": {
+      "type": "integer",
+      "default": 6
+    },
+    "showImages": {
+      "type": "boolean",
+      "default": true
+    },
+    "shape": {
+      "type": "string",
+      "enum": [
+        "rounded",
+        "pill",
+        "square"
+      ],
+      "default": "rounded"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "field": {
+          "label": "Field",
+          "selector": ".wpbb-search__field",
+          "groups": [
+            "@control"
+          ],
+          "states": {
+            "focus": ":focus-within"
+          },
+          "default": true
+        },
+        "button": {
+          "label": "Button",
+          "selector": ".wpbb-search__button",
+          "groups": [
+            "@control"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ]
+        },
+        "results": {
+          "label": "Live results",
+          "selector": ".wpbb-search__results",
+          "groups": [
+            "@box"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "wpbb-editor",
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

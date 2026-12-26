@@ -1,0 +1,102 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/form-styler",
+  "version": "1.0.0",
+  "title": "Form Styler",
+  "category": "brigade-blocks-addons",
+  "description": "Show a Contact Form 7 or WPForms form, styled to match your design.",
+  "keywords": [
+    "brigade",
+    "form",
+    "contact form",
+    "contact form 7",
+    "cf7",
+    "wpforms",
+    "styler"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "provider": {
+      "type": "string",
+      "enum": [
+        "cf7",
+        "wpforms"
+      ],
+      "default": "cf7"
+    },
+    "formId": {
+      "type": "integer",
+      "default": 0
+    },
+    "fieldStyle": {
+      "type": "string",
+      "enum": [
+        "outline",
+        "filled",
+        "underline"
+      ],
+      "default": "outline"
+    },
+    "buttonFullWidth": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "label": {
+          "label": "Labels",
+          "selector": ".wpcf7 label, .wpforms-field-label",
+          "groups": [
+            "@text"
+          ]
+        },
+        "field": {
+          "label": "Fields",
+          "selector": ".wpcf7-text, .wpcf7-email, .wpcf7-url, .wpcf7-tel, .wpcf7-number, .wpcf7-date, .wpcf7-textarea, .wpcf7-select, .wpforms-field input:not([type=checkbox]):not([type=radio]), .wpforms-field textarea, .wpforms-field select",
+          "groups": [
+            "@control"
+          ],
+          "states": [
+            "focus"
+          ],
+          "default": true
+        },
+        "button": {
+          "label": "Button",
+          "selector": ".wpcf7-submit, .wpforms-submit",
+          "groups": [
+            "@control"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

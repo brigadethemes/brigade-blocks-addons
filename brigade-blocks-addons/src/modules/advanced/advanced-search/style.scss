@@ -1,0 +1,226 @@
+// Advanced Search — field with filters and a live results panel.
+
+.wpbb-search {
+	font-family: var(--wpbb-font-family);
+}
+
+.wpbb-search__form {
+	position: relative;
+	margin: 0;
+}
+
+.wpbb-search__field {
+	display: flex;
+	align-items: stretch;
+	overflow: hidden;
+	min-height: 48px;
+	border: 1px solid var(--wpbb-border);
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-surface);
+	transition:
+		border-color var(--wpbb-duration) var(--wpbb-ease),
+		box-shadow var(--wpbb-duration) var(--wpbb-ease);
+
+	&:focus-within {
+		border-color: var(--wpbb-ink);
+		box-shadow: 0 0 0 3px color-mix(in srgb, var(--wpbb-focus) 25%, transparent);
+	}
+
+	.is-shape-pill & {
+		border-radius: var(--wpbb-radius-round);
+	}
+
+	.is-shape-square & {
+		border-radius: 0;
+	}
+}
+
+.wpbb-search__input,
+.wpbb-search__filter {
+	min-width: 0;
+	margin: 0;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+	font-family: inherit;
+	font-size: var(--wpbb-body);
+	color: var(--wpbb-ink);
+}
+
+.wpbb-search__input {
+	flex: 1;
+	padding: 0 16px;
+
+	&::placeholder {
+		color: var(--wpbb-body-text);
+		opacity: 0.8;
+	}
+}
+
+.wpbb-search__filter {
+	flex: 0 1 170px;
+	padding: 0 10px 0 14px;
+	border-right: 1px solid var(--wpbb-border);
+	cursor: pointer;
+}
+
+.wpbb-search__input:focus,
+.wpbb-search__filter:focus {
+	outline: none;
+}
+
+.wpbb-search .wpbb-search__button {
+	display: inline-flex;
+	flex: 0 0 auto;
+	align-items: center;
+	justify-content: center;
+	min-width: 40px;
+	margin: 4px;
+	padding: 0 16px;
+	border: 0;
+	border-radius: calc(var(--wpbb-radius) - 3px);
+	background: var(--wpbb-ink);
+	font-family: inherit;
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-surface);
+	cursor: pointer;
+
+	.is-shape-pill & {
+		border-radius: var(--wpbb-radius-round);
+	}
+
+	.is-shape-square & {
+		border-radius: 0;
+	}
+
+	&:hover {
+		background: var(--wpbb-brand);
+		color: var(--wpbb-ink);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+
+	svg {
+		display: block;
+	}
+
+	.is-loading & {
+		opacity: 0.6;
+	}
+}
+
+// Live results.
+.wpbb-search__results {
+	position: absolute;
+	z-index: 1000;
+	top: calc(100% + 6px);
+	right: 0;
+	left: 0;
+	overflow-y: auto;
+	max-height: min(420px, 70vh);
+	padding: 6px;
+	border: 1px solid var(--wpbb-border);
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-surface);
+	box-shadow: var(--wpbb-shadow-hover);
+
+	&[hidden] {
+		display: none;
+	}
+}
+
+.wpbb-search__result {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 8px 10px;
+	border-radius: calc(var(--wpbb-radius) - 2px);
+	text-decoration: none;
+	color: var(--wpbb-ink);
+
+	&:hover,
+	&.is-active {
+		background: var(--wpbb-surface-tint);
+	}
+}
+
+.wpbb-search__thumb {
+	display: block;
+	flex: 0 0 44px;
+	overflow: hidden;
+	width: 44px;
+	height: 44px;
+	border-radius: calc(var(--wpbb-radius) - 2px);
+	background: var(--wpbb-surface-tint);
+
+	img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+}
+
+.wpbb-search__text {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.wpbb-search__title {
+	overflow: hidden;
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.wpbb-search__type {
+	font-size: 0.75rem;
+	color: var(--wpbb-body-text);
+}
+
+.wpbb-search__empty {
+	margin: 0;
+	padding: 12px;
+	font-size: var(--wpbb-small);
+	color: var(--wpbb-body-text);
+}
+
+.wpbb-search .wpbb-search__all {
+	display: block;
+	width: 100%;
+	margin: 4px 0 0;
+	padding: 10px;
+	border: 0;
+	border-top: 1px solid var(--wpbb-border);
+	background: none;
+	font-family: inherit;
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-ink);
+	cursor: pointer;
+
+	&:hover {
+		color: var(--wpbb-brand-text);
+	}
+}
+
+@media (max-width: 599px) {
+
+	.wpbb-search.has-filters .wpbb-search__field {
+		flex-wrap: wrap;
+	}
+
+	.wpbb-search.has-filters .wpbb-search__filter {
+		flex: 1 1 45%;
+		min-height: 44px;
+		border-right: 0;
+		border-bottom: 1px solid var(--wpbb-border);
+	}
+}

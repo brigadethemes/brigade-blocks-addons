@@ -1,0 +1,220 @@
+// Tabs — underline (ink text, coral indicator), pills (coral fill) or boxed
+// (tinted rail).
+.wpbb-tabs {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-lg);
+	font-family: var(--wpbb-font-family);
+
+	&.is-vertical {
+		flex-direction: row;
+		align-items: flex-start;
+	}
+}
+
+.wpbb-tabs__list {
+	display: flex;
+	gap: var(--wpbb-space-xs);
+	overflow-x: auto;
+	overflow-y: hidden;
+	scrollbar-width: thin;
+
+	.is-justify-center > & {
+		justify-content: center;
+	}
+
+
+	.is-vertical > & {
+		flex: 0 0 min(260px, 32%);
+		flex-direction: column;
+		overflow: visible;
+	}
+
+	.is-variant-boxed > & {
+		padding: var(--wpbb-space-xs);
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface-tint);
+	}
+
+	// Baseline as an inset shadow so the active indicator stays inside the
+	// scroll box.
+	.is-variant-underline.is-horizontal > & {
+		gap: var(--wpbb-space-lg);
+		box-shadow: inset 0 -1px 0 var(--wpbb-border);
+	}
+
+	.is-variant-underline.is-vertical > & {
+		border-left: 1px solid var(--wpbb-border);
+	}
+
+}
+
+.wpbb-tabs__tab {
+	position: relative;
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	gap: var(--wpbb-space-sm);
+	margin: 0;
+	padding: 12px 20px;
+	border: 0;
+	border-radius: var(--wpbb-radius);
+	background: transparent;
+	font-family: inherit;
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1.3;
+	white-space: nowrap;
+	color: var(--wpbb-body-text);
+	cursor: pointer;
+	transition:
+		background-color var(--wpbb-duration) var(--wpbb-ease),
+		color var(--wpbb-duration) var(--wpbb-ease);
+
+	&:hover {
+		color: var(--wpbb-ink);
+	}
+
+	&.is-active {
+		color: var(--wpbb-ink);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: -2px;
+	}
+
+	.is-vertical > .wpbb-tabs__list > & {
+		white-space: normal;
+		text-align: left;
+	}
+
+	.is-justify-stretch > .wpbb-tabs__list > & {
+		flex: 1;
+		justify-content: center;
+	}
+
+	// Underline: coral indicator bar.
+	.is-variant-underline > .wpbb-tabs__list > & {
+		padding-right: 0;
+		padding-left: 0;
+		border-radius: 0;
+
+		&::after {
+			content: "";
+			position: absolute;
+			right: 0;
+			bottom: 0;
+			left: 0;
+			height: 2px;
+			background: var(--wpbb-brand);
+			transform: scaleX(0);
+			transition: transform var(--wpbb-duration) var(--wpbb-ease);
+		}
+
+		&.is-active::after {
+			transform: scaleX(1);
+		}
+	}
+
+	.is-variant-underline.is-vertical > .wpbb-tabs__list > & {
+		padding: 10px var(--wpbb-space-lg);
+
+		&::after {
+			top: 0;
+			right: auto;
+			bottom: 0;
+			left: -1px;
+			width: 2px;
+			height: auto;
+			transform: scaleY(0);
+		}
+
+		&.is-active::after {
+			transform: scaleY(1);
+		}
+	}
+
+	// Pills: solid brand when active.
+	.is-variant-pills > .wpbb-tabs__list > &.is-active {
+		background: var(--wpbb-brand);
+		color: var(--wpbb-surface);
+	}
+
+	.is-variant-pills > .wpbb-tabs__list > &:not(.is-active):hover {
+		background: var(--wpbb-brand-tint);
+	}
+
+	// Boxed: white chip on the tinted rail.
+	.is-variant-boxed > .wpbb-tabs__list > &.is-active {
+		background: var(--wpbb-surface);
+		box-shadow: 0 1px 2px rgba(35, 36, 57, 0.08);
+	}
+}
+
+.wpbb-tabs__panels {
+	flex: 1;
+	min-width: 0;
+}
+
+.wpbb-tabs__panel {
+	font-size: var(--wpbb-body);
+	line-height: 1.6;
+	color: var(--wpbb-body-text);
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 4px;
+		border-radius: var(--wpbb-radius);
+	}
+
+	> * {
+		margin-top: 0;
+		margin-bottom: var(--wpbb-space-md);
+	}
+
+	> :last-child {
+		margin-bottom: 0;
+	}
+
+	&:not([hidden]) {
+		animation: wpbb-tab-in var(--wpbb-duration) var(--wpbb-ease);
+	}
+
+	// hidden="until-found" hides a panel's content but keeps its box, so a Panel
+	// styled with padding, a border or a background would still show as an empty
+	// box. Collapse the box; find-in-page keeps working. !important beats the
+	// scoped Styles-tab rules.
+	/* stylelint-disable declaration-no-important */
+	&[hidden] {
+		padding: 0 !important;
+		border: 0 !important;
+		margin: 0 !important;
+		background: none !important;
+		box-shadow: none !important;
+		min-height: 0 !important;
+	}
+	/* stylelint-enable declaration-no-important */
+}
+
+@keyframes wpbb-tab-in {
+
+	from {
+		opacity: 0;
+		transform: translateY(4px);
+	}
+}
+
+@media (max-width: 781px) {
+
+	.wpbb-tabs.is-vertical {
+		flex-direction: column;
+		align-items: stretch;
+
+		> .wpbb-tabs__list {
+			flex-basis: auto;
+			flex-direction: row;
+			overflow-x: auto;
+		}
+	}
+}

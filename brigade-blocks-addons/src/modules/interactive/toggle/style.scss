@@ -1,0 +1,138 @@
+// Content Toggle — ink labels, coral switch; or a segmented pill control.
+.wpbb-toggle {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-xl);
+	font-family: var(--wpbb-font-family);
+}
+
+.wpbb-toggle__control {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: var(--wpbb-space-md);
+
+	.is-justify-left > & {
+		justify-content: flex-start;
+	}
+
+	.is-justify-right > & {
+		justify-content: flex-end;
+	}
+
+	&.is-segmented {
+		gap: var(--wpbb-space-xs);
+		width: fit-content;
+		margin-inline: auto;
+		padding: var(--wpbb-space-xs);
+		border-radius: var(--wpbb-radius-round);
+		background: var(--wpbb-surface-tint);
+
+		.is-justify-left > & {
+			margin-inline: 0 auto;
+		}
+
+		.is-justify-right > & {
+			margin-inline: auto 0;
+		}
+	}
+}
+
+.wpbb-toggle__label {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	font-family: inherit;
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-body-text);
+	cursor: pointer;
+	transition:
+		color var(--wpbb-duration) var(--wpbb-ease),
+		background-color var(--wpbb-duration) var(--wpbb-ease);
+
+	&.is-active {
+		color: var(--wpbb-ink);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 3px;
+		border-radius: var(--wpbb-radius);
+	}
+
+	.is-segmented > & {
+		padding: 10px 22px;
+		border-radius: var(--wpbb-radius-round);
+
+		&.is-active {
+			background: var(--wpbb-surface);
+			box-shadow: 0 1px 2px rgba(35, 36, 57, 0.1);
+		}
+	}
+}
+
+.wpbb-toggle__switch {
+	position: relative;
+	flex-shrink: 0;
+	width: 56px;
+	height: 30px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: var(--wpbb-radius-round);
+	background: var(--wpbb-ink);
+	cursor: pointer;
+
+	&::after {
+		content: "";
+		position: absolute;
+		top: 4px;
+		left: 4px;
+		width: 22px;
+		height: 22px;
+		border-radius: 50%;
+		background: var(--wpbb-surface);
+		transition: transform var(--wpbb-duration) var(--wpbb-ease);
+	}
+
+	&[aria-checked="true"] {
+		background: var(--wpbb-brand);
+
+		&::after {
+			transform: translateX(26px);
+		}
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 3px;
+	}
+}
+
+.wpbb-toggle__badge {
+	padding: 4px 10px;
+	border-radius: var(--wpbb-radius-round);
+	background: var(--wpbb-brand-tint);
+	font-size: 0.8125rem;
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-brand-text);
+
+	&.is-empty {
+		opacity: 0.5;
+	}
+}
+
+.wpbb-toggle__panel:not([hidden]) {
+	animation: wpbb-toggle-in var(--wpbb-duration) var(--wpbb-ease);
+}
+
+@keyframes wpbb-toggle-in {
+
+	from {
+		opacity: 0;
+		transform: translateY(6px);
+	}
+}

@@ -1,0 +1,141 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/whatsapp-chat",
+  "version": "1.0.0",
+  "title": "WhatsApp Chat",
+  "category": "brigade-blocks-addons",
+  "description": "Lets visitors message you on WhatsApp: a floating chat button with an optional greeting card, or a button in your content. Nothing loads from WhatsApp until it is clicked.",
+  "keywords": [
+    "brigade",
+    "whatsapp",
+    "chat",
+    "message",
+    "contact",
+    "support",
+    "floating",
+    "button"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "phone": {
+      "type": "string",
+      "default": ""
+    },
+    "message": {
+      "type": "string",
+      "default": ""
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "floating",
+        "inline"
+      ],
+      "default": "floating"
+    },
+    "position": {
+      "type": "string",
+      "enum": [
+        "right",
+        "left"
+      ],
+      "default": "right"
+    },
+    "buttonText": {
+      "type": "string",
+      "default": ""
+    },
+    "showButtonText": {
+      "type": "boolean",
+      "default": false
+    },
+    "popup": {
+      "type": "boolean",
+      "default": true
+    },
+    "agentName": {
+      "type": "string",
+      "default": ""
+    },
+    "agentRole": {
+      "type": "string",
+      "default": ""
+    },
+    "greeting": {
+      "type": "string",
+      "default": ""
+    },
+    "id": {
+      "type": "integer",
+      "default": 0
+    },
+    "url": {
+      "type": "string",
+      "default": ""
+    },
+    "showOn": {
+      "type": "string",
+      "enum": [
+        "all",
+        "desktop",
+        "mobile"
+      ],
+      "default": "all"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@outer"
+        ]
+      },
+      "elements": {
+        "button": {
+          "label": "Button",
+          "selector": ".wpbb-wa__button",
+          "groups": [
+            "@control"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ],
+          "default": true
+        },
+        "card": {
+          "label": "Greeting card",
+          "selector": ".wpbb-wa__card",
+          "groups": [
+            "@box"
+          ]
+        },
+        "start": {
+          "label": "Start chat button",
+          "selector": ".wpbb-wa__start",
+          "groups": [
+            "@control"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

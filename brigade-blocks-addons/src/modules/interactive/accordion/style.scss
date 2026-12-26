@@ -1,0 +1,214 @@
+// Accordion — native <details>. Open state: `details[open]` on the front end,
+// `.is-open` in the editor (see editor.scss).
+
+@mixin open-state {
+
+	.wpbb-accordion__item[open] > .wpbb-accordion__header &,
+	.wpbb-accordion__item.is-open > .wpbb-accordion__header & {
+		@content;
+	}
+}
+
+.wpbb-accordion {
+	display: flex;
+	flex-direction: column;
+	font-family: var(--wpbb-font-family);
+	interpolate-size: allow-keywords; // Lets browsers that support it animate to height:auto.
+
+	&.is-variant-card {
+		gap: var(--wpbb-space-md);
+	}
+
+	&.is-variant-boxed {
+		overflow: hidden;
+		border: 1px solid var(--wpbb-border);
+		border-radius: var(--wpbb-radius);
+	}
+}
+
+.wpbb-accordion__item {
+	margin: 0;
+	transition:
+		border-color var(--wpbb-duration) var(--wpbb-ease),
+		box-shadow var(--wpbb-duration) var(--wpbb-ease);
+
+	.is-variant-card > & {
+		border: 1px solid var(--wpbb-border);
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface);
+	}
+
+	.is-variant-card > &[open],
+	.is-variant-card > &.is-open {
+		border-color: transparent;
+		box-shadow: var(--wpbb-shadow-card);
+	}
+
+	.is-variant-divided > & {
+		border-bottom: 1px solid var(--wpbb-border);
+	}
+
+	.is-variant-boxed > & + & {
+		border-top: 1px solid var(--wpbb-border);
+	}
+
+	.is-variant-boxed > &[open],
+	.is-variant-boxed > &.is-open {
+		background: var(--wpbb-surface-tint);
+	}
+
+	// Animate the panel where ::details-content is supported; others just open
+	// instantly.
+	&::details-content {
+		block-size: 0;
+		overflow: hidden;
+		transition:
+			block-size var(--wpbb-duration) var(--wpbb-ease),
+			content-visibility var(--wpbb-duration) allow-discrete;
+	}
+
+	&[open]::details-content {
+		block-size: auto;
+	}
+}
+
+.wpbb-accordion__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--wpbb-space-md);
+	padding: 20px var(--wpbb-space-lg);
+	cursor: pointer;
+	list-style: none;
+
+	&::-webkit-details-marker {
+		display: none;
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: -2px;
+		border-radius: var(--wpbb-radius);
+	}
+
+	.is-variant-divided > .wpbb-accordion__item > & {
+		padding-right: 0;
+		padding-left: 0;
+	}
+
+	.is-icon-left > .wpbb-accordion__item > & {
+		flex-direction: row-reverse;
+		justify-content: flex-end;
+	}
+}
+
+.wpbb-accordion .wpbb-accordion__title {
+	flex: 1;
+	margin: 0;
+	font-family: inherit;
+	font-size: 1.125rem;
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: -0.005em;
+	line-height: 1.4;
+	color: var(--wpbb-ink);
+	transition: color var(--wpbb-duration) var(--wpbb-ease);
+
+	.wpbb-accordion__header:hover & {
+		color: var(--wpbb-brand-text);
+	}
+}
+
+// Icon: a tinted Dinox badge with CSS-drawn bars (plus → minus, or chevron).
+.wpbb-accordion__icon {
+	position: relative;
+	flex-shrink: 0;
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: 0;
+	border-radius: var(--wpbb-radius-round);
+	background: var(--wpbb-brand-tint);
+	color: var(--wpbb-brand);
+	cursor: pointer;
+	transition:
+		background-color var(--wpbb-duration) var(--wpbb-ease),
+		color var(--wpbb-duration) var(--wpbb-ease);
+
+	&::before,
+	&::after {
+		content: "";
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		width: 12px;
+		height: 2px;
+		margin: -1px 0 0 -6px;
+		border-radius: 2px;
+		background: currentcolor;
+		transition: transform var(--wpbb-duration) var(--wpbb-ease);
+	}
+
+	&::after {
+		transform: rotate(90deg);
+	}
+
+	@include open-state {
+		background: var(--wpbb-brand);
+		color: var(--wpbb-surface);
+
+		&::after {
+			transform: rotate(0deg);
+		}
+	}
+
+	// Chevron variant.
+	.is-icon-chevron > .wpbb-accordion__item > .wpbb-accordion__header > & {
+
+		&::before {
+			width: 8px;
+			height: 8px;
+			margin: -6px 0 0 -4px;
+			border-right: 2px solid currentcolor;
+			border-bottom: 2px solid currentcolor;
+			border-radius: 0 0 2px;
+			background: none;
+			transform: rotate(45deg);
+		}
+
+		&::after {
+			display: none;
+		}
+	}
+
+	.is-icon-chevron > .wpbb-accordion__item[open] > .wpbb-accordion__header > &::before,
+	.is-icon-chevron > .wpbb-accordion__item.is-open > .wpbb-accordion__header > &::before {
+		margin-top: -2px;
+		transform: rotate(-135deg);
+	}
+}
+
+.wpbb-accordion__content {
+	padding: 0 var(--wpbb-space-lg) var(--wpbb-space-lg);
+	font-size: var(--wpbb-body);
+	line-height: 1.6;
+	color: var(--wpbb-body-text);
+
+	.is-variant-divided > .wpbb-accordion__item > & {
+		padding-right: 0;
+		padding-left: 0;
+	}
+
+	> * {
+		margin-top: 0;
+		margin-bottom: var(--wpbb-space-md);
+	}
+
+	> :last-child {
+		margin-bottom: 0;
+	}
+
+	// Nested accordions sit flush inside their parent panel.
+	> .wpbb-accordion {
+		margin-top: calc(-1 * var(--wpbb-space-sm));
+	}
+}

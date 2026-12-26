@@ -1,0 +1,160 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/gallery",
+	"version": "1.0.0",
+	"title": "Gallery",
+	"category": "brigade-blocks-addons",
+	"description": "Images in a grid, masonry, carousel or slider — with an optional lightbox and a filter bar built from image tags.",
+	"keywords": [
+		"brigade",
+		"gallery",
+		"images",
+		"photos",
+		"portfolio",
+		"masonry",
+		"carousel",
+		"slider",
+		"lightbox",
+		"filterable gallery",
+		"image carousel"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"images": {
+			"type": "array",
+			"default": [],
+			"items": {
+				"type": "object"
+			}
+		},
+		"layout": {
+			"type": "string",
+			"enum": [ "grid", "masonry", "carousel", "slider" ],
+			"default": "grid"
+		},
+		"columns": {
+			"type": "integer",
+			"default": 3
+		},
+		"columnsTablet": {
+			"type": "integer",
+			"default": 2
+		},
+		"columnsMobile": {
+			"type": "integer",
+			"default": 1
+		},
+		"gap": {
+			"type": "integer",
+			"default": 16
+		},
+		"imageRatio": {
+			"type": "string",
+			"enum": [ "auto", "1/1", "4/3", "3/2", "16/9", "3/4" ],
+			"default": "4/3"
+		},
+		"sizeSlug": {
+			"type": "string",
+			"default": "large"
+		},
+		"captions": {
+			"type": "string",
+			"enum": [ "none", "below", "overlay" ],
+			"default": "none"
+		},
+		"hover": {
+			"type": "string",
+			"enum": [ "none", "zoom", "lift", "grayscale" ],
+			"default": "zoom"
+		},
+		"linkTo": {
+			"type": "string",
+			"enum": [ "lightbox", "file", "none" ],
+			"default": "lightbox"
+		},
+		"filter": {
+			"type": "boolean",
+			"default": false
+		},
+		"filterAllLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"showArrows": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDots": {
+			"type": "boolean",
+			"default": true
+		},
+		"autoplay": {
+			"type": "boolean",
+			"default": false
+		},
+		"autoplayDelay": {
+			"type": "integer",
+			"default": 5000
+		},
+		"loop": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [ "wide", "full" ],
+		"wpbbStyle": {
+			"root": {
+				"groups": [ "@container" ]
+			},
+			"elements": {
+				"media": {
+					"label": "Image",
+					"selector": ".wpbb-gallery__media",
+					"groups": [ "radius", "border", "shadow", "opacity" ],
+					"states": {
+						"hover": ".wpbb-gallery__item:hover &"
+					},
+					"default": true
+				},
+				"caption": {
+					"label": "Caption",
+					"selector": ".wpbb-gallery__caption",
+					"groups": [ "@text", "background", "padding" ]
+				},
+				"filter": {
+					"label": "Filter buttons",
+					"selector": ".wpbb-gallery__filter-btn",
+					"groups": [ "@control" ],
+					"states": {
+						"hover": ":hover",
+						"focus": ":focus-visible",
+						"active": ".is-active"
+					}
+				},
+				"arrows": {
+					"label": "Carousel arrows",
+					"selector": ".wpbb-carousel__arrow",
+					"groups": [ "color", "background", "border", "radius", "dimensions", "shadow" ],
+					"states": [ "hover", "focus" ]
+				},
+				"dots": {
+					"label": "Carousel dots",
+					"selector": ".wpbb-carousel__dot",
+					"groups": [ "background", "dimensions", "radius" ],
+					"states": {
+						"active": "[aria-current=\"true\"]"
+					}
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [ "wpbb-editor", "file:./index.css" ],
+	"style": [ "wpbb-tokens", "file:./style-index.css" ],
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

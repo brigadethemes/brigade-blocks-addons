@@ -1,0 +1,173 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/flip-box",
+	"version": "1.0.0",
+	"title": "Flip Box",
+	"category": "brigade-blocks-addons",
+	"description": "A card that flips on hover, focus or tap to reveal a message and a call to action.",
+	"keywords": [
+		"brigade",
+		"flip",
+		"card",
+		"hover",
+		"reveal"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"icon": {
+			"type": "string",
+			"default": "zap"
+		},
+		"frontTitle": {
+			"type": "string",
+			"default": ""
+		},
+		"frontText": {
+			"type": "string",
+			"default": ""
+		},
+		"frontStyle": {
+			"type": "string",
+			"enum": [
+				"light",
+				"tint",
+				"dark",
+				"image"
+			],
+			"default": "light"
+		},
+		"imageId": {
+			"type": "integer",
+			"default": 0
+		},
+		"imageUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"backTitle": {
+			"type": "string",
+			"default": ""
+		},
+		"backText": {
+			"type": "string",
+			"default": ""
+		},
+		"backStyle": {
+			"type": "string",
+			"enum": [
+				"brand",
+				"dark",
+				"tint"
+			],
+			"default": "brand"
+		},
+		"buttonText": {
+			"type": "string",
+			"default": ""
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"nofollow": {
+			"type": "boolean",
+			"default": false
+		},
+		"effect": {
+			"type": "string",
+			"enum": [
+				"flip-y",
+				"flip-x",
+				"fade",
+				"slide"
+			],
+			"default": "flip-y"
+		},
+		"height": {
+			"type": "integer",
+			"default": 320
+		},
+		"textAlign": {
+			"type": "string",
+			"enum": [
+				"left",
+				"center"
+			],
+			"default": "center"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@outer"
+				]
+			},
+			"elements": {
+				"front": {
+					"label": "Front",
+					"selector": ".wpbb-flip__front",
+					"groups": [
+						"@box",
+						"@text"
+					],
+					"default": true
+				},
+				"back": {
+					"label": "Back",
+					"selector": ".wpbb-flip__back",
+					"groups": [
+						"@box",
+						"@text"
+					]
+				},
+				"title": {
+					"label": "Titles",
+					"selector": ".wpbb-flip__title",
+					"groups": [
+						"@text"
+					]
+				},
+				"button": {
+					"label": "Button",
+					"selector": ".wpbb-flip__button",
+					"groups": [
+						"@control"
+					],
+					"states": [
+						"hover",
+						"focus",
+						"active"
+					]
+				}
+			}
+		}
+	},
+	"example": {
+		"attributes": {
+			"frontTitle": "Fast delivery",
+			"frontText": "Launch in weeks, not months.",
+			"backTitle": "How we do it",
+			"backText": "A proven process and a design system from day one.",
+			"buttonText": "Learn more",
+			"url": "#"
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"wpbb-editor",
+		"file:./index.css"
+	],
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

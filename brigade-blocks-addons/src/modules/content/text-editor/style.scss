@@ -1,0 +1,91 @@
+// Text Editor — Dinox body type: 16/24 body, 18/32 lead, grey copy, ink
+// emphasis.
+.wpbb-text-editor {
+	font-family: var(--wpbb-font-family);
+	font-size: var(--wpbb-body);
+	line-height: 1.5; // 16 / 24
+	color: var(--wpbb-body-text);
+
+	&.is-size-lg {
+		font-size: var(--wpbb-paragraph-lg);
+		line-height: 1.78; // 18 / 32
+	}
+
+	> * {
+		margin-top: 0;
+		margin-bottom: var(--wpbb-space-md);
+		break-inside: avoid;
+	}
+
+	> :last-child {
+		margin-bottom: 0;
+	}
+
+	strong,
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		color: var(--wpbb-ink);
+	}
+
+	a:where(:not(.wp-element-button)) {
+		color: var(--wpbb-ink);
+		text-decoration-color: var(--wpbb-brand);
+		text-decoration-thickness: 2px;
+		text-underline-offset: 3px;
+
+		&:hover {
+			color: var(--wpbb-brand-text);
+		}
+	}
+
+	ul,
+	ol {
+		padding-left: 1.25em;
+	}
+
+	li::marker {
+		color: var(--wpbb-brand);
+	}
+
+	blockquote {
+		margin-left: 0;
+		padding: var(--wpbb-space-md) var(--wpbb-space-lg);
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface-tint);
+		color: var(--wpbb-ink);
+	}
+
+	&.has-2-columns,
+	&.has-3-columns {
+		column-gap: var(--wpbb-space-2xl);
+	}
+
+	&.has-2-columns {
+		columns: 2;
+	}
+
+	&.has-3-columns {
+		columns: 3;
+	}
+
+	&.has-wpbb-drop-cap > p:first-child::first-letter {
+		float: left;
+		margin: 0.08em 0.12em 0 0;
+		font-size: 3.6em;
+		font-weight: var(--wpbb-weight-semibold);
+		line-height: 0.8;
+		color: var(--wpbb-ink);
+	}
+}
+
+@media (max-width: 781px) {
+
+	.wpbb-text-editor.has-2-columns,
+	.wpbb-text-editor.has-3-columns {
+		columns: 1;
+	}
+}

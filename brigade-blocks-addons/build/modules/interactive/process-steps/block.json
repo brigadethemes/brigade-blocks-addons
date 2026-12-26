@@ -1,0 +1,113 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/process-steps",
+  "version": "1.0.0",
+  "title": "Process Steps",
+  "category": "brigade-blocks-addons",
+  "description": "Explain how you work in a row of numbered or icon steps joined by a connector.",
+  "keywords": [
+    "brigade",
+    "process",
+    "steps",
+    "how it works",
+    "workflow"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "marker": {
+      "type": "string",
+      "enum": [
+        "number",
+        "icon"
+      ],
+      "default": "number"
+    },
+    "connector": {
+      "type": "string",
+      "enum": [
+        "solid",
+        "dashed",
+        "none"
+      ],
+      "default": "dashed"
+    },
+    "textAlign": {
+      "type": "string",
+      "enum": [
+        "left",
+        "center"
+      ],
+      "default": "center"
+    }
+  },
+  "providesContext": {
+    "wpbb/stepsMarker": "marker"
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "step": {
+          "label": "Step",
+          "selector": ".wpbb-step",
+          "groups": [
+            "@box"
+          ],
+          "states": [
+            "hover"
+          ]
+        },
+        "marker": {
+          "label": "Marker",
+          "selector": ".wpbb-step__marker",
+          "groups": [
+            "@text",
+            "background",
+            "border",
+            "radius",
+            "dimensions",
+            "shadow"
+          ],
+          "states": {
+            "hover": ".wpbb-step:hover &"
+          },
+          "default": true
+        },
+        "title": {
+          "label": "Title",
+          "selector": ".wpbb-step__title",
+          "groups": [
+            "@text"
+          ]
+        },
+        "text": {
+          "label": "Text",
+          "selector": ".wpbb-step__text",
+          "groups": [
+            "@text"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

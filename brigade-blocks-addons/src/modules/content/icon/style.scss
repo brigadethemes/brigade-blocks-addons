@@ -1,0 +1,29 @@
+// Icon — the badge itself lives in tokens.css (.wpbb-badge); this is layout
+// only.
+.wpbb-icon-block {
+	display: flex;
+
+	&.is-justify-center {
+		justify-content: center;
+	}
+
+	&.is-justify-right {
+		justify-content: flex-end;
+	}
+}
+
+.wpbb-icon-block__link {
+	display: inline-flex;
+	border-radius: var(--wpbb-radius-round);
+	text-decoration: none;
+
+	&:hover .wpbb-badge:not(.is-style-plain) {
+		background: var(--wpbb-brand);
+		color: var(--wpbb-surface);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 3px;
+	}
+}

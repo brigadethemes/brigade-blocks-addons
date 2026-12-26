@@ -1,0 +1,68 @@
+// Heading — Dinox: ink headings, SemiBold, −1% tracking; coral eyebrow and
+// separator.
+.wpbb-heading {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-md);
+	font-family: var(--wpbb-font-family);
+	color: var(--wpbb-ink);
+
+	&.has-text-align-center {
+		align-items: center;
+		text-align: center;
+	}
+
+	&.has-text-align-right {
+		align-items: flex-end;
+		text-align: right;
+	}
+}
+
+.wpbb-heading__eyebrow {
+	display: inline-block;
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: 0.08em;
+	line-height: 1.4;
+	text-transform: uppercase;
+	color: var(--wpbb-brand-text);
+}
+
+.wpbb-heading .wpbb-heading__title {
+	margin: 0;
+	font-family: inherit;
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	color: inherit;
+}
+
+.wpbb-heading.is-size-md .wpbb-heading__title {
+	font-size: var(--wpbb-heading-md);
+	line-height: 1.35;
+}
+
+.wpbb-heading.is-size-lg .wpbb-heading__title {
+	font-size: var(--wpbb-display-md);
+}
+
+.wpbb-heading.is-size-xl .wpbb-heading__title {
+	font-size: var(--wpbb-display-lg);
+	line-height: 1.1;
+}
+
+.wpbb-heading__separator {
+	display: block;
+	width: 56px;
+	height: 3px;
+	border-radius: var(--wpbb-radius-round);
+	background: var(--wpbb-brand);
+}
+
+.wpbb-heading .wpbb-heading__description {
+	max-width: 640px;
+	margin: 0;
+	font-size: var(--wpbb-paragraph-lg);
+	line-height: 1.78; // 18 / 32
+	color: var(--wpbb-body-text);
+}

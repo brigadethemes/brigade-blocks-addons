@@ -1,0 +1,205 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/product-categories",
+  "version": "1.0.0",
+  "title": "Product Categories",
+  "category": "brigade-blocks-addons",
+  "description": "WooCommerce product categories as image tiles in a grid or carousel.",
+  "keywords": [
+    "brigade",
+    "woocommerce",
+    "categories",
+    "shop",
+    "collections",
+    "product categories"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "categories": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "integer"
+      }
+    },
+    "parentOnly": {
+      "type": "boolean",
+      "default": true
+    },
+    "hideEmpty": {
+      "type": "boolean",
+      "default": true
+    },
+    "number": {
+      "type": "integer",
+      "default": 6
+    },
+    "orderBy": {
+      "type": "string",
+      "enum": [
+        "menu_order",
+        "name",
+        "count"
+      ],
+      "default": "menu_order"
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "grid",
+        "carousel"
+      ],
+      "default": "grid"
+    },
+    "cardStyle": {
+      "type": "string",
+      "enum": [
+        "card",
+        "overlay"
+      ],
+      "default": "overlay"
+    },
+    "columns": {
+      "type": "integer",
+      "default": 3
+    },
+    "columnsTablet": {
+      "type": "integer",
+      "default": 3
+    },
+    "columnsMobile": {
+      "type": "integer",
+      "default": 2
+    },
+    "imageRatio": {
+      "type": "string",
+      "enum": [
+        "1/1",
+        "3/4",
+        "4/3",
+        "16/9"
+      ],
+      "default": "1/1"
+    },
+    "titleTag": {
+      "type": "string",
+      "enum": [
+        "h3",
+        "h2",
+        "h4",
+        "h5",
+        "h6",
+        "p"
+      ],
+      "default": "h3"
+    },
+    "showCount": {
+      "type": "boolean",
+      "default": true
+    },
+    "showDescription": {
+      "type": "boolean",
+      "default": false
+    },
+    "showArrows": {
+      "type": "boolean",
+      "default": true
+    },
+    "showDots": {
+      "type": "boolean",
+      "default": true
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": false
+    },
+    "autoplayDelay": {
+      "type": "integer",
+      "default": 5000
+    },
+    "loop": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "tile": {
+          "label": "Tile",
+          "selector": ".wpbb-product-cat",
+          "groups": [
+            "@box"
+          ],
+          "states": [
+            "hover"
+          ],
+          "default": true
+        },
+        "overlay": {
+          "label": "Overlay",
+          "selector": ".wpbb-product-cat__overlay",
+          "groups": [
+            "background",
+            "opacity"
+          ],
+          "states": {
+            "hover": ".wpbb-product-cat:hover &"
+          }
+        },
+        "title": {
+          "label": "Title",
+          "selector": ".wpbb-product-cat__title",
+          "groups": [
+            "@text"
+          ]
+        },
+        "count": {
+          "label": "Count",
+          "selector": ".wpbb-product-cat__count",
+          "groups": [
+            "@text"
+          ]
+        },
+        "arrows": {
+          "label": "Carousel arrows",
+          "selector": ".wpbb-carousel__arrow",
+          "groups": [
+            "color",
+            "background",
+            "border",
+            "radius",
+            "dimensions",
+            "shadow"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

@@ -1,0 +1,136 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/user-profile",
+  "version": "1.0.0",
+  "title": "User Profile",
+  "category": "brigade-blocks-addons",
+  "description": "The logged-in visitor’s avatar, name and bio, with account and log-out links. Logged-out visitors can see a login link instead.",
+  "keywords": [
+    "brigade",
+    "user",
+    "profile",
+    "account",
+    "avatar",
+    "logout",
+    "log out",
+    "member"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "layout": {
+      "type": "string",
+      "enum": [
+        "horizontal",
+        "vertical"
+      ],
+      "default": "horizontal"
+    },
+    "showAvatar": {
+      "type": "boolean",
+      "default": true
+    },
+    "avatarSize": {
+      "type": "integer",
+      "default": 72
+    },
+    "greeting": {
+      "type": "string",
+      "default": ""
+    },
+    "showEmail": {
+      "type": "boolean",
+      "default": false
+    },
+    "showBio": {
+      "type": "boolean",
+      "default": true
+    },
+    "showAccountLink": {
+      "type": "boolean",
+      "default": true
+    },
+    "accountLinkText": {
+      "type": "string",
+      "default": ""
+    },
+    "showLogout": {
+      "type": "boolean",
+      "default": true
+    },
+    "loggedOut": {
+      "type": "string",
+      "enum": [
+        "login-link",
+        "hide"
+      ],
+      "default": "login-link"
+    },
+    "loginText": {
+      "type": "string",
+      "default": ""
+    },
+    "loginUrl": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@box"
+        ]
+      },
+      "elements": {
+        "avatar": {
+          "label": "Avatar",
+          "selector": ".wpbb-profile__avatar",
+          "groups": [
+            "radius",
+            "border",
+            "shadow"
+          ]
+        },
+        "name": {
+          "label": "Name",
+          "selector": ".wpbb-profile__name",
+          "groups": [
+            "@text"
+          ],
+          "default": true
+        },
+        "bio": {
+          "label": "Bio",
+          "selector": ".wpbb-profile__bio",
+          "groups": [
+            "@text"
+          ]
+        },
+        "links": {
+          "label": "Links",
+          "selector": ".wpbb-profile__link",
+          "groups": [
+            "@control"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

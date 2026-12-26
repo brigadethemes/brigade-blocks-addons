@@ -1,0 +1,168 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/image-box",
+	"version": "1.0.0",
+	"title": "Image Box",
+	"category": "brigade-blocks-addons",
+	"description": "An image card with title, text and link — stacked, or with text over a dark scrim.",
+	"keywords": [
+		"brigade",
+		"card",
+		"image",
+		"service",
+		"portfolio"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"id": {
+			"type": "integer",
+			"default": 0
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"alt": {
+			"type": "string",
+			"default": ""
+		},
+		"sizeSlug": {
+			"type": "string",
+			"default": "large"
+		},
+		"aspectRatio": {
+			"type": "string",
+			"enum": [
+				"auto",
+				"1/1",
+				"4/3",
+				"3/2",
+				"16/9",
+				"3/4"
+			],
+			"default": "4/3"
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"titleTag": {
+			"type": "string",
+			"enum": [
+				"h2",
+				"h3",
+				"h4",
+				"h5",
+				"h6",
+				"p"
+			],
+			"default": "h3"
+		},
+		"text": {
+			"type": "string",
+			"default": ""
+		},
+		"linkText": {
+			"type": "string",
+			"default": ""
+		},
+		"href": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"nofollow": {
+			"type": "boolean",
+			"default": false
+		},
+		"layout": {
+			"type": "string",
+			"enum": [
+				"stacked",
+				"overlay"
+			],
+			"default": "stacked"
+		},
+		"textAlign": {
+			"type": "string",
+			"enum": [
+				"left",
+				"center"
+			],
+			"default": "left"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"wpbbStyle": {
+			"root": {
+				"label": "Card",
+				"groups": [
+					"@container"
+				],
+				"states": [
+					"hover"
+				]
+			},
+			"elements": {
+				"media": {
+					"label": "Image",
+					"selector": ".wpbb-image-box__media",
+					"groups": [
+						"radius",
+						"dimensions",
+						"opacity",
+						"margin"
+					]
+				},
+				"body": {
+					"label": "Content area",
+					"selector": ".wpbb-image-box__body",
+					"groups": [
+						"background",
+						"padding"
+					]
+				},
+				"title": {
+					"label": "Title",
+					"selector": ".wpbb-image-box__title",
+					"groups": [
+						"@text"
+					],
+					"states": {
+						"hover": ".wpbb-image-box:hover &"
+					}
+				},
+				"text": {
+					"label": "Text",
+					"selector": ".wpbb-image-box__text",
+					"groups": [
+						"@text"
+					]
+				},
+				"link": {
+					"label": "Link",
+					"selector": ".wpbb-image-box__more",
+					"groups": [
+						"@text"
+					],
+					"states": {
+						"hover": ".wpbb-image-box:hover &"
+					}
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "wpbb-editor",
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

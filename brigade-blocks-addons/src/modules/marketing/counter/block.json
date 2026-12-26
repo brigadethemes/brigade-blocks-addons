@@ -1,0 +1,147 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/counter",
+	"version": "1.0.0",
+	"title": "Counter",
+	"category": "brigade-blocks-addons",
+	"description": "An animated statistic that counts up when scrolled into view, with prefix, suffix and optional icon badge.",
+	"keywords": [
+		"brigade",
+		"counter",
+		"number",
+		"statistic",
+		"stats",
+		"fun fact"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"start": {
+			"type": "number",
+			"default": 0
+		},
+		"end": {
+			"type": "number",
+			"default": 340
+		},
+		"decimals": {
+			"type": "integer",
+			"default": 0
+		},
+		"prefix": {
+			"type": "string",
+			"default": ""
+		},
+		"suffix": {
+			"type": "string",
+			"default": "+"
+		},
+		"separator": {
+			"type": "string",
+			"enum": [
+				",",
+				".",
+				" ",
+				""
+			],
+			"default": ","
+		},
+		"duration": {
+			"type": "integer",
+			"default": 2000
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"icon": {
+			"type": "string",
+			"default": ""
+		},
+		"iconStyle": {
+			"type": "string",
+			"enum": [
+				"warm",
+				"cool",
+				"brand",
+				"dark",
+				"outline",
+				"plain"
+			],
+			"default": "warm"
+		},
+		"layout": {
+			"type": "string",
+			"enum": [
+				"stacked",
+				"inline"
+			],
+			"default": "stacked"
+		},
+		"textAlign": {
+			"type": "string",
+			"enum": [
+				"left",
+				"center"
+			],
+			"default": "center"
+		},
+		"numberColor": {
+			"type": "string",
+			"enum": [
+				"ink",
+				"brand"
+			],
+			"default": "ink"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@container"
+				]
+			},
+			"elements": {
+				"number": {
+					"label": "Number",
+					"selector": ".wpbb-counter__number",
+					"groups": [
+						"@text"
+					],
+					"default": true
+				},
+				"title": {
+					"label": "Title",
+					"selector": ".wpbb-counter__title",
+					"groups": [
+						"@text"
+					]
+				},
+				"badge": {
+					"label": "Icon",
+					"selector": ".wpbb-badge",
+					"groups": [
+						"color",
+						"background",
+						"border",
+						"radius",
+						"dimensions"
+					]
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"wpbb-editor"
+	],
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

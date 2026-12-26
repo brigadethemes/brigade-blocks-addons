@@ -1,0 +1,7586 @@
+# Copyright (C) 2026 Brigade Themes
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Brigade Blocks Addons 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/brigade-blocks-addons\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-18T06:49:18+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: brigade-blocks-addons\n"
+
+#. Plugin Name of the plugin
+#: brigade-blocks-addons.php
+#: includes/admin/views/settings.php:100
+msgid "Brigade Blocks Addons"
+msgstr ""
+
+#. Description of the plugin
+#: brigade-blocks-addons.php
+msgid "Modular blocks for the native WordPress Block Editor — layout containers, content, interactive, marketing and post blocks with in-depth styling. Enable only the modules you need."
+msgstr ""
+
+#. Author of the plugin
+#: brigade-blocks-addons.php
+#: includes/admin/views/settings.php:99
+msgid "Brigade Themes"
+msgstr ""
+
+#. Author URI of the plugin
+#: brigade-blocks-addons.php
+msgid "https://profiles.wordpress.org/brigadethemes/"
+msgstr ""
+
+#. translators: %s: minimum WordPress version
+#: brigade-blocks-addons.php:59
+#, php-format
+msgid "Brigade Blocks Addons requires WordPress %s or higher."
+msgstr ""
+
+#: build/modules/advanced/advanced-search/render.php:33
+#: build/modules/advanced/advanced-search/index.js:1
+msgid "Search…"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/render.php:36
+#: build/modules/woocommerce/product-search/render.php:26
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Search"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/render.php:45
+msgid "Everything"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/render.php:53
+msgid "Content type"
+msgstr ""
+
+#. translators: %s: taxonomy name, e.g. Categories
+#: build/modules/advanced/advanced-search/render.php:84
+#, php-format
+msgid "All %s"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/render.php:109
+msgid "See all results"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/render.php:110
+msgid "No results found."
+msgstr ""
+
+#. translators: %d: number of results
+#: build/modules/advanced/advanced-search/render.php:112
+#, php-format
+msgid "%d results available. Use the up and down arrow keys to browse."
+msgstr ""
+
+#: build/modules/advanced/advanced-search/render.php:114
+msgid "Search suggestions"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/render.php:125
+msgid "Search for"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/render.php:22
+msgid "Choose a public taxonomy."
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/render.php:47
+msgid "No terms found."
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/render.php:69
+#: build/modules/media/gallery/render.php:143
+#: build/modules/posts/posts/render.php:86
+#: build/modules/advanced/taxonomy-filter/index.js:2
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/gallery/index.js:2
+msgid "All"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/render.php:101
+msgid "Go"
+msgstr ""
+
+#: build/modules/content/button/render.php:51
+#: build/modules/content/google-maps/render.php:89
+#: build/modules/posts/author-box/render.php:70
+#: build/modules/utilities/whatsapp-chat/render.php:31
+#: includes/admin/class-admin.php:138
+#: includes/admin/views/settings.php:80
+#: includes/admin/views/settings.php:102
+#: includes/class-social.php:143
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: build/modules/content/google-maps/render.php:60
+msgid "This map is provided by Google. Loading it shares your IP address with Google."
+msgstr ""
+
+#: build/modules/content/google-maps/render.php:64
+msgid "Show map"
+msgstr ""
+
+#: build/modules/content/google-maps/render.php:87
+#: build/modules/content/google-maps/index.js:1
+msgid "Get directions"
+msgstr ""
+
+#: build/modules/content/video/render.php:29
+#: build/modules/content/video/index.js:1
+msgid "Video"
+msgstr ""
+
+#. translators: %s: video title
+#: build/modules/content/video/render.php:105
+#: build/modules/media/video-gallery/render.php:95
+#, php-format
+msgid "Play video: %s"
+msgstr ""
+
+#: build/modules/data-visualization/chart/render.php:40
+msgid "The data link could not be read, so the saved data is shown. For Google Sheets, share the sheet with “Anyone with the link” or publish it to the web."
+msgstr ""
+
+#: build/modules/data-visualization/chart/render.php:62
+msgid "Add some data to show the chart."
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/render.php:75
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Up"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/render.php:75
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Down"
+msgstr ""
+
+#: build/modules/forms/form-styler/render.php:27
+msgid "Choose a form in the block settings."
+msgstr ""
+
+#. translators: %s: form plugin name
+#: build/modules/forms/form-styler/render.php:29
+#, php-format
+msgid "%s is not active. Activate it, or choose another form plugin."
+msgstr ""
+
+#. translators: %s: user display name
+#: build/modules/forms/login-form/render.php:40
+#, php-format
+msgid "You are logged in as %s."
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:42
+#: build/modules/forms/user-profile/render.php:75
+msgid "Log out"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:150
+#: build/modules/forms/login-form/render.php:206
+msgid "Username or email address"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:151
+msgid "Password"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:154
+msgid "Remember me"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:161
+msgid "Forgot your password?"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:164
+msgid "No account yet?"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:164
+msgid "Create one"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:169
+#: build/modules/forms/login-form/render.php:173
+#: build/modules/forms/login-form/render.php:192
+#: build/modules/forms/user-profile/render.php:32
+#: build/modules/forms/login-form/index.js:1
+#: build/modules/forms/user-profile/index.js:1
+msgid "Log in"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:185
+msgid "Create an account"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:186
+msgid "We will email you a link to set your password."
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:188
+msgid "Username"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:189
+#: build/modules/forms/user-profile/index.js:1
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Email address"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:191
+msgid "Create account"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:192
+msgid "Already have an account?"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:203
+msgid "Reset your password"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:204
+msgid "Enter your username or email address and we will email you a link to choose a new password."
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:207
+msgid "Email reset link"
+msgstr ""
+
+#: build/modules/forms/login-form/render.php:208
+msgid "Back to log in"
+msgstr ""
+
+#: build/modules/forms/user-profile/render.php:72
+#: build/modules/forms/user-profile/index.js:1
+msgid "My account"
+msgstr ""
+
+#: build/modules/interactive/slider/render.php:37
+msgid "Slides"
+msgstr ""
+
+#. translators: %d: tab number
+#: build/modules/interactive/tabs/render.php:39
+#: build/modules/interactive/tabs/index.js:2
+#: build/modules/interactive/tabs/index.js:3
+#, php-format,js-format
+msgid "Tab %d"
+msgstr ""
+
+#: build/modules/interactive/toggle/render.php:27
+#: build/modules/interactive/toggle/index.js:1
+msgid "Monthly"
+msgstr ""
+
+#: build/modules/interactive/toggle/render.php:28
+#: build/modules/interactive/toggle/index.js:1
+msgid "Yearly"
+msgstr ""
+
+#: build/modules/marketing/flip-box/render.php:29
+#: build/modules/interactive/slider/index.js:2
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Learn more"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/render.php:49
+#: build/modules/marketing/progress-bar/index.js:1
+msgid "Progress"
+msgstr ""
+
+#: build/modules/media/before-after/render.php:42
+#: build/modules/content/button/index.js:1
+#: build/modules/data-visualization/progress-chart/index.js:5
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/media/before-after/index.js:1
+msgid "Before"
+msgstr ""
+
+#: build/modules/media/before-after/render.php:43
+#: build/modules/content/button/index.js:1
+#: build/modules/data-visualization/progress-chart/index.js:5
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/media/before-after/index.js:1
+msgid "After"
+msgstr ""
+
+#. translators: 1: "before" label, 2: "after" label
+#: build/modules/media/before-after/render.php:68
+#, php-format
+msgid "Comparison slider: %1$s and %2$s images"
+msgstr ""
+
+#. translators: %d: number of images shown after filtering (announced to screen readers).
+#: build/modules/media/gallery/render.php:92
+#, php-format
+msgid "Showing %d images."
+msgstr ""
+
+#: build/modules/media/gallery/render.php:95
+#: build/modules/media/gallery/index.js:3
+msgid "Gallery"
+msgstr ""
+
+#. translators: 1: image number, 2: number of images
+#: build/modules/media/gallery/render.php:124
+#, php-format
+msgid "Image %1$d of %2$d"
+msgstr ""
+
+#: build/modules/media/gallery/render.php:144
+msgid "Filter images"
+msgstr ""
+
+#: build/modules/media/video-gallery/render.php:68
+#: build/modules/media/video-gallery/index.js:2
+msgid "Videos"
+msgstr ""
+
+#. translators: %d: video number
+#: build/modules/media/video-gallery/render.php:81
+#, php-format
+msgid "Video %d"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/render.php:35
+#: build/modules/navigation/breadcrumbs/index.js:1
+msgid "Home"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/render.php:88
+msgid "Breadcrumb"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/render.php:65
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "Contents"
+msgstr ""
+
+#. translators: %d: number of stars, 1 to 5
+#: build/modules/people/testimonials/render.php:59
+#, php-format
+msgid "Rated %d out of 5 star"
+msgid_plural "Rated %d out of 5 stars"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/modules/people/testimonials/render.php:107
+#: build/modules/people/testimonials/index.js:4
+msgid "Testimonials"
+msgstr ""
+
+#: build/modules/posts/author-box/render.php:38
+msgid "Written by"
+msgstr ""
+
+#: build/modules/posts/author-box/render.php:43
+#: build/modules/posts/author-box/index.js:1
+msgid "View all posts"
+msgstr ""
+
+#. translators: %s: author name
+#: build/modules/posts/author-box/render.php:52
+#, php-format
+msgid "About %s"
+msgstr ""
+
+#: build/modules/posts/posts/render.php:33
+#: includes/modules/posts/module.php:51
+#: build/modules/posts/posts/index.js:2
+msgid "No posts found."
+msgstr ""
+
+#: build/modules/posts/posts/render.php:77
+msgid "Featured posts"
+msgstr ""
+
+#: build/modules/posts/posts/render.php:77
+#: includes/class-modules.php:72
+msgid "Posts"
+msgstr ""
+
+#: build/modules/posts/posts/render.php:85
+msgid "Filter posts"
+msgstr ""
+
+#: build/modules/posts/posts/render.php:102
+#: build/modules/posts/posts/index.js:2
+msgid "Load more"
+msgstr ""
+
+#: build/modules/utilities/social-icons/render.php:36
+msgid "Social media"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/render.php:28
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/render.php:38
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Typically replies within an hour"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/render.php:39
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Hi there! How can we help you?"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/render.php:62
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Start chat"
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/render.php:38
+msgid "Choose a product, or place this block in the single product template."
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/render.php:39
+#: build/modules/woocommerce/store-page/index.js:1
+msgid "Cart"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/render.php:68
+#: build/modules/woocommerce/mini-cart/index.js:1
+msgid "Your cart"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/render.php:85
+msgid "Close cart"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/render.php:58
+msgid "No product categories found."
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/render.php:76
+msgid "Product categories"
+msgstr ""
+
+#. translators: %s: number of products
+#: build/modules/woocommerce/product-categories/render.php:89
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/modules/woocommerce/product-search/render.php:23
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Search products…"
+msgstr ""
+
+#: build/modules/woocommerce/product-search/render.php:51
+msgid "All categories"
+msgstr ""
+
+#: build/modules/woocommerce/product-search/render.php:58
+#: build/modules/navigation/breadcrumbs/index.js:1
+#: build/modules/woocommerce/products/index.js:2
+msgid "Category"
+msgstr ""
+
+#: build/modules/woocommerce/product-search/render.php:73
+msgid "Search products"
+msgstr ""
+
+#: build/modules/woocommerce/products/render.php:52
+msgid "Related products and upsells appear on single product pages."
+msgstr ""
+
+#: build/modules/woocommerce/products/render.php:53
+msgid "Cross-sells appear when the cart contains products that have them."
+msgstr ""
+
+#: build/modules/woocommerce/products/render.php:53
+msgid "No products found."
+msgstr ""
+
+#: build/modules/woocommerce/products/render.php:85
+#: build/modules/woocommerce/products/index.js:2
+msgid "Products"
+msgstr ""
+
+#: includes/admin/class-admin.php:97
+#: includes/admin/class-admin.php:98
+#: includes/admin/views/settings.php:93
+#: includes/class-blocks.php:104
+#: build/styles/index.js:4
+msgid "Brigade Blocks"
+msgstr ""
+
+#: includes/admin/class-admin.php:119
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:137
+msgid "Documentation"
+msgstr ""
+
+#: includes/admin/class-admin.php:170
+msgid "Saving…"
+msgstr ""
+
+#: includes/admin/class-admin.php:171
+#: includes/admin/class-admin.php:205
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin/class-admin.php:172
+msgid "Your changes could not be saved. Please try again."
+msgstr ""
+
+#: includes/admin/class-admin.php:185
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: includes/admin/class-admin.php:188
+msgid "Your session has expired. Reload the page and try again."
+msgstr ""
+
+#. translators: 1: enabled blocks, 2: total blocks
+#: includes/admin/class-admin.php:251
+#: includes/admin/views/settings.php:150
+#, php-format
+msgid "%1$d of %2$d blocks on"
+msgstr ""
+
+#: includes/admin/views/settings.php:38
+msgid "Pro"
+msgstr ""
+
+#: includes/admin/views/settings.php:51
+msgid "Available in Brigade Blocks Addons Pro"
+msgstr ""
+
+#: includes/admin/views/settings.php:67
+msgid "Brigade Blocks Addons Pro is installed but not active."
+msgstr ""
+
+#: includes/admin/views/settings.php:69
+msgid "Update Brigade Blocks Addons Pro to use these blocks with this version."
+msgstr ""
+
+#: includes/admin/views/settings.php:71
+msgid "Available in Brigade Blocks Addons Pro."
+msgstr ""
+
+#: includes/admin/views/settings.php:101
+msgid "Enable what you need. Disable what you don’t. Disabled modules register no blocks, scripts or styles."
+msgstr ""
+
+#: includes/admin/views/settings.php:102
+msgid "Read the documentation"
+msgstr ""
+
+#: includes/admin/views/settings.php:108
+msgid "Active modules"
+msgstr ""
+
+#: includes/admin/views/settings.php:112
+msgid "Active blocks"
+msgstr ""
+
+#: includes/admin/views/settings.php:116
+msgid "On the roadmap"
+msgstr ""
+
+#: includes/admin/views/settings.php:130
+msgid "Modules"
+msgstr ""
+
+#: includes/admin/views/settings.php:131
+msgid "Switch a module off to remove all of its blocks from the editor and the front end. Content already saved in your posts is kept and comes back when you switch the module on again."
+msgstr ""
+
+#. translators: %s: required plugin name
+#: includes/admin/views/settings.php:165
+#, php-format
+msgid "Requires %s to be installed and active. Its blocks stay unregistered until then."
+msgstr ""
+
+#. translators: %s: module name
+#: includes/admin/views/settings.php:176
+#: includes/admin/views/settings.php:236
+#, php-format
+msgid "%s blocks"
+msgstr ""
+
+#: includes/admin/views/settings.php:191
+msgid "Enable all"
+msgstr ""
+
+#: includes/admin/views/settings.php:192
+msgid "Disable all"
+msgstr ""
+
+#. translators: %s: comma-separated block names
+#: includes/admin/views/settings.php:204
+#, php-format
+msgid "Coming next: %s"
+msgstr ""
+
+#. translators: %d: number of blocks
+#: includes/admin/views/settings.php:221
+#, php-format
+msgid "%d Pro block"
+msgid_plural "%d Pro blocks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/views/settings.php:252
+#: build/modules/interactive/process-steps/index.js:1
+#: build/modules/interactive/tabs/index.js:1
+msgid "Design"
+msgstr ""
+
+#: includes/admin/views/settings.php:253
+msgid "Blocks use the Dinox style system: coral accent, ink headings, 6px corners. Themes can override any token with CSS custom properties (--wpbb-brand, --wpbb-radius, …)."
+msgstr ""
+
+#: includes/admin/views/settings.php:256
+msgid "Block typography"
+msgstr ""
+
+#: includes/admin/views/settings.php:260
+msgid "Dinox — Urbanist"
+msgstr ""
+
+#: includes/admin/views/settings.php:261
+msgid "Loads the bundled Urbanist font from your own server, only on pages that use a block."
+msgstr ""
+
+#: includes/admin/views/settings.php:267
+msgid "Inherit from theme"
+msgstr ""
+
+#: includes/admin/views/settings.php:268
+msgid "Blocks use your theme’s fonts. No font files are loaded."
+msgstr ""
+
+#: includes/admin/views/settings.php:277
+msgid "Roadmap"
+msgstr ""
+
+#: includes/admin/views/settings.php:278
+msgid "These modules ship in upcoming releases. Each arrives as an independent module you can switch on or off."
+msgstr ""
+
+#: includes/admin/views/settings.php:289
+msgid "Planned"
+msgstr ""
+
+#: includes/admin/views/settings.php:305
+msgid "Changes apply to the editor and the front end as soon as you save."
+msgstr ""
+
+#: includes/admin/views/settings.php:307
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-assets.php:82
+msgid "Media viewer"
+msgstr ""
+
+#: includes/class-assets.php:83
+msgid "Close"
+msgstr ""
+
+#: includes/class-assets.php:84
+#: includes/helpers.php:410
+msgid "Previous"
+msgstr ""
+
+#: includes/class-assets.php:85
+#: includes/helpers.php:411
+msgid "Next"
+msgstr ""
+
+#. translators: 1: current item number, 2: total number of items
+#: includes/class-assets.php:87
+#, php-format
+msgid "%1$d / %2$d"
+msgstr ""
+
+#. translators: %s: number of comments
+#: includes/class-dynamic-values.php:101
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: minutes
+#: includes/class-dynamic-values.php:106
+#: includes/modules/posts/class-card.php:108
+#, php-format
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-modules.php:54
+msgid "Content"
+msgstr ""
+
+#: includes/class-modules.php:55
+msgid "Essential blocks for page content: headings, text, images, icons, buttons, video, maps and embeds."
+msgstr ""
+
+#: includes/class-modules.php:60
+msgid "Interactive"
+msgstr ""
+
+#: includes/class-modules.php:61
+msgid "Sliders you design yourself, accordions, tabs, content toggles, timelines and process steps."
+msgstr ""
+
+#: includes/class-modules.php:66
+msgid "Marketing"
+msgstr ""
+
+#: includes/class-modules.php:67
+msgid "Conversion-focused blocks for landing pages and business sites."
+msgstr ""
+
+#: includes/class-modules.php:73
+msgid "Post grids, lists, masonry, carousels and sliders with AJAX load more and filters; author box and dynamic fields."
+msgstr ""
+
+#: includes/class-modules.php:78
+msgid "Media"
+msgstr ""
+
+#: includes/class-modules.php:79
+msgid "Galleries (grid, masonry, carousel, slider) with lightbox and filters, before/after comparisons and video galleries."
+msgstr ""
+
+#: includes/class-modules.php:84
+msgid "People"
+msgstr ""
+
+#: includes/class-modules.php:85
+msgid "Team member cards with social links, and testimonials with ratings in a grid or carousel."
+msgstr ""
+
+#: includes/class-modules.php:90
+msgid "Navigation"
+msgstr ""
+
+#: includes/class-modules.php:91
+msgid "Breadcrumbs with structured data, and a table of contents that builds itself from your headings."
+msgstr ""
+
+#: includes/class-modules.php:96
+msgid "Forms"
+msgstr ""
+
+#: includes/class-modules.php:97
+msgid "Login, registration and lost-password forms that work without reloading, a user profile card, and a styler for Contact Form 7 and WPForms."
+msgstr ""
+
+#: includes/class-modules.php:102
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/class-modules.php:103
+msgid "Products (grid, list, carousel, slider), product categories, product search, add to cart, a mini cart drawer and cart / checkout / account pages."
+msgstr ""
+
+#: includes/class-modules.php:114
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-modules.php:115
+msgid "Advanced Search with live results, and a Taxonomy Filter that links to category, tag and other taxonomy archives."
+msgstr ""
+
+#: includes/class-modules.php:120
+msgid "Utilities"
+msgstr ""
+
+#: includes/class-modules.php:121
+msgid "Social icons for 28 networks, and a WhatsApp chat button with a greeting card."
+msgstr ""
+
+#: includes/class-modules.php:126
+msgid "Data Visualization"
+msgstr ""
+
+#: includes/class-modules.php:127
+msgid "Bar, line, area, pie, doughnut and radar charts (typed in or from a CSV / Google Sheets link), progress rings and gauges, and statistics cards — lightweight SVG with accessible data tables."
+msgstr ""
+
+#: includes/class-pro.php:39
+msgid "Dynamic Data"
+msgstr ""
+
+#: includes/class-pro.php:40
+msgid "Loop Builder for custom queries and designs, Dynamic Tags for live values in any text, and Conditional Content for restricting or scheduling content."
+msgstr ""
+
+#: includes/class-pro.php:44
+msgid "Conditional Content"
+msgstr ""
+
+#: includes/class-pro.php:45
+msgid "Show blocks only to the right visitors, at the right time."
+msgstr ""
+
+#: includes/class-pro.php:48
+msgid "Loop Builder"
+msgstr ""
+
+#: includes/class-pro.php:49
+msgid "Query any post type and design each item with blocks."
+msgstr ""
+
+#: includes/class-pro.php:54
+msgid "Popups"
+msgstr ""
+
+#: includes/class-pro.php:55
+msgid "Popup Builder: modals, slide-ins and bars you design with blocks, opened on load, scroll, exit intent or click."
+msgstr ""
+
+#: includes/class-pro.php:59
+msgid "Popup"
+msgstr ""
+
+#: includes/class-pro.php:60
+msgid "A modal, slide-in or bar with any blocks inside."
+msgstr ""
+
+#: includes/class-pro.php:65
+#: includes/class-pro.php:70
+msgid "Mega Menu"
+msgstr ""
+
+#: includes/class-pro.php:66
+msgid "A navigation bar whose items open large panels you design with blocks."
+msgstr ""
+
+#: includes/class-pro.php:71
+msgid "Menu items that open panels of columns, links, images and buttons."
+msgstr ""
+
+#: includes/class-pro.php:76
+msgid "Shop Tools"
+msgstr ""
+
+#: includes/class-pro.php:77
+msgid "Wishlist and Product Compare for WooCommerce."
+msgstr ""
+
+#: includes/class-pro.php:81
+msgid "Wishlist / Compare Button"
+msgstr ""
+
+#: includes/class-pro.php:82
+msgid "Adds a product to the wishlist or the comparison."
+msgstr ""
+
+#: includes/class-pro.php:85
+msgid "Wishlist"
+msgstr ""
+
+#: includes/class-pro.php:86
+msgid "The products a visitor saved."
+msgstr ""
+
+#: includes/class-pro.php:89
+msgid "Product Comparison"
+msgstr ""
+
+#: includes/class-pro.php:90
+msgid "Up to 4 products side by side."
+msgstr ""
+
+#: includes/class-pro.php:195
+msgid "Activate Pro"
+msgstr ""
+
+#: includes/class-pro.php:202
+msgid "Update Pro"
+msgstr ""
+
+#: includes/class-pro.php:209
+msgid "Get Pro"
+msgstr ""
+
+#. translators: %s: network name, e.g. Facebook
+#: includes/class-social.php:144
+#, php-format
+msgid "%s (opens in a new tab)"
+msgstr ""
+
+#: includes/helpers.php:383
+msgid "carousel"
+msgstr ""
+
+#: includes/helpers.php:402
+msgid "Pause autoplay"
+msgstr ""
+
+#: includes/helpers.php:402
+msgid "Start autoplay"
+msgstr ""
+
+#. translators: %d: slide number (filled in by the carousel script).
+#: includes/helpers.php:406
+#, php-format
+msgid "Go to slide %d"
+msgstr ""
+
+#. translators: %d: series number
+#: includes/modules/data-visualization/class-chart.php:378
+#: includes/modules/data-visualization/class-chart.php:455
+#: includes/modules/data-visualization/class-chart.php:747
+#: build/modules/data-visualization/chart/index.js:4
+#, php-format,js-format
+msgid "Series %d"
+msgstr ""
+
+#: includes/modules/data-visualization/class-chart.php:417
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Chart"
+msgstr ""
+
+#: includes/modules/data-visualization/class-chart.php:452
+#: build/modules/content/divider/index.js:1
+#: build/modules/data-visualization/chart/index.js:1
+#: build/modules/data-visualization/progress-chart/index.js:5
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/posts/author-box/index.js:1
+#: build/modules/woocommerce/mini-cart/index.js:1
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Label"
+msgstr ""
+
+#: includes/modules/data-visualization/class-chart.php:466
+#: build/modules/data-visualization/chart/index.js:1
+msgid "Chart data"
+msgstr ""
+
+#: includes/modules/data-visualization/class-chart.php:517
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Total"
+msgstr ""
+
+#: includes/modules/forms/class-account.php:90
+msgid "Your session expired. Please try again."
+msgstr ""
+
+#: includes/modules/forms/class-account.php:139
+msgid "You are already logged in."
+msgstr ""
+
+#: includes/modules/forms/class-account.php:155
+msgid "The username or password you entered is incorrect."
+msgstr ""
+
+#: includes/modules/forms/class-account.php:169
+msgid "You are now logged in. Redirecting…"
+msgstr ""
+
+#: includes/modules/forms/class-account.php:186
+msgid "User registration is currently not allowed."
+msgstr ""
+
+#: includes/modules/forms/class-account.php:197
+msgid "Registration complete. Please check your email for a link to set your password."
+msgstr ""
+
+#: includes/modules/forms/class-account.php:213
+msgid "Please enter a username or email address."
+msgstr ""
+
+#: includes/modules/forms/class-account.php:217
+msgid "If an account matches, we have emailed a link to reset the password. Please check your inbox."
+msgstr ""
+
+#: includes/modules/forms/class-account.php:223
+msgid "The email could not be sent."
+msgstr ""
+
+#: includes/modules/navigation/module.php:343
+#: includes/modules/navigation/module.php:346
+#: includes/modules/navigation/module.php:352
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: includes/modules/navigation/module.php:349
+#: includes/modules/navigation/module.php:356
+msgctxt "monthly archives date format"
+msgid "F"
+msgstr ""
+
+#: includes/modules/navigation/module.php:359
+msgctxt "daily archives date format"
+msgid "j"
+msgstr ""
+
+#. translators: %s: search terms
+#: includes/modules/navigation/module.php:362
+#, php-format
+msgid "Search results for “%s”"
+msgstr ""
+
+#: includes/modules/navigation/module.php:364
+msgid "Page not found"
+msgstr ""
+
+#: includes/modules/posts/class-card.php:57
+msgid "(no title)"
+msgstr ""
+
+#: includes/modules/posts/class-card.php:124
+#: build/modules/posts/posts/index.js:2
+msgid "Read more"
+msgstr ""
+
+#. translators: %d: number of posts
+#: includes/modules/posts/module.php:48
+#, php-format
+msgid "%d more posts loaded."
+msgstr ""
+
+#. translators: %s: number of posts now shown (announced to screen readers after filtering)
+#: includes/modules/posts/module.php:50
+#, php-format
+msgid "Showing %s."
+msgstr ""
+
+#: includes/modules/posts/module.php:52
+msgid "Could not load posts. Please try again."
+msgstr ""
+
+#: includes/modules/woocommerce/class-product-card.php:29
+msgid "Sold out"
+msgstr ""
+
+#. translators: %d: discount percentage
+#: includes/modules/woocommerce/class-product-card.php:38
+#, php-format
+msgid "-%d%%"
+msgstr ""
+
+#: includes/modules/woocommerce/class-product-card.php:40
+msgid "Sale"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/marketing/counter/index.js:1
+msgid "Warm tint (brand)"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/marketing/counter/index.js:1
+msgid "Cool tint (mint)"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/marketing/counter/index.js:1
+msgid "Solid brand"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/marketing/counter/index.js:1
+msgid "Solid dark"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/button/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/forms/form-styler/index.js:2
+#: build/modules/forms/login-form/index.js:1
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/people/team-member/index.js:4
+#: build/modules/utilities/social-icons/index.js:4
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Outline"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/marketing/counter/index.js:1
+msgid "Plain icon"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/image-box/index.js:1
+#: build/modules/content/image/index.js:1
+#: build/modules/media/before-after/index.js:1
+#: build/modules/media/gallery/index.js:1
+#: build/modules/people/team-member/index.js:1
+#: build/modules/posts/posts/index.js:1
+#: build/modules/woocommerce/products/index.js:2
+#: build/styles/index.js:3
+msgid "Original"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/marketing/counter/index.js:1
+msgid "Icon style"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/data-visualization/progress-chart/index.js:5
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Shape"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/people/team-member/index.js:4
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:4
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Circle"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/people/team-member/index.js:4
+#: build/modules/utilities/social-icons/index.js:4
+#: build/modules/utilities/whatsapp-chat/index.js:1
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Rounded"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+msgid "Badge size (px)"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Icon size (px)"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/interactive/slider/index.js:1
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/people/testimonials/index.js:4
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Carousel"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/interactive/slider/index.js:1
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/people/testimonials/index.js:4
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Arrows"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/interactive/slider/index.js:1
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/people/testimonials/index.js:4
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Dots"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/video/index.js:1
+#: build/modules/interactive/slider/index.js:1
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/people/testimonials/index.js:4
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Loop"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/interactive/slider/index.js:1
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/people/testimonials/index.js:4
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Autoplay"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/interactive/slider/index.js:1
+#: build/modules/media/gallery/index.js:1
+#: build/modules/people/testimonials/index.js:4
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Pauses on hover and focus, has a pause button, and never runs for visitors who prefer reduced motion."
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/interactive/slider/index.js:1
+#: build/modules/media/gallery/index.js:1
+#: build/modules/people/testimonials/index.js:4
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Delay (seconds)"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/content/button/index.js:1
+#: build/modules/content/divider/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/data-visualization/stat-cards/index.js:4
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/interactive/accordion/index.js:1
+#: build/modules/interactive/process-step/index.js:1
+#: build/modules/interactive/process-steps/index.js:1
+#: build/modules/interactive/tab/index.js:1
+#: build/modules/interactive/timeline-item/index.js:1
+#: build/modules/interactive/timeline/index.js:1
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/posts/dynamic-content/index.js:1
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Icon"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/button/index.js:1
+#: build/modules/content/divider/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/data-visualization/stat-cards/index.js:4
+#: build/modules/interactive/process-step/index.js:1
+#: build/modules/interactive/tab/index.js:1
+#: build/modules/interactive/timeline-item/index.js:1
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Choose icon"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/button/index.js:1
+#: build/modules/content/divider/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/data-visualization/stat-cards/index.js:4
+#: build/modules/interactive/process-step/index.js:1
+#: build/modules/interactive/tab/index.js:1
+#: build/modules/interactive/timeline-item/index.js:1
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Search icons"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/button/index.js:1
+#: build/modules/content/divider/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/content/image/index.js:1
+#: build/modules/data-visualization/stat-cards/index.js:4
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/interactive/process-step/index.js:1
+#: build/modules/interactive/process-steps/index.js:1
+#: build/modules/interactive/tab/index.js:1
+#: build/modules/interactive/timeline-item/index.js:1
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/media/gallery/index.js:1
+#: build/modules/posts/dynamic-content/index.js:1
+#: build/modules/posts/posts/index.js:2
+#: build/styles/index.js:3
+msgid "None"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/image-box/index.js:1
+#: build/modules/content/image/index.js:1
+#: build/modules/media/before-after/index.js:1
+#: build/modules/media/gallery/index.js:1
+#: build/modules/people/team-member/index.js:1
+msgid "Resolution"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/button/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/content/image-box/index.js:1
+#: build/modules/content/image/index.js:1
+#: build/modules/data-visualization/chart/index.js:4
+#: build/modules/marketing/flip-box/index.js:1
+#: build/styles/index.js:3
+msgid "Link"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/button/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/content/image-box/index.js:1
+#: build/modules/content/image/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Open in new tab"
+msgstr ""
+
+#: build/editor-kit/index.js:1
+#: build/modules/content/button/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/icon/index.js:1
+#: build/modules/content/image-box/index.js:1
+#: build/modules/content/image/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Add rel=\"nofollow\""
+msgstr ""
+
+#. translators: %s: item name
+#: build/editor-kit/index.js:2
+#: build/modules/data-visualization/progress-chart/index.js:2
+#: build/modules/data-visualization/stat-cards/index.js:2
+#: build/modules/people/team-member/index.js:2
+#: build/modules/people/testimonials/index.js:2
+#: build/modules/utilities/social-icons/index.js:2
+#, js-format
+msgid "Move %s up"
+msgstr ""
+
+#. translators: %s: item name
+#: build/editor-kit/index.js:3
+#: build/modules/data-visualization/progress-chart/index.js:3
+#: build/modules/data-visualization/stat-cards/index.js:3
+#: build/modules/people/team-member/index.js:3
+#: build/modules/people/testimonials/index.js:3
+#: build/modules/utilities/social-icons/index.js:3
+#, js-format
+msgid "Move %s down"
+msgstr ""
+
+#. translators: %s: item name
+#: build/editor-kit/index.js:4
+#: build/modules/data-visualization/progress-chart/index.js:4
+#: build/modules/data-visualization/stat-cards/index.js:4
+#: build/modules/people/team-member/index.js:4
+#: build/modules/people/testimonials/index.js:4
+#: build/modules/utilities/social-icons/index.js:4
+#, js-format
+msgid "Remove %s"
+msgstr ""
+
+#. translators: %s: taxonomy name, e.g. Categories
+#: build/editor-kit/index.js:5
+#: build/modules/advanced/taxonomy-filter/index.js:2
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+#, js-format
+msgid "Any %s"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+msgid "Search in"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+msgid "None checked searches everything visitors can search."
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+msgid "Let visitors pick the content type"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+msgid "Filter dropdowns (up to 3)"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+msgid "Live results"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+msgid "Show results while typing"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+msgid "Number of results"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+msgid "Thumbnails"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/forms/form-styler/index.js:2
+#: build/modules/forms/login-form/index.js:1
+msgid "Appearance"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Placeholder"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/content/button/index.js:1
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Button"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/content/divider/index.js:1
+#: build/modules/content/text-editor/index.js:1
+#: build/modules/data-visualization/chart/index.js:5
+#: build/modules/woocommerce/product-search/index.js:1
+#: build/styles/index.js:3
+msgid "Text"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Button label (for screen readers)"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/posts/posts/index.js:2
+#: build/modules/utilities/whatsapp-chat/index.js:1
+#: build/modules/woocommerce/add-to-cart/index.js:1
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Button text"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Pill"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/index.js:1
+#: build/modules/people/team-member/index.js:4
+#: build/modules/utilities/social-icons/index.js:4
+#: build/modules/utilities/whatsapp-chat/index.js:1
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Square"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "Terms"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Taxonomy"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "Only these terms (optional)"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "Top level only"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Order by"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+#: build/modules/people/team-member/index.js:5
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/utilities/whatsapp-chat/index.js:1
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Name"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "Most used"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "Maximum number"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "Hide empty terms"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+#: build/modules/data-visualization/chart/index.js:5
+#: build/modules/data-visualization/progress-chart/index.js:5
+msgid "Display"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Show as"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "Chips"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+#: build/modules/navigation/table-of-contents/index.js:1
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "List"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "Dropdown"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "Label (optional)"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "Post counts"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "“All” link"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "Links to the blog page or the post type archive."
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/index.js:2
+msgid "“All” text"
+msgstr ""
+
+#: build/modules/content/button/index.js:1
+#: build/modules/content/divider/index.js:1
+#: build/modules/content/image-box/index.js:1
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/forms/login-form/index.js:1
+#: build/modules/interactive/accordion/index.js:1
+#: build/modules/interactive/tabs/index.js:1
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/marketing/progress-bar/index.js:1
+#: build/modules/people/team-member/index.js:5
+#: build/modules/posts/author-box/index.js:1
+#: build/modules/utilities/social-icons/index.js:5
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/styles/index.js:3
+#: build/styles/index.js:4
+msgid "Style"
+msgstr ""
+
+#: build/modules/content/button/index.js:1
+msgid "Primary (brand)"
+msgstr ""
+
+#: build/modules/content/button/index.js:1
+#: build/modules/content/divider/index.js:1
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/marketing/progress-bar/index.js:1
+#: build/modules/people/team-member/index.js:4
+#: build/modules/utilities/social-icons/index.js:4
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Dark"
+msgstr ""
+
+#: build/modules/content/button/index.js:1
+msgid "Text link"
+msgstr ""
+
+#: build/modules/content/button/index.js:1
+#: build/modules/content/heading/index.js:1
+#: build/modules/content/text-editor/index.js:1
+#: build/styles/index.js:3
+msgid "Size"
+msgstr ""
+
+#: build/modules/content/button/index.js:1
+#: build/modules/content/container/index.js:2
+#: build/styles/index.js:3
+msgid "Full width"
+msgstr ""
+
+#: build/modules/content/button/index.js:1
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/interactive/accordion/index.js:1
+msgid "Icon position"
+msgstr ""
+
+#: build/modules/content/button/index.js:1
+msgid "Button text…"
+msgstr ""
+
+#: build/modules/content/container/index.js:1
+#: build/modules/interactive/tabs/index.js:1
+#: build/styles/index.js:3
+msgid "Vertical"
+msgstr ""
+
+#: build/modules/content/container/index.js:1
+msgid "Blocks stacked in a column."
+msgstr ""
+
+#: build/modules/content/container/index.js:1
+#: build/modules/forms/user-profile/index.js:1
+#: build/modules/interactive/tabs/index.js:1
+#: build/styles/index.js:3
+msgid "Horizontal"
+msgstr ""
+
+#: build/modules/content/container/index.js:1
+msgid "Blocks side by side in a row that wraps."
+msgstr ""
+
+#: build/modules/content/container/index.js:1
+#: build/modules/posts/author-box/index.js:1
+msgid "Centered"
+msgstr ""
+
+#: build/modules/content/container/index.js:1
+msgid "Content centred horizontally and vertically."
+msgstr ""
+
+#: build/modules/content/container/index.js:1
+msgid "Two columns"
+msgstr ""
+
+#: build/modules/content/container/index.js:1
+msgid "Two equal columns (50 / 50), stacked on mobile."
+msgstr ""
+
+#: build/modules/content/container/index.js:1
+msgid "Three columns"
+msgstr ""
+
+#: build/modules/content/container/index.js:1
+msgid "Three equal columns (33 / 33 / 33), stacked on mobile."
+msgstr ""
+
+#. translators: %d: number of grid columns
+#: build/modules/content/container/index.js:2
+#, js-format
+msgid "Grid · %d cols"
+msgstr ""
+
+#: build/modules/content/container/index.js:2
+msgid "Flex · Row"
+msgstr ""
+
+#: build/modules/content/container/index.js:2
+msgid "Flex · Column"
+msgstr ""
+
+#: build/modules/content/container/index.js:2
+msgid "Flex · Row reverse"
+msgstr ""
+
+#: build/modules/content/container/index.js:2
+msgid "Flex · Column reverse"
+msgstr ""
+
+#: build/modules/content/container/index.js:2
+msgid "Flow"
+msgstr ""
+
+#: build/modules/content/container/index.js:2
+#: build/modules/interactive/accordion/index.js:1
+#: build/modules/interactive/tabs/index.js:1
+#: build/styles/index.js:3
+msgid "Boxed"
+msgstr ""
+
+#: build/modules/content/container/index.js:2
+msgid "Container"
+msgstr ""
+
+#: build/modules/content/container/index.js:2
+msgid "Choose a layout to start with. Everything stays editable afterwards."
+msgstr ""
+
+#: build/modules/content/container/index.js:2
+msgid "HTML element"
+msgstr ""
+
+#: build/modules/content/container/index.js:2
+msgid "Use a semantic element (section, header, nav…) when it describes the content."
+msgstr ""
+
+#: build/modules/content/container/index.js:2
+msgid "Layout, sizing, spacing, background, border, position and per-device settings are in the Styles tab."
+msgstr ""
+
+#: build/modules/content/divider/index.js:1
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Line"
+msgstr ""
+
+#: build/modules/content/divider/index.js:1
+#: build/modules/interactive/process-steps/index.js:1
+#: build/styles/index.js:3
+msgid "Solid"
+msgstr ""
+
+#: build/modules/content/divider/index.js:1
+#: build/modules/interactive/process-steps/index.js:1
+#: build/styles/index.js:3
+msgid "Dashed"
+msgstr ""
+
+#: build/modules/content/divider/index.js:1
+#: build/styles/index.js:3
+msgid "Dotted"
+msgstr ""
+
+#: build/modules/content/divider/index.js:1
+#: build/styles/index.js:3
+msgid "Double"
+msgstr ""
+
+#: build/modules/content/divider/index.js:1
+#: build/modules/marketing/progress-bar/index.js:1
+#: build/styles/index.js:3
+msgid "Color"
+msgstr ""
+
+#: build/modules/content/divider/index.js:1
+msgid "Subtle"
+msgstr ""
+
+#: build/modules/content/divider/index.js:1
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/marketing/progress-bar/index.js:1
+#: build/modules/people/team-member/index.js:4
+#: build/modules/utilities/social-icons/index.js:4
+#: build/modules/utilities/whatsapp-chat/index.js:1
+#: build/styles/index.js:1
+msgid "Brand"
+msgstr ""
+
+#: build/modules/content/divider/index.js:1
+msgid "Weight (px)"
+msgstr ""
+
+#: build/modules/content/divider/index.js:1
+msgid "Width (%)"
+msgstr ""
+
+#: build/modules/content/divider/index.js:1
+#: build/styles/index.js:4
+msgid "Element"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Location"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Address or place"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "A street address, place name or \"lat,lng\" coordinates."
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+#: build/modules/content/image/index.js:1
+#: build/modules/media/gallery/index.js:1
+msgid "Zoom"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Map type"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Map"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Satellite"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+#: build/modules/content/video/index.js:1
+msgid "Accessible title"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Describes the map to screen-reader users. Defaults to the address."
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Size & style"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+#: build/modules/data-visualization/chart/index.js:5
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Height (px)"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Mobile height (px, 0 = same)"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Grayscale map"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "A muted map that lets the coral accents stand out."
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+#: build/modules/content/image/index.js:1
+#: build/modules/content/video/index.js:1
+msgid "Rounded corners"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Info card"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Show info card"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Show \"Get directions\" link"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Privacy & performance"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Load map on click"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Shows a placeholder and contacts Google only when the visitor asks for the map. Useful for GDPR consent and page speed."
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Enter an address in the block settings."
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Visit us"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Address, opening hours…"
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Mobile height applies on the front end below 600px."
+msgstr ""
+
+#: build/modules/content/google-maps/index.js:1
+msgid "Visitors see a placeholder until they click \"Show map\"."
+msgstr ""
+
+#: build/modules/content/heading/index.js:1
+msgid "Heading"
+msgstr ""
+
+#: build/modules/content/heading/index.js:1
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Eyebrow label"
+msgstr ""
+
+#: build/modules/content/heading/index.js:1
+msgid "Short label shown above the heading, e.g. \"Our Services\"."
+msgstr ""
+
+#: build/modules/content/heading/index.js:1
+msgid "Accent separator"
+msgstr ""
+
+#: build/modules/content/heading/index.js:1
+msgid "Write a heading…"
+msgstr ""
+
+#: build/modules/content/heading/index.js:1
+msgid "Add a supporting sentence (optional)…"
+msgstr ""
+
+#: build/modules/content/html/index.js:1
+msgid "Preview"
+msgstr ""
+
+#: build/modules/content/html/index.js:1
+msgid "Scripts and other unsafe markup will be removed when you save, because your account cannot publish unfiltered HTML."
+msgstr ""
+
+#: build/modules/content/html/index.js:1
+msgid "Write HTML…"
+msgstr ""
+
+#: build/modules/content/html/index.js:1
+msgid "HTML"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/image-box/index.js:1
+#: build/modules/interactive/process-steps/index.js:1
+#: build/modules/marketing/call-to-action/index.js:1
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/people/team-member/index.js:5
+#: build/modules/people/testimonials/index.js:4
+msgid "Align left"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/image-box/index.js:1
+#: build/modules/interactive/process-steps/index.js:1
+#: build/modules/marketing/call-to-action/index.js:1
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/people/team-member/index.js:5
+#: build/modules/people/testimonials/index.js:4
+msgid "Align center"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/image-box/index.js:1
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/forms/user-profile/index.js:1
+#: build/modules/interactive/timeline/index.js:1
+#: build/modules/marketing/call-to-action/index.js:1
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/people/team-member/index.js:5
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/posts/author-box/index.js:1
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+#: build/styles/index.js:3
+msgid "Layout"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/interactive/slide/index.js:1
+#: build/styles/index.js:3
+msgid "Top"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+msgid "Side"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+msgid "Box style"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/forms/login-form/index.js:1
+#: build/modules/navigation/table-of-contents/index.js:1
+#: build/modules/people/team-member/index.js:5
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/posts/author-box/index.js:1
+#: build/modules/woocommerce/products/index.js:2
+msgid "Card"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Tinted"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/forms/login-form/index.js:1
+#: build/modules/navigation/table-of-contents/index.js:1
+#: build/modules/people/team-member/index.js:4
+#: build/modules/people/team-member/index.js:5
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/posts/author-box/index.js:1
+#: build/modules/posts/posts/index.js:2
+#: build/modules/utilities/social-icons/index.js:4
+#: build/modules/utilities/whatsapp-chat/index.js:1
+#: build/modules/woocommerce/products/index.js:2
+msgid "Plain"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/image-box/index.js:1
+#: build/modules/interactive/accordion/index.js:1
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Title tag"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+#: build/modules/content/image-box/index.js:1
+#: build/modules/forms/user-profile/index.js:1
+#: build/modules/posts/author-box/index.js:1
+msgid "Link text"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+msgid "Leave empty to make the whole card clickable via its title."
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+msgid "Feature title"
+msgstr ""
+
+#: build/modules/content/icon-box/index.js:1
+msgid "Describe the benefit in a sentence or two."
+msgstr ""
+
+#: build/modules/content/icon/index.js:1
+msgid "Link & accessibility"
+msgstr ""
+
+#: build/modules/content/icon/index.js:1
+msgid "Accessible label"
+msgstr ""
+
+#: build/modules/content/icon/index.js:1
+msgid "Describe the icon or link purpose. Leave empty for decorative icons."
+msgstr ""
+
+#: build/modules/content/image-box/index.js:1
+#: build/modules/marketing/call-to-action/index.js:1
+#: build/modules/marketing/counter/index.js:1
+msgid "Stacked"
+msgstr ""
+
+#: build/modules/content/image-box/index.js:1
+#: build/styles/index.js:3
+msgid "Overlay"
+msgstr ""
+
+#: build/modules/content/image-box/index.js:1
+#: build/modules/posts/posts/index.js:2
+msgid "Image aspect ratio"
+msgstr ""
+
+#: build/modules/content/image-box/index.js:1
+#: build/modules/content/image/index.js:1
+#: build/modules/marketing/call-to-action/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/woocommerce/products/index.js:2
+#: build/styles/index.js:3
+msgid "Image"
+msgstr ""
+
+#: build/modules/content/image-box/index.js:1
+#: build/modules/content/image/index.js:1
+#: build/modules/media/before-after/index.js:1
+#: build/modules/media/gallery/index.js:2
+#: build/modules/people/team-member/index.js:5
+msgid "Alternative text"
+msgstr ""
+
+#: build/modules/content/image-box/index.js:1
+msgid "Leave empty to link the whole card through its title."
+msgstr ""
+
+#: build/modules/content/image-box/index.js:1
+#: build/modules/marketing/call-to-action/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/media/before-after/index.js:1
+#: build/styles/index.js:3
+msgid "Choose image"
+msgstr ""
+
+#: build/modules/content/image-box/index.js:1
+msgid "Card title"
+msgstr ""
+
+#: build/modules/content/image-box/index.js:1
+msgid "A short description…"
+msgstr ""
+
+#: build/modules/content/image/index.js:1
+msgid "Describe the image for screen readers. Leave empty if decorative."
+msgstr ""
+
+#: build/modules/content/image/index.js:1
+#: build/modules/content/video/index.js:1
+#: build/modules/media/before-after/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/people/team-member/index.js:5
+msgid "Aspect ratio"
+msgstr ""
+
+#: build/modules/content/image/index.js:1
+msgid "Max width (px, 0 = fill)"
+msgstr ""
+
+#: build/modules/content/image/index.js:1
+#: build/modules/media/gallery/index.js:1
+msgid "Hover effect"
+msgstr ""
+
+#: build/modules/content/image/index.js:1
+#: build/modules/media/gallery/index.js:1
+msgid "Lift"
+msgstr ""
+
+#: build/modules/content/image/index.js:1
+msgid "Add caption"
+msgstr ""
+
+#: build/modules/content/shortcode/index.js:1
+msgid "Shortcode"
+msgstr ""
+
+#: build/modules/content/shortcode/index.js:1
+msgid "[your_shortcode]"
+msgstr ""
+
+#: build/modules/content/shortcode/index.js:1
+msgid "Shortcode text"
+msgstr ""
+
+#: build/modules/content/spacer/index.js:1
+#: build/styles/index.js:3
+msgid "Height"
+msgstr ""
+
+#: build/modules/content/spacer/index.js:1
+msgid "Desktop (px)"
+msgstr ""
+
+#: build/modules/content/spacer/index.js:1
+msgid "Tablet (px)"
+msgstr ""
+
+#: build/modules/content/spacer/index.js:1
+msgid "0 inherits desktop. Applies below 1024px."
+msgstr ""
+
+#: build/modules/content/spacer/index.js:1
+msgid "Mobile (px)"
+msgstr ""
+
+#: build/modules/content/spacer/index.js:1
+msgid "0 inherits tablet. Applies below 600px."
+msgstr ""
+
+#. translators: 1: desktop, 2: tablet, 3: mobile height in px
+#: build/modules/content/spacer/index.js:2
+#, js-format
+msgid "Spacer · %1$s / %2$s / %3$s px"
+msgstr ""
+
+#: build/modules/content/text-editor/index.js:1
+msgid "Start writing…"
+msgstr ""
+
+#: build/modules/content/text-editor/index.js:1
+msgid "Body"
+msgstr ""
+
+#: build/modules/content/text-editor/index.js:1
+msgid "Lead"
+msgstr ""
+
+#: build/modules/content/text-editor/index.js:1
+#: build/styles/index.js:3
+msgid "Columns"
+msgstr ""
+
+#: build/modules/content/text-editor/index.js:1
+msgid "Columns collapse to one on small screens."
+msgstr ""
+
+#: build/modules/content/text-editor/index.js:1
+msgid "Drop cap"
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+msgid "Video URL"
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+msgid "Upload or choose from Media Library"
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+msgid "Unrecognised URL. Use a YouTube or Vimeo link, or a video file (.mp4, .webm)."
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+msgid "Describes the video to screen-reader users."
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+msgid "Playback"
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+msgid "Load player on click"
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+msgid "Shows a poster and loads YouTube/Vimeo only when played. Faster and more private."
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+msgid "Autoplay (muted)"
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+msgid "Muted"
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+msgid "Show controls"
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+msgid "Poster image"
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+msgid "Replace poster"
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+msgid "Choose poster"
+msgstr ""
+
+#: build/modules/content/video/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+msgid "Remove poster"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:1
+msgid "Pie and doughnut charts show the first series only."
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:1
+msgid "Series colour"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:1
+msgid "Series name"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:1
+msgid "Use palette colour"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:1
+#: build/styles/index.js:3
+msgid "Auto"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:1
+msgid "Remove series"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:1
+msgid "Actions"
+msgstr ""
+
+#. translators: %d: row number
+#: build/modules/data-visualization/chart/index.js:2
+#, js-format
+msgid "Label of row %d"
+msgstr ""
+
+#. translators: 1: series name, 2: row label
+#: build/modules/data-visualization/chart/index.js:3
+#, js-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:3
+msgid "Remove row"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:3
+msgid "Add row"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Add series"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Paste from a spreadsheet"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Copied cells"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Copy a table from Excel, Google Sheets or Numbers — first row: series names, first column: labels — or type comma-separated values. This replaces the data above."
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Could not read that — include a header row and at least one data row."
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Use pasted data"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Cancel"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Apply"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Bar"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Horizontal bar"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Area"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Pie"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Doughnut"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Radar"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+#: build/styles/index.js:3
+msgid "Type"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Data"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Typed into the block"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "From a link (CSV or Google Sheets)"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "A CSV file, or a Google Sheet shared with “Anyone with the link” (or published to the web). First row: series names; first column: labels."
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Check for new data"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Every 5 minutes"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Every 15 minutes"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Every hour"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Every 6 hours"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Once a day"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:4
+msgid "Saved data, shown if the link cannot be read:"
+msgstr ""
+
+#. translators: 1: number of rows, 2: number of series
+#: build/modules/data-visualization/chart/index.js:5
+#, js-format
+msgid "%1$d rows × %2$d series"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Edit data"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+#: build/modules/interactive/tab/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/posts/dynamic-content/index.js:1
+#: build/modules/posts/posts/index.js:2
+msgid "Title"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Caption (e.g. the source)"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Stack the series"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Smooth curves"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Points"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Start the axis at zero"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Value labels"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Grid lines"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Legend"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "In the middle"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Custom text"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+#: build/modules/forms/login-form/index.js:1
+#: build/modules/forms/user-profile/index.js:1
+#: build/modules/media/gallery/index.js:1
+msgid "Nothing"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Before values"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "After values"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+#: build/modules/data-visualization/progress-chart/index.js:5
+msgid "Animate when scrolled into view"
+msgstr ""
+
+#: build/modules/data-visualization/chart/index.js:5
+msgid "Skipped for visitors who prefer reduced motion."
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:4
+msgid "Items"
+msgstr ""
+
+#. translators: %d: item number
+#: build/modules/data-visualization/progress-chart/index.js:5
+#, js-format
+msgid "Item %d"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+msgid "Add item"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Value"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+msgid "Out of"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+msgid "Colour"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+msgid "Palette colour"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+#: build/styles/index.js:3
+msgid "Reset"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+msgid "Ring"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+msgid "Half circle (gauge)"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+msgid "Size (px)"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+#: build/modules/marketing/progress-bar/index.js:1
+msgid "Thickness"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+msgid "Rounded ends"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+#: build/modules/forms/user-profile/index.js:1
+#: build/modules/posts/author-box/index.js:1
+#: build/modules/posts/dynamic-content/index.js:1
+#: build/modules/woocommerce/products/index.js:2
+#: build/modules/woocommerce/store-page/index.js:1
+msgid "Show"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/index.js:5
+msgid "Percentage"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:4
+#: build/modules/interactive/accordion/index.js:1
+#: build/modules/people/testimonials/index.js:5
+msgid "Cards"
+msgstr ""
+
+#. translators: %d: card number
+#: build/modules/data-visualization/stat-cards/index.js:5
+#, js-format
+msgid "Card %d"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Add card"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Change"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Optional, e.g. “+12% vs last month”."
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Trend"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Good when"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Sparkline values"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Optional: a few numbers separated by commas."
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Columns (desktop)"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Columns (tablet)"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Columns (mobile)"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Icons"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Sparklines"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/index.js:5
+msgid "Count up when scrolled into view"
+msgstr ""
+
+#: build/modules/forms/form-styler/index.js:1
+#: build/modules/forms/form-styler/index.js:2
+#: build/modules/forms/login-form/index.js:1
+msgid "Form"
+msgstr ""
+
+#: build/modules/forms/form-styler/index.js:1
+msgid "— Select a form —"
+msgstr ""
+
+#: build/modules/forms/form-styler/index.js:1
+msgid "Form plugin"
+msgstr ""
+
+#. translators: %s: plugin name
+#: build/modules/forms/form-styler/index.js:2
+#, js-format
+msgid "%s (not active)"
+msgstr ""
+
+#: build/modules/forms/form-styler/index.js:2
+msgid "Install and activate Contact Form 7 or WPForms to use this block."
+msgstr ""
+
+#: build/modules/forms/form-styler/index.js:2
+#: build/modules/forms/login-form/index.js:1
+msgid "Fields"
+msgstr ""
+
+#: build/modules/forms/form-styler/index.js:2
+#: build/modules/forms/login-form/index.js:1
+msgid "Filled"
+msgstr ""
+
+#: build/modules/forms/form-styler/index.js:2
+#: build/modules/forms/login-form/index.js:1
+#: build/modules/interactive/tabs/index.js:1
+#: build/styles/index.js:3
+msgid "Underline"
+msgstr ""
+
+#: build/modules/forms/form-styler/index.js:2
+#: build/modules/forms/login-form/index.js:1
+#: build/modules/woocommerce/add-to-cart/index.js:1
+msgid "Full-width button"
+msgstr ""
+
+#: build/modules/forms/form-styler/index.js:2
+msgid "Form Styler"
+msgstr ""
+
+#: build/modules/forms/form-styler/index.js:2
+msgid "Choose the form to show."
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Show first"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Register"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Lost password"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Registration is turned off for this site, so the register form is not shown."
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Settings → General → Membership"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "“Remember me” checkbox"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "“Forgot your password?” link"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "“Create an account” link"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Shown when registration is open."
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Titles"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Behavior"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Submit without reloading the page"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Shows errors in place. If something unexpected happens (for example a two-factor step), the form falls back to the standard WordPress login."
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "After logging in, go to"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "The same page"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "The home page"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "A page on this site…"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "URL"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Links to other sites are ignored for safety."
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "Logged-in visitors see"
+msgstr ""
+
+#: build/modules/forms/login-form/index.js:1
+msgid "“Logged in as …” with a log-out link"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Profile"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Vertical (centered)"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Avatar"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Avatar size"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Greeting above the name"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "e.g. Welcome back"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Bio"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Links"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Account link"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Goes to WooCommerce’s My Account page when WooCommerce is active, otherwise to the WordPress profile screen."
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Account link text"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Log-out link"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Logged-out visitors"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "A login link"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "Login page URL"
+msgstr ""
+
+#: build/modules/forms/user-profile/index.js:1
+msgid "For example a page with a Login Form block. Leave empty for the standard WordPress login."
+msgstr ""
+
+#: build/modules/interactive/accordion-item/index.js:1
+msgid "Add content…"
+msgstr ""
+
+#: build/modules/interactive/accordion-item/index.js:1
+msgid "Item"
+msgstr ""
+
+#: build/modules/interactive/accordion-item/index.js:1
+msgid "Open by default"
+msgstr ""
+
+#: build/modules/interactive/accordion-item/index.js:1
+msgid "Question or section title"
+msgstr ""
+
+#: build/modules/interactive/accordion-item/index.js:1
+msgid "Expand in editor"
+msgstr ""
+
+#: build/modules/interactive/accordion-item/index.js:1
+msgid "Collapse in editor"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "What services do you offer?"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Strategy, design and development for ambitious teams."
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "How long does a project take?"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Most websites launch within six to ten weeks."
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Do you offer support after launch?"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Yes — every plan includes three months of support."
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Answer or section content…"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Accordion"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Lines"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Plus"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Chevron"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/styles/index.js:3
+msgid "Left"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+#: build/styles/index.js:3
+msgid "Right"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "Behaviour"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Only one open at a time"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Open the first item"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Add FAQ schema (SEO)"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Outputs FAQPage structured data so search engines can show your questions and answers. Use once per page."
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Nested Accordion"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Accordion sections that each contain their own accordion — for grouped FAQs and documentation."
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Getting started"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "How do I install it?"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Is there a free plan?"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Billing"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Which payment methods do you accept?"
+msgstr ""
+
+#: build/modules/interactive/accordion/index.js:1
+msgid "Can I cancel anytime?"
+msgstr ""
+
+#: build/modules/interactive/process-step/index.js:1
+msgid "Step icon"
+msgstr ""
+
+#: build/modules/interactive/process-step/index.js:1
+msgid "Step title"
+msgstr ""
+
+#: build/modules/interactive/process-step/index.js:1
+msgid "What happens in this step?"
+msgstr ""
+
+#: build/modules/interactive/process-steps/index.js:1
+msgid "Discover"
+msgstr ""
+
+#: build/modules/interactive/process-steps/index.js:1
+msgid "We learn your goals, audience and constraints."
+msgstr ""
+
+#: build/modules/interactive/process-steps/index.js:1
+msgid "Wireframes and visuals, reviewed together."
+msgstr ""
+
+#: build/modules/interactive/process-steps/index.js:1
+msgid "Build"
+msgstr ""
+
+#: build/modules/interactive/process-steps/index.js:1
+msgid "A fast, accessible site on WordPress."
+msgstr ""
+
+#: build/modules/interactive/process-steps/index.js:1
+msgid "Launch"
+msgstr ""
+
+#: build/modules/interactive/process-steps/index.js:1
+msgid "Go live, measure and keep improving."
+msgstr ""
+
+#: build/modules/interactive/process-steps/index.js:1
+msgid "Steps"
+msgstr ""
+
+#: build/modules/interactive/process-steps/index.js:1
+#: build/modules/interactive/timeline/index.js:1
+msgid "Marker"
+msgstr ""
+
+#: build/modules/interactive/process-steps/index.js:1
+#: build/modules/interactive/timeline/index.js:1
+#: build/modules/marketing/counter/index.js:1
+msgid "Number"
+msgstr ""
+
+#: build/modules/interactive/process-steps/index.js:1
+msgid "Connector"
+msgstr ""
+
+#: build/modules/interactive/slide/index.js:1
+msgid "Slide heading"
+msgstr ""
+
+#: build/modules/interactive/slide/index.js:1
+msgid "Slide text…"
+msgstr ""
+
+#: build/modules/interactive/slide/index.js:1
+#: build/modules/interactive/slider/index.js:1
+msgid "Slide"
+msgstr ""
+
+#: build/modules/interactive/slide/index.js:1
+msgid "Content position"
+msgstr ""
+
+#: build/modules/interactive/slide/index.js:1
+msgid "Middle"
+msgstr ""
+
+#: build/modules/interactive/slide/index.js:1
+#: build/styles/index.js:3
+msgid "Bottom"
+msgstr ""
+
+#: build/modules/interactive/slide/index.js:1
+msgid "Background image, colour, gradient, overlay and padding are in the Styles tab."
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Build a site you are proud of"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Every slide holds any blocks. Set its background image, colour and overlay in the Styles tab."
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Get started"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Design once, reuse everywhere"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Add, duplicate and reorder slides from the bar below the slider."
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "See examples"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Fast and accessible"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Swipe, keyboard and screen-reader friendly; autoplay pauses on hover and respects reduced motion."
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Contact us"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Slider"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Effect"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Fade"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Slides at a time (desktop)"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Slides at a time (tablet)"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Slides at a time (mobile)"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Space between slides (px)"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Minimum height (px)"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "0 = as tall as the content. Slides always share the height of the tallest one."
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Minimum height on mobile (px)"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "0 = same as desktop."
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Arrows and dots"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "On the slides"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Below"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Name for screen readers"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "For example “Customer stories”. Empty uses “Slides”."
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:1
+msgid "Previous slide"
+msgstr ""
+
+#. translators: 1: current slide number, 2: number of slides
+#: build/modules/interactive/slider/index.js:2
+#, js-format
+msgid "Slide %1$d of %2$d"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:2
+msgid "Next slide"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:2
+msgid "New slide"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:2
+msgid "Add your content here."
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:2
+msgid "Add slide"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:2
+msgid "Duplicate"
+msgstr ""
+
+#: build/modules/interactive/slider/index.js:2
+msgid "Edit this slide’s background"
+msgstr ""
+
+#: build/modules/interactive/tab/index.js:1
+msgid "Tab content…"
+msgstr ""
+
+#: build/modules/interactive/tab/index.js:1
+msgid "Tab"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+msgid "Strategy"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+msgid "Research, positioning and a roadmap your team can act on."
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+msgid "Brand identity and interfaces built on a scalable system."
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+msgid "Development"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+msgid "Fast, accessible websites that are easy to maintain."
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+msgid "Tabs"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+msgid "Pills"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+msgid "Orientation"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+msgid "Tab alignment"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+#: build/styles/index.js:3
+msgid "Start"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/styles/index.js:3
+msgid "Center"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+msgid "Fill"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:1
+msgid "Open tab on load"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:2
+msgid "Tab title"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:2
+msgid "Add tab"
+msgstr ""
+
+#: build/modules/interactive/tabs/index.js:3
+msgid "Select this tab’s settings"
+msgstr ""
+
+#: build/modules/interactive/timeline-item/index.js:1
+msgid "What happened?"
+msgstr ""
+
+#: build/modules/interactive/timeline-item/index.js:1
+msgid "Marker icon"
+msgstr ""
+
+#: build/modules/interactive/timeline-item/index.js:1
+#: build/modules/posts/posts/index.js:2
+msgid "Date"
+msgstr ""
+
+#: build/modules/interactive/timeline-item/index.js:1
+msgid "Milestone"
+msgstr ""
+
+#: build/modules/interactive/timeline/index.js:1
+msgid "Founded"
+msgstr ""
+
+#: build/modules/interactive/timeline/index.js:1
+msgid "Two designers and a developer start the studio."
+msgstr ""
+
+#: build/modules/interactive/timeline/index.js:1
+msgid "First 100 clients"
+msgstr ""
+
+#: build/modules/interactive/timeline/index.js:1
+msgid "We grow into a full-service team of twelve."
+msgstr ""
+
+#: build/modules/interactive/timeline/index.js:1
+msgid "Going global"
+msgstr ""
+
+#: build/modules/interactive/timeline/index.js:1
+msgid "Offices open in London and Singapore."
+msgstr ""
+
+#: build/modules/interactive/timeline/index.js:1
+msgid "Timeline"
+msgstr ""
+
+#: build/modules/interactive/timeline/index.js:1
+msgid "One side"
+msgstr ""
+
+#: build/modules/interactive/timeline/index.js:1
+msgid "Alternate"
+msgstr ""
+
+#: build/modules/interactive/timeline/index.js:1
+msgid "Dot"
+msgstr ""
+
+#: build/modules/interactive/toggle-panel/index.js:1
+msgid "Panel content…"
+msgstr ""
+
+#: build/modules/interactive/toggle/index.js:1
+msgid "Monthly content — e.g. a row of pricing tables."
+msgstr ""
+
+#: build/modules/interactive/toggle/index.js:1
+msgid "Yearly content."
+msgstr ""
+
+#: build/modules/interactive/toggle/index.js:1
+msgid "Toggle"
+msgstr ""
+
+#: build/modules/interactive/toggle/index.js:1
+msgid "Control"
+msgstr ""
+
+#: build/modules/interactive/toggle/index.js:1
+msgid "Switch"
+msgstr ""
+
+#: build/modules/interactive/toggle/index.js:1
+msgid "Segmented"
+msgstr ""
+
+#: build/modules/interactive/toggle/index.js:1
+msgid "Click a label on the canvas to edit that panel. Visitors see the first panel on load."
+msgstr ""
+
+#: build/modules/interactive/toggle/index.js:1
+msgid "Second option"
+msgstr ""
+
+#: build/modules/interactive/toggle/index.js:1
+msgid "Badge"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Start a Project"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Talk to us"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Call to Action"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Text | Buttons"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/styles/index.js:3
+msgid "Background"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Dark (ink)"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Brand (coral)"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/navigation/table-of-contents/index.js:1
+#: build/modules/people/team-member/index.js:4
+#: build/modules/people/team-member/index.js:5
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/posts/author-box/index.js:1
+#: build/modules/utilities/social-icons/index.js:4
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Tint"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Image position"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Click the preview to choose the point that stays in view."
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Background image"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+#: build/modules/marketing/flip-box/index.js:1
+#: build/modules/media/before-after/index.js:1
+#: build/styles/index.js:3
+msgid "Replace image"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+#: build/modules/media/gallery/index.js:2
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Remove"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Image fit"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Cover (fill, crop edges)"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Contain (whole image)"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Original size"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Repeat image"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Fixed background (parallax)"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "The image stays in place while the page scrolls. Most mobile browsers show it as a normal background."
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Overlay darkness (%)"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Ready to start your project?"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/index.js:1
+msgid "Tell us what you’re building — we’ll reply within one business day."
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "Count to"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "Start from"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Prefix"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Suffix"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "Decimals"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "Thousands separator"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "Comma (1,000)"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "Dot (1.000)"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "Space (1 000)"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "None (1000)"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "Animation duration (ms)"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "Icon beside"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "Number color"
+msgstr ""
+
+#: build/modules/marketing/counter/index.js:1
+msgid "Projects delivered"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Front"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Back"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Flip"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Flip horizontally"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Flip vertically"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Slide up"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Text alignment"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "White card"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Front title"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "A short teaser…"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "Back title"
+msgstr ""
+
+#: build/modules/marketing/flip-box/index.js:1
+msgid "The detail revealed on flip…"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/index.js:1
+msgid "Value (%)"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/index.js:1
+msgid "Show percentage"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/index.js:1
+msgid "Percentage position"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/index.js:1
+msgid "Beside label"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/index.js:1
+msgid "Inside bar"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/index.js:1
+msgid "Fill when scrolled into view"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/index.js:1
+#: build/styles/index.js:1
+msgid "Mint"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/index.js:1
+msgid "Striped"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/index.js:1
+msgid "Skill or goal"
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+#: build/modules/media/gallery/index.js:1
+msgid "Images"
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+msgid "Comparison"
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+#: build/modules/woocommerce/products/index.js:2
+#: build/styles/index.js:3
+msgid "Direction"
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+#: build/modules/posts/author-box/index.js:1
+msgid "Side by side"
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+msgid "Top and bottom"
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+msgid "Starting position (%)"
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+msgid "“Original” uses the Before image’s shape. Use two images of the same size for the best result."
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+msgid "Follow the mouse"
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+msgid "On desktop the divider follows the pointer without dragging. Touch and keyboard work as usual."
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+msgid "Show labels"
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+msgid "Before label"
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+msgid "After label"
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+msgid "The image shown on the left (or top)."
+msgstr ""
+
+#: build/modules/media/before-after/index.js:1
+msgid "The image revealed on the right (or bottom)."
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+#: build/styles/index.js:3
+msgid "Grid"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+#: build/modules/posts/posts/index.js:2
+msgid "Masonry"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Slider (one at a time)"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "Edit gallery"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+#: build/modules/media/video-gallery/index.js:2
+msgid "Gap (px)"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Image ratio"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "Click opens"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "Lightbox"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "Image file"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "Captions"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+#: build/styles/index.js:3
+msgid "Hidden"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "Below the image"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "Over the image"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "Grayscale to colour"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "Filter"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "Show filter buttons"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "Builds a button for every tag. Add tags to each image under “Selected image” (click an image)."
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "“All” button label"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:1
+msgid "No tags yet — the filter appears once images have tags."
+msgstr ""
+
+#. translators: %d: image number
+#: build/modules/media/gallery/index.js:2
+#, js-format
+msgid "Selected image (%d)"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:2
+msgid "Describe the image for people who can’t see it. Leave empty if it is purely decorative."
+msgstr ""
+
+#: build/modules/media/gallery/index.js:2
+msgid "Caption"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:2
+msgid "Filter tags"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:2
+msgid "Comma-separated, e.g. “Interior, Kitchen”."
+msgstr ""
+
+#: build/modules/media/gallery/index.js:2
+msgid "Move earlier"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:2
+msgid "Move later"
+msgstr ""
+
+#. translators: %d: image number
+#: build/modules/media/gallery/index.js:3
+#, js-format
+msgid "Edit image %d"
+msgstr ""
+
+#: build/modules/media/gallery/index.js:3
+msgid "Upload images or pick them from the Media Library."
+msgstr ""
+
+#. translators: %d: video number
+#: build/modules/media/video-gallery/index.js:2
+#, js-format
+msgid "Video %d URL"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Use a YouTube or Vimeo link, or a video file (.mp4, .webm)."
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Custom poster"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Move up"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Move down"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Add a video URL"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Add"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Or add video files from the Media Library"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "9:16 (vertical)"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Play videos"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "In a lightbox"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "In place"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Players load only when a visitor clicks play. YouTube uses youtube-nocookie.com and Vimeo uses Do Not Track."
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Show titles"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Video Gallery"
+msgstr ""
+
+#: build/modules/media/video-gallery/index.js:2
+msgid "Add YouTube or Vimeo links, or video files. You can also add them in the block settings."
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/index.js:1
+msgid "Current page"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/index.js:1
+msgid "Breadcrumbs"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/index.js:1
+msgid "Separator"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/index.js:1
+msgid "Show Home"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/index.js:1
+msgid "Home label"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/index.js:1
+msgid "Home as an icon"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/index.js:1
+msgid "The label is still read by screen readers."
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/index.js:1
+msgid "Show current page"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/index.js:1
+msgid "Structured data for search engines"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/index.js:1
+msgid "Adds BreadcrumbList data so search results can show the path. Turn off if an SEO plugin already adds breadcrumb data."
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "Highest heading level"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "2 means H2 — the usual top-level section heading."
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "Deepest heading level"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "Numbers"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "Bullets"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+#: build/modules/people/team-member/index.js:5
+#: build/modules/posts/author-box/index.js:1
+msgid "Box"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "Show title"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "A collapsible list always shows its title: it is the button that opens it."
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "Collapsible"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "Start collapsed"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "Highlight the section being read"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/index.js:1
+msgid "Add headings to your post and they appear here. (In a template, the list shows the headings of the page being viewed.)"
+msgstr ""
+
+#. translators: %d: item number
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+#, js-format
+msgid "Link %d"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Add network"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Network"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Profile link"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Networks without a link are not shown."
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Name (optional)"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Read by screen readers, and shown when names are on."
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+msgid "Photo above"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+msgid "Photo beside"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+msgid "Name over photo"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+msgid "Name tag"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Photo"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+msgid "Rectangle"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+msgid "Usually the person’s name, e.g. “Portrait of Sam Lee”."
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+msgid "Social links"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Choose photo"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+msgid "Role or job title"
+msgstr ""
+
+#: build/modules/people/team-member/index.js:5
+msgid "A short bio (optional)…"
+msgstr ""
+
+#. translators: %d: testimonial number
+#: build/modules/people/testimonials/index.js:5
+#, js-format
+msgid "Testimonial %d"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+msgid "Add testimonial"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+msgid "Quote"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+msgid "Role or company"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Replace"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+msgid "Rating (stars)"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+msgid "0 hides the stars for this testimonial."
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+msgid "Visible at once (desktop)"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+#: build/styles/index.js:1
+msgid "Tablet"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+#: build/styles/index.js:1
+msgid "Mobile"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Spacing (px)"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+msgid "Star rating"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+msgid "Photos"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+msgid "Quote mark"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+msgid "What did they say about you?"
+msgstr ""
+
+#: build/modules/people/testimonials/index.js:5
+msgid "Shown as a grid while editing; on the site it scrolls as a carousel."
+msgstr ""
+
+#: build/modules/posts/author-box/index.js:1
+#: build/modules/posts/posts/index.js:2
+msgid "Author"
+msgstr ""
+
+#: build/modules/posts/author-box/index.js:1
+msgid "Post author"
+msgstr ""
+
+#: build/modules/posts/author-box/index.js:1
+msgid "Choose author"
+msgstr ""
+
+#: build/modules/posts/author-box/index.js:1
+msgid "— Select —"
+msgstr ""
+
+#: build/modules/posts/author-box/index.js:1
+msgid "Small line above the name, e.g. \"Written by\". Leave empty to hide."
+msgstr ""
+
+#: build/modules/posts/author-box/index.js:1
+msgid "Avatar size (px)"
+msgstr ""
+
+#: build/modules/posts/author-box/index.js:1
+msgid "Biography"
+msgstr ""
+
+#: build/modules/posts/author-box/index.js:1
+msgid "Website link"
+msgstr ""
+
+#: build/modules/posts/author-box/index.js:1
+msgid "\"All posts\" link"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+#: build/modules/posts/posts/index.js:2
+msgid "Excerpt"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+#: build/modules/posts/posts/index.js:2
+msgid "Publish date"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Last modified date"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Author name"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Terms (categories, tags…)"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Comment count"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+#: build/modules/posts/posts/index.js:2
+msgid "Reading time"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Custom field (post meta)"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Field"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Meta key"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "The custom field name, e.g. \"price\". Protected keys (starting with _) are never shown."
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Date format"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "PHP date format, e.g. \"F j, Y\". Leave empty for the site default."
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "HTML tag"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Link to the post"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Before & after"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Fallback text"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Shown when the field is empty. Leave empty to hide the block."
+msgstr ""
+
+#: build/modules/posts/dynamic-content/index.js:1
+msgid "Dynamic Content — this field is empty for the current post."
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Query"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Source"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Custom query"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Most recent"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Related to the current post"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Shows posts sharing a category or tag with the post being viewed. Place it in a single-post template or inside a post."
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Post type"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Number of posts"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Last modified"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Most comments"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Menu order"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Random"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+#: build/styles/index.js:3
+msgid "Order"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Newest / Z–A"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Oldest / A–Z"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Skip first (offset)"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Exclude the current post"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Card style"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Card (bordered)"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+msgid "Text over image"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Compact (thumbnail + title)"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Image resolution"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Card content"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Featured image"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "Categories"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Excerpt length (words)"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "\"Read more\" link"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Read more text"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Loop back to the start"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Pauses on hover and focus, and never runs for visitors who prefer reduced motion. A pause button is shown."
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Delay (ms)"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Load more & filter (AJAX)"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "More posts"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "\"Load more\" button"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Infinite scroll"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Filter bar"
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Buttons that filter the posts without reloading the page. Uses the terms you selected above, or the most used ones."
+msgstr ""
+
+#: build/modules/posts/posts/index.js:2
+msgid "Message when nothing is found"
+msgstr ""
+
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Networks"
+msgstr ""
+
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Show names"
+msgstr ""
+
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Email links always open in the mail app."
+msgstr ""
+
+#: build/modules/utilities/social-icons/index.js:5
+msgid "Add networks in the block settings."
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "WhatsApp"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "WhatsApp number"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Full international number with country code, e.g. +44 7700 900123. Spaces and + are fine."
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Pre-filled message"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Optional. Typed into the chat for the visitor, who can edit it before sending."
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Floating"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "In content"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Corner"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+#: build/styles/index.js:3
+msgid "Bottom right"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+#: build/styles/index.js:3
+msgid "Bottom left"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Read by screen readers; turn on “Show text” to display it."
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Show text"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Show on"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "All devices"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Tablets and desktops"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Phones only"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Greeting card"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Show a greeting card first"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "The button opens a small card with your name and a greeting; the card’s button starts the chat. Off: the button opens WhatsApp directly."
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "e.g. Sam from Support"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Status line"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Greeting"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "Add your WhatsApp number in the block settings — the button is not shown on the site until then."
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "On the site this floats in the bottom-left corner of every page that has this block."
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/index.js:1
+msgid "On the site this floats in the bottom-right corner of every page that has this block."
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/index.js:1
+#: build/modules/woocommerce/products/index.js:2
+msgid "Type to search products"
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/index.js:1
+msgid "Product"
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/index.js:1
+msgid "Leave empty to use the product being viewed (single product template or query loop)."
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/index.js:1
+msgid "Quantity field"
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/index.js:1
+#: build/modules/woocommerce/products/index.js:2
+msgid "Price"
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/index.js:1
+msgid "For simple products. Leave empty for WooCommerce’s text (“Add to cart”)."
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/index.js:1
+msgid "Mini Cart"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/index.js:1
+msgid "On click"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/index.js:1
+msgid "Open cart drawer"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/index.js:1
+msgid "Go to the cart page"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/index.js:1
+msgid "Open the drawer when a product is added"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/index.js:1
+msgid "Drawer title"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/index.js:1
+msgid "Item count"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/index.js:1
+msgid "Hide the count when the cart is empty"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/index.js:1
+msgid "Cart total"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/index.js:1
+msgid "Optional text next to the icon, e.g. “Cart”."
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/index.js:2
+msgid "Only these categories"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/index.js:2
+msgid "Top-level categories only"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/index.js:2
+msgid "Custom order (as sorted in WooCommerce)"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/index.js:2
+msgid "Most products"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/index.js:2
+msgid "Number of categories"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/index.js:2
+msgid "Hide empty categories"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/index.js:2
+msgid "Card (text below image)"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/index.js:2
+#: build/modules/woocommerce/products/index.js:2
+msgid "3:4 (portrait)"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/index.js:2
+msgid "Product count"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/index.js:2
+msgid "Description"
+msgstr ""
+
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Leave empty to hide it; screen readers still get one."
+msgstr ""
+
+#: build/modules/woocommerce/product-search/index.js:1
+msgid "Category dropdown"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Latest products"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Featured products"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "On sale"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Best selling"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Top rated"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Hand-picked products"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Related products"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Upsells of this product"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Cross-sells of the cart"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Tags"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Uses the product being viewed — place this block in the single product template or on a product."
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Shows the cross-sells of the products in the visitor’s cart — ideal on the cart page."
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Number of products"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Newest"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Popularity (sales)"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Average rating"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Custom order (menu order)"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Descending"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Ascending"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Hide out-of-stock products"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Second image on hover"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Sale / sold-out badge"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Rating"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Add to cart button"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Short description"
+msgstr ""
+
+#: build/modules/woocommerce/products/index.js:2
+msgid "Message when empty (editor only)"
+msgstr ""
+
+#: build/modules/woocommerce/store-page/index.js:1
+msgid "Checkout"
+msgstr ""
+
+#: build/modules/woocommerce/store-page/index.js:1
+msgid "My Account"
+msgstr ""
+
+#: build/modules/woocommerce/store-page/index.js:1
+msgid "Store Page"
+msgstr ""
+
+#: build/modules/woocommerce/store-page/index.js:1
+msgid "WooCommerce links to a different page for this. To make this page the one it uses, choose it in WooCommerce → Settings → Advanced → Page setup."
+msgstr ""
+
+#. translators: %s: Cart, Checkout or My Account
+#: build/modules/woocommerce/store-page/index.js:2
+#, js-format
+msgid "WooCommerce %s"
+msgstr ""
+
+#: build/modules/woocommerce/store-page/index.js:2
+msgid "Shows here on the live site, for each visitor."
+msgstr ""
+
+#: build/styles/index.js:1
+#: build/styles/index.js:3
+msgid "Normal"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Hover"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Focus"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Active"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Desktop"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Brand (text)"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Brand tint"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Ink"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Ink alt"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Body text"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Surface"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Surface tint"
+msgstr ""
+
+#: build/styles/index.js:1
+#: build/styles/index.js:3
+msgid "Border"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "State"
+msgstr ""
+
+#: build/styles/index.js:1
+msgid "Editing desktop (base) values"
+msgstr ""
+
+#. translators: %d: breakpoint in pixels
+#: build/styles/index.js:2
+#, js-format
+msgid "Screens up to %dpx; empty values inherit desktop"
+msgstr ""
+
+#. translators: %d: breakpoint in pixels
+#: build/styles/index.js:3
+#, js-format
+msgid "Screens up to %dpx; empty values inherit tablet, then desktop"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Device"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Container gap (token)"
+msgstr ""
+
+#: build/styles/index.js:3
+#: build/styles/index.js:4
+msgid "Default"
+msgstr ""
+
+#: build/styles/index.js:3
+#: build/styles/index.js:4
+msgid "Custom"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Row"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Column"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Link values"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Set row and column separately"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Preset"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Top left"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Top right"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Radius"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Same radius for all corners"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Set each corner"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Border type"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Custom attributes"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Allowed: data-*, title, aria-label, aria-describedby, lang, dir."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Attribute name"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "value"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Attribute value"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Remove attribute"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Add attribute"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Layout type"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Flex"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Arrange content"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Stack"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Blocks stack in normal document flow. Choose Flex or Grid to arrange them."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Layout on this device"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Same as larger screens"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "To stack items on this device, keep Flex and set Direction to Column."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Row reverse"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Column reverse"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Wrap"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "No wrap"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Wrap reverse"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Justify content"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "End"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Space between"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Space around"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Space evenly"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Align items"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Stretch"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Baseline"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Align content"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Distributes the lines when items wrap onto several rows."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Gap"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Flex item"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "How this block sizes and places itself inside its container."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Width"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Full"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Grow"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Shrink"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Basis"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Align self"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Typography"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Font family"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Weight"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Italic"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Letter spacing"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Letter case"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Alignment"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Justify"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Decoration"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Strike"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Colors"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Link hover"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Background colors are in the Background panel."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Gradient"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Position"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Cover"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Contain"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Repeat"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "No repeat"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Horizontally"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Vertically"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Fixed (parallax)"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Fallback color"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Remove image"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Overlay color"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Overlay opacity"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Focus indicator"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Keyboard users rely on a clearly visible focus ring. Keep it at least 2px and high-contrast."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Ring color"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Offset"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Box Shadow"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Remove shadow"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Turns off any built-in shadow of this element."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Shadow"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Remove shadow layer"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Blur"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Spread"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Inner shadow"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Add another shadow"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Add shadow"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Spacing"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Margin"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Padding"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Sizing"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Content width"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Content max width"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "The background spans the full container; the content is centred at this width. Empty uses the theme’s wide size."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Max width"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Full viewport"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Min width"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Min height"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Max height"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Block alignment"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Aligns the block within its parent when it has a width or max width."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Relative"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Absolute"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Sticky"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Fixed"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Placed relative to the nearest positioned parent. Brigade Blocks containers are positioned, so the block stays inside its container."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Sticky needs an offset (Top is set to 0 by default) and stops working if a parent container hides its overflow."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Fixed blocks leave the page flow and stay in place while scrolling."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Z-index"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Overflow"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Visible"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Clip"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Scroll"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Transform"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Replaces the normal transform while in this state — repeat any part you want to keep."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Move X"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Move Y"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Scale X"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Scale Y"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Rotate (°)"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Rotate X (°)"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Rotate Y (°)"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Skew X (°)"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Skew Y (°)"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Effects"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Opacity (%)"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "State transition (ms)"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "How quickly hover and focus styles animate in. 0 turns animation off."
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Timing"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Ease"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Linear"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Ease in"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Ease out"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Ease in and out"
+msgstr ""
+
+#: build/styles/index.js:3
+msgid "Visibility"
+msgstr ""
+
+#. translators: %s: device name, e.g. desktop
+#: build/styles/index.js:4
+#, js-format
+msgid "Show on %s"
+msgstr ""
+
+#: build/styles/index.js:4
+msgid "Hidden blocks stay in the editor (faded) so you can still edit them."
+msgstr ""
+
+#: build/styles/index.js:4
+msgid "Block"
+msgstr ""
+
+#: build/styles/index.js:4
+msgid "Theme"
+msgstr ""
+
+#: build/styles/index.js:4
+msgid "Previewing this state on the canvas. Values left empty keep the normal style."
+msgstr ""
+
+#: build/modules/advanced/advanced-search/block.json
+msgctxt "block title"
+msgid "Advanced Search"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/block.json
+msgctxt "block description"
+msgid "A search box with post type and taxonomy filters, and live results as you type."
+msgstr ""
+
+#: build/modules/advanced/advanced-search/block.json
+#: build/modules/advanced/taxonomy-filter/block.json
+#: build/modules/content/button/block.json
+#: build/modules/content/container/block.json
+#: build/modules/content/divider/block.json
+#: build/modules/content/google-maps/block.json
+#: build/modules/content/heading/block.json
+#: build/modules/content/html/block.json
+#: build/modules/content/icon/block.json
+#: build/modules/content/icon-box/block.json
+#: build/modules/content/image/block.json
+#: build/modules/content/image-box/block.json
+#: build/modules/content/shortcode/block.json
+#: build/modules/content/spacer/block.json
+#: build/modules/content/text-editor/block.json
+#: build/modules/content/video/block.json
+#: build/modules/data-visualization/chart/block.json
+#: build/modules/data-visualization/progress-chart/block.json
+#: build/modules/data-visualization/stat-cards/block.json
+#: build/modules/forms/form-styler/block.json
+#: build/modules/forms/login-form/block.json
+#: build/modules/forms/user-profile/block.json
+#: build/modules/interactive/accordion/block.json
+#: build/modules/interactive/process-steps/block.json
+#: build/modules/interactive/slider/block.json
+#: build/modules/interactive/tabs/block.json
+#: build/modules/interactive/timeline/block.json
+#: build/modules/interactive/toggle/block.json
+#: build/modules/marketing/call-to-action/block.json
+#: build/modules/marketing/counter/block.json
+#: build/modules/marketing/flip-box/block.json
+#: build/modules/marketing/progress-bar/block.json
+#: build/modules/media/before-after/block.json
+#: build/modules/media/gallery/block.json
+#: build/modules/media/video-gallery/block.json
+#: build/modules/navigation/breadcrumbs/block.json
+#: build/modules/navigation/table-of-contents/block.json
+#: build/modules/people/team-member/block.json
+#: build/modules/people/testimonials/block.json
+#: build/modules/posts/author-box/block.json
+#: build/modules/posts/dynamic-content/block.json
+#: build/modules/posts/posts/block.json
+#: build/modules/utilities/social-icons/block.json
+#: build/modules/utilities/whatsapp-chat/block.json
+#: build/modules/woocommerce/add-to-cart/block.json
+#: build/modules/woocommerce/mini-cart/block.json
+#: build/modules/woocommerce/product-categories/block.json
+#: build/modules/woocommerce/product-search/block.json
+#: build/modules/woocommerce/products/block.json
+#: build/modules/woocommerce/store-page/block.json
+msgctxt "block keyword"
+msgid "brigade"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/block.json
+#: build/modules/woocommerce/product-search/block.json
+msgctxt "block keyword"
+msgid "search"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/block.json
+msgctxt "block keyword"
+msgid "ajax search"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/block.json
+msgctxt "block keyword"
+msgid "live search"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/block.json
+msgctxt "block keyword"
+msgid "advanced search"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/block.json
+#: build/modules/advanced/taxonomy-filter/block.json
+msgctxt "block keyword"
+msgid "filter"
+msgstr ""
+
+#: build/modules/advanced/advanced-search/block.json
+msgctxt "block keyword"
+msgid "search form"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/block.json
+msgctxt "block title"
+msgid "Taxonomy Filter"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/block.json
+msgctxt "block description"
+msgid "Categories, tags or any taxonomy as chips, a list or a dropdown, linking to their archives and highlighting the current one."
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/block.json
+msgctxt "block keyword"
+msgid "taxonomy"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/block.json
+#: build/modules/woocommerce/product-categories/block.json
+msgctxt "block keyword"
+msgid "categories"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/block.json
+msgctxt "block keyword"
+msgid "tags"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/block.json
+msgctxt "block keyword"
+msgid "terms"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/block.json
+msgctxt "block keyword"
+msgid "category list"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/block.json
+msgctxt "block keyword"
+msgid "chips"
+msgstr ""
+
+#: build/modules/advanced/taxonomy-filter/block.json
+msgctxt "block keyword"
+msgid "archive"
+msgstr ""
+
+#: build/modules/content/button/block.json
+msgctxt "block title"
+msgid "Button"
+msgstr ""
+
+#: build/modules/content/button/block.json
+msgctxt "block description"
+msgid "A call-to-action button in the Dinox style: primary, dark, outline or text, with an optional icon."
+msgstr ""
+
+#: build/modules/content/button/block.json
+#: build/modules/marketing/call-to-action/block.json
+msgctxt "block keyword"
+msgid "cta"
+msgstr ""
+
+#: build/modules/content/button/block.json
+msgctxt "block keyword"
+msgid "link"
+msgstr ""
+
+#: build/modules/content/button/block.json
+#: build/modules/utilities/whatsapp-chat/block.json
+msgctxt "block keyword"
+msgid "button"
+msgstr ""
+
+#: build/modules/content/container/block.json
+msgctxt "block title"
+msgid "Container"
+msgstr ""
+
+#: build/modules/content/container/block.json
+msgctxt "block description"
+msgid "A flexible layout wrapper for any blocks: flex or grid, full-width or boxed content, nesting, backgrounds, overlays, borders, shadows, positioning and per-device settings."
+msgstr ""
+
+#: build/modules/content/container/block.json
+msgctxt "block keyword"
+msgid "container"
+msgstr ""
+
+#: build/modules/content/container/block.json
+#: build/modules/content/heading/block.json
+msgctxt "block keyword"
+msgid "section"
+msgstr ""
+
+#: build/modules/content/container/block.json
+msgctxt "block keyword"
+msgid "wrapper"
+msgstr ""
+
+#: build/modules/content/container/block.json
+msgctxt "block keyword"
+msgid "row"
+msgstr ""
+
+#: build/modules/content/container/block.json
+msgctxt "block keyword"
+msgid "column"
+msgstr ""
+
+#: build/modules/content/container/block.json
+msgctxt "block keyword"
+msgid "flex"
+msgstr ""
+
+#: build/modules/content/container/block.json
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "grid"
+msgstr ""
+
+#: build/modules/content/container/block.json
+msgctxt "block keyword"
+msgid "layout"
+msgstr ""
+
+#: build/modules/content/container/block.json
+#: build/modules/content/text-editor/block.json
+msgctxt "block keyword"
+msgid "columns"
+msgstr ""
+
+#: build/modules/content/divider/block.json
+msgctxt "block title"
+msgid "Divider"
+msgstr ""
+
+#: build/modules/content/divider/block.json
+msgctxt "block description"
+msgid "A horizontal rule with style, weight and width options, and an optional centered label or icon."
+msgstr ""
+
+#: build/modules/content/divider/block.json
+msgctxt "block keyword"
+msgid "separator"
+msgstr ""
+
+#: build/modules/content/divider/block.json
+msgctxt "block keyword"
+msgid "line"
+msgstr ""
+
+#: build/modules/content/divider/block.json
+msgctxt "block keyword"
+msgid "hr"
+msgstr ""
+
+#: build/modules/content/divider/block.json
+msgctxt "block keyword"
+msgid "rule"
+msgstr ""
+
+#: build/modules/content/google-maps/block.json
+msgctxt "block title"
+msgid "Google Maps"
+msgstr ""
+
+#: build/modules/content/google-maps/block.json
+msgctxt "block description"
+msgid "Embed a Google Map for any address — no API key needed. Optional info card, directions link, grayscale style and click-to-load for privacy."
+msgstr ""
+
+#: build/modules/content/google-maps/block.json
+msgctxt "block keyword"
+msgid "map"
+msgstr ""
+
+#: build/modules/content/google-maps/block.json
+msgctxt "block keyword"
+msgid "google"
+msgstr ""
+
+#: build/modules/content/google-maps/block.json
+msgctxt "block keyword"
+msgid "location"
+msgstr ""
+
+#: build/modules/content/google-maps/block.json
+msgctxt "block keyword"
+msgid "address"
+msgstr ""
+
+#: build/modules/content/google-maps/block.json
+msgctxt "block keyword"
+msgid "directions"
+msgstr ""
+
+#: build/modules/content/heading/block.json
+msgctxt "block title"
+msgid "Heading"
+msgstr ""
+
+#: build/modules/content/heading/block.json
+msgctxt "block description"
+msgid "A section heading with an optional eyebrow label, accent separator and supporting paragraph."
+msgstr ""
+
+#: build/modules/content/heading/block.json
+msgctxt "block keyword"
+msgid "title"
+msgstr ""
+
+#: build/modules/content/heading/block.json
+msgctxt "block keyword"
+msgid "headline"
+msgstr ""
+
+#: build/modules/content/html/block.json
+msgctxt "block title"
+msgid "HTML"
+msgstr ""
+
+#: build/modules/content/html/block.json
+msgctxt "block description"
+msgid "Custom HTML with a live preview. Users without the unfiltered_html capability have unsafe markup removed on save."
+msgstr ""
+
+#: build/modules/content/html/block.json
+msgctxt "block keyword"
+msgid "html"
+msgstr ""
+
+#: build/modules/content/html/block.json
+msgctxt "block keyword"
+msgid "code"
+msgstr ""
+
+#: build/modules/content/html/block.json
+#: build/modules/content/shortcode/block.json
+#: build/modules/content/video/block.json
+msgctxt "block keyword"
+msgid "embed"
+msgstr ""
+
+#: build/modules/content/html/block.json
+msgctxt "block keyword"
+msgid "custom"
+msgstr ""
+
+#: build/modules/content/icon/block.json
+msgctxt "block title"
+msgid "Icon"
+msgstr ""
+
+#: build/modules/content/icon/block.json
+msgctxt "block description"
+msgid "A single line icon, plain or inside a Dinox tinted badge, with an optional link."
+msgstr ""
+
+#: build/modules/content/icon/block.json
+#: build/modules/content/icon-box/block.json
+msgctxt "block keyword"
+msgid "icon"
+msgstr ""
+
+#: build/modules/content/icon/block.json
+msgctxt "block keyword"
+msgid "badge"
+msgstr ""
+
+#: build/modules/content/icon/block.json
+msgctxt "block keyword"
+msgid "symbol"
+msgstr ""
+
+#: build/modules/content/icon-box/block.json
+msgctxt "block title"
+msgid "Icon Box"
+msgstr ""
+
+#: build/modules/content/icon-box/block.json
+msgctxt "block description"
+msgid "A feature or service card: tinted icon badge, title, description and an optional link."
+msgstr ""
+
+#: build/modules/content/icon-box/block.json
+msgctxt "block keyword"
+msgid "feature"
+msgstr ""
+
+#: build/modules/content/icon-box/block.json
+#: build/modules/content/image-box/block.json
+msgctxt "block keyword"
+msgid "service"
+msgstr ""
+
+#: build/modules/content/icon-box/block.json
+#: build/modules/content/image-box/block.json
+#: build/modules/marketing/flip-box/block.json
+msgctxt "block keyword"
+msgid "card"
+msgstr ""
+
+#: build/modules/content/image/block.json
+msgctxt "block title"
+msgid "Image"
+msgstr ""
+
+#: build/modules/content/image/block.json
+msgctxt "block description"
+msgid "A responsive image with aspect-ratio cropping, hover effects, caption and link."
+msgstr ""
+
+#: build/modules/content/image/block.json
+#: build/modules/content/image-box/block.json
+msgctxt "block keyword"
+msgid "image"
+msgstr ""
+
+#: build/modules/content/image/block.json
+msgctxt "block keyword"
+msgid "photo"
+msgstr ""
+
+#: build/modules/content/image/block.json
+msgctxt "block keyword"
+msgid "picture"
+msgstr ""
+
+#: build/modules/content/image-box/block.json
+msgctxt "block title"
+msgid "Image Box"
+msgstr ""
+
+#: build/modules/content/image-box/block.json
+msgctxt "block description"
+msgid "An image card with title, text and link — stacked, or with text over a dark scrim."
+msgstr ""
+
+#: build/modules/content/image-box/block.json
+#: build/modules/media/gallery/block.json
+msgctxt "block keyword"
+msgid "portfolio"
+msgstr ""
+
+#: build/modules/content/shortcode/block.json
+msgctxt "block title"
+msgid "Shortcode"
+msgstr ""
+
+#: build/modules/content/shortcode/block.json
+msgctxt "block description"
+msgid "Run a shortcode from any plugin or theme, with spacing controls."
+msgstr ""
+
+#: build/modules/content/shortcode/block.json
+msgctxt "block keyword"
+msgid "shortcode"
+msgstr ""
+
+#: build/modules/content/spacer/block.json
+msgctxt "block title"
+msgid "Spacer"
+msgstr ""
+
+#: build/modules/content/spacer/block.json
+msgctxt "block description"
+msgid "Vertical white space with separate heights for desktop, tablet and mobile."
+msgstr ""
+
+#: build/modules/content/spacer/block.json
+msgctxt "block keyword"
+msgid "space"
+msgstr ""
+
+#: build/modules/content/spacer/block.json
+msgctxt "block keyword"
+msgid "gap"
+msgstr ""
+
+#: build/modules/content/spacer/block.json
+msgctxt "block keyword"
+msgid "responsive"
+msgstr ""
+
+#: build/modules/content/text-editor/block.json
+msgctxt "block title"
+msgid "Text Editor"
+msgstr ""
+
+#: build/modules/content/text-editor/block.json
+msgctxt "block description"
+msgid "Rich text content — paragraphs, lists and quotes — set in Dinox body type, with optional columns and drop cap."
+msgstr ""
+
+#: build/modules/content/text-editor/block.json
+msgctxt "block keyword"
+msgid "text"
+msgstr ""
+
+#: build/modules/content/text-editor/block.json
+msgctxt "block keyword"
+msgid "paragraph"
+msgstr ""
+
+#: build/modules/content/text-editor/block.json
+msgctxt "block keyword"
+msgid "content"
+msgstr ""
+
+#: build/modules/content/video/block.json
+msgctxt "block title"
+msgid "Video"
+msgstr ""
+
+#: build/modules/content/video/block.json
+msgctxt "block description"
+msgid "YouTube, Vimeo or self-hosted video. External players load only when clicked, keeping pages fast and privacy-friendly."
+msgstr ""
+
+#: build/modules/content/video/block.json
+msgctxt "block keyword"
+msgid "video"
+msgstr ""
+
+#: build/modules/content/video/block.json
+#: build/modules/media/video-gallery/block.json
+msgctxt "block keyword"
+msgid "youtube"
+msgstr ""
+
+#: build/modules/content/video/block.json
+#: build/modules/media/video-gallery/block.json
+msgctxt "block keyword"
+msgid "vimeo"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block title"
+msgid "Chart"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block description"
+msgid "Bar, horizontal bar, line, area, pie, doughnut or radar chart, from your own numbers or a CSV / Google Sheets link. Lightweight SVG, readable by screen readers, no chart library."
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+#: build/modules/data-visualization/progress-chart/block.json
+msgctxt "block keyword"
+msgid "chart"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "graph"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "bar chart"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "line chart"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "pie chart"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "doughnut"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "donut"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "radar"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "spider chart"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "google sheets"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "csv"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "area chart"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+msgctxt "block keyword"
+msgid "data"
+msgstr ""
+
+#: build/modules/data-visualization/chart/block.json
+#: build/modules/data-visualization/stat-cards/block.json
+msgctxt "block keyword"
+msgid "statistics"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/block.json
+msgctxt "block title"
+msgid "Progress Chart"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/block.json
+msgctxt "block description"
+msgid "One or more progress rings or half-circle gauges with the value in the middle."
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/block.json
+#: build/modules/marketing/progress-bar/block.json
+msgctxt "block keyword"
+msgid "progress"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/block.json
+msgctxt "block keyword"
+msgid "circle"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/block.json
+msgctxt "block keyword"
+msgid "ring"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/block.json
+msgctxt "block keyword"
+msgid "gauge"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/block.json
+msgctxt "block keyword"
+msgid "radial"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/block.json
+#: build/modules/marketing/progress-bar/block.json
+msgctxt "block keyword"
+msgid "percentage"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/block.json
+msgctxt "block keyword"
+msgid "skills"
+msgstr ""
+
+#: build/modules/data-visualization/progress-chart/block.json
+msgctxt "block keyword"
+msgid "meter"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/block.json
+msgctxt "block title"
+msgid "Statistics Cards"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/block.json
+msgctxt "block description"
+msgid "Key numbers as cards — each with a label, a count-up value, a trend badge and an optional sparkline."
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/block.json
+#: build/modules/marketing/counter/block.json
+msgctxt "block keyword"
+msgid "stats"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/block.json
+msgctxt "block keyword"
+msgid "kpi"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/block.json
+msgctxt "block keyword"
+msgid "metrics"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/block.json
+msgctxt "block keyword"
+msgid "numbers"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/block.json
+msgctxt "block keyword"
+msgid "dashboard"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/block.json
+msgctxt "block keyword"
+msgid "sparkline"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/block.json
+msgctxt "block keyword"
+msgid "trend"
+msgstr ""
+
+#: build/modules/data-visualization/stat-cards/block.json
+msgctxt "block keyword"
+msgid "cards"
+msgstr ""
+
+#: build/modules/forms/form-styler/block.json
+msgctxt "block title"
+msgid "Form Styler"
+msgstr ""
+
+#: build/modules/forms/form-styler/block.json
+msgctxt "block description"
+msgid "Show a Contact Form 7 or WPForms form, styled to match your design."
+msgstr ""
+
+#: build/modules/forms/form-styler/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr ""
+
+#: build/modules/forms/form-styler/block.json
+msgctxt "block keyword"
+msgid "contact form"
+msgstr ""
+
+#: build/modules/forms/form-styler/block.json
+msgctxt "block keyword"
+msgid "contact form 7"
+msgstr ""
+
+#: build/modules/forms/form-styler/block.json
+msgctxt "block keyword"
+msgid "cf7"
+msgstr ""
+
+#: build/modules/forms/form-styler/block.json
+msgctxt "block keyword"
+msgid "wpforms"
+msgstr ""
+
+#: build/modules/forms/form-styler/block.json
+msgctxt "block keyword"
+msgid "styler"
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+msgctxt "block title"
+msgid "Login Form"
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+msgctxt "block description"
+msgid "Log in, register and reset a password on your own page — without reloading, and with WordPress’s standard login as a fallback."
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+#: build/modules/woocommerce/store-page/block.json
+msgctxt "block keyword"
+msgid "login"
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+msgctxt "block keyword"
+msgid "log in"
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+msgctxt "block keyword"
+msgid "sign in"
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+msgctxt "block keyword"
+msgid "register"
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+msgctxt "block keyword"
+msgid "registration"
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+msgctxt "block keyword"
+msgid "sign up"
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+msgctxt "block keyword"
+msgid "lost password"
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+msgctxt "block keyword"
+msgid "reset password"
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+#: build/modules/forms/user-profile/block.json
+#: build/modules/woocommerce/store-page/block.json
+msgctxt "block keyword"
+msgid "account"
+msgstr ""
+
+#: build/modules/forms/login-form/block.json
+msgctxt "block keyword"
+msgid "ajax login"
+msgstr ""
+
+#: build/modules/forms/user-profile/block.json
+msgctxt "block title"
+msgid "User Profile"
+msgstr ""
+
+#: build/modules/forms/user-profile/block.json
+msgctxt "block description"
+msgid "The logged-in visitor’s avatar, name and bio, with account and log-out links. Logged-out visitors can see a login link instead."
+msgstr ""
+
+#: build/modules/forms/user-profile/block.json
+msgctxt "block keyword"
+msgid "user"
+msgstr ""
+
+#: build/modules/forms/user-profile/block.json
+#: build/modules/people/team-member/block.json
+msgctxt "block keyword"
+msgid "profile"
+msgstr ""
+
+#: build/modules/forms/user-profile/block.json
+msgctxt "block keyword"
+msgid "avatar"
+msgstr ""
+
+#: build/modules/forms/user-profile/block.json
+msgctxt "block keyword"
+msgid "logout"
+msgstr ""
+
+#: build/modules/forms/user-profile/block.json
+msgctxt "block keyword"
+msgid "log out"
+msgstr ""
+
+#: build/modules/forms/user-profile/block.json
+#: build/modules/people/team-member/block.json
+msgctxt "block keyword"
+msgid "member"
+msgstr ""
+
+#: build/modules/interactive/accordion/block.json
+msgctxt "block title"
+msgid "Accordion"
+msgstr ""
+
+#: build/modules/interactive/accordion/block.json
+msgctxt "block description"
+msgid "Collapsible sections built on native <details> — no JavaScript. One-at-a-time or multiple open, FAQ schema, and nesting."
+msgstr ""
+
+#: build/modules/interactive/accordion/block.json
+msgctxt "block keyword"
+msgid "faq"
+msgstr ""
+
+#: build/modules/interactive/accordion/block.json
+msgctxt "block keyword"
+msgid "collapse"
+msgstr ""
+
+#: build/modules/interactive/accordion/block.json
+#: build/modules/interactive/toggle/block.json
+msgctxt "block keyword"
+msgid "toggle"
+msgstr ""
+
+#: build/modules/interactive/accordion/block.json
+msgctxt "block keyword"
+msgid "questions"
+msgstr ""
+
+#: build/modules/interactive/accordion-item/block.json
+msgctxt "block title"
+msgid "Accordion Item"
+msgstr ""
+
+#: build/modules/interactive/accordion-item/block.json
+msgctxt "block description"
+msgid "One collapsible section of an Accordion. Holds any blocks, including another Accordion."
+msgstr ""
+
+#: build/modules/interactive/process-step/block.json
+msgctxt "block title"
+msgid "Process Step"
+msgstr ""
+
+#: build/modules/interactive/process-step/block.json
+msgctxt "block description"
+msgid "One step: marker, title and short description."
+msgstr ""
+
+#: build/modules/interactive/process-steps/block.json
+msgctxt "block title"
+msgid "Process Steps"
+msgstr ""
+
+#: build/modules/interactive/process-steps/block.json
+msgctxt "block description"
+msgid "Explain how you work in a row of numbered or icon steps joined by a connector."
+msgstr ""
+
+#: build/modules/interactive/process-steps/block.json
+msgctxt "block keyword"
+msgid "process"
+msgstr ""
+
+#: build/modules/interactive/process-steps/block.json
+msgctxt "block keyword"
+msgid "steps"
+msgstr ""
+
+#: build/modules/interactive/process-steps/block.json
+msgctxt "block keyword"
+msgid "how it works"
+msgstr ""
+
+#: build/modules/interactive/process-steps/block.json
+msgctxt "block keyword"
+msgid "workflow"
+msgstr ""
+
+#: build/modules/interactive/slide/block.json
+msgctxt "block title"
+msgid "Slide"
+msgstr ""
+
+#: build/modules/interactive/slide/block.json
+msgctxt "block description"
+msgid "One slide of a Slider. Holds any blocks; set its background image, colour and overlay in the Styles tab."
+msgstr ""
+
+#: build/modules/interactive/slider/block.json
+msgctxt "block title"
+msgid "Slider"
+msgstr ""
+
+#: build/modules/interactive/slider/block.json
+msgctxt "block description"
+msgid "A slider you design yourself: every slide holds any blocks, with its own background image, colour and overlay. Slide or fade, one or several slides at a time, arrows, dots and autoplay."
+msgstr ""
+
+#: build/modules/interactive/slider/block.json
+#: build/modules/media/gallery/block.json
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "slider"
+msgstr ""
+
+#: build/modules/interactive/slider/block.json
+msgctxt "block keyword"
+msgid "slideshow"
+msgstr ""
+
+#: build/modules/interactive/slider/block.json
+#: build/modules/media/gallery/block.json
+#: build/modules/people/testimonials/block.json
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "carousel"
+msgstr ""
+
+#: build/modules/interactive/slider/block.json
+msgctxt "block keyword"
+msgid "hero"
+msgstr ""
+
+#: build/modules/interactive/slider/block.json
+#: build/modules/marketing/call-to-action/block.json
+msgctxt "block keyword"
+msgid "banner"
+msgstr ""
+
+#: build/modules/interactive/slider/block.json
+#: build/modules/people/testimonials/block.json
+msgctxt "block keyword"
+msgid "testimonials"
+msgstr ""
+
+#: build/modules/interactive/slider/block.json
+msgctxt "block keyword"
+msgid "slides"
+msgstr ""
+
+#: build/modules/interactive/slider/block.json
+msgctxt "block keyword"
+msgid "fade"
+msgstr ""
+
+#: build/modules/interactive/tab/block.json
+msgctxt "block title"
+msgid "Tab"
+msgstr ""
+
+#: build/modules/interactive/tab/block.json
+msgctxt "block description"
+msgid "One panel of a Tabs block. Holds any blocks."
+msgstr ""
+
+#: build/modules/interactive/tabs/block.json
+msgctxt "block title"
+msgid "Tabs"
+msgstr ""
+
+#: build/modules/interactive/tabs/block.json
+msgctxt "block description"
+msgid "Accessible tabs — underline, pills or boxed, horizontal or vertical — with keyboard navigation and deep links."
+msgstr ""
+
+#: build/modules/interactive/tabs/block.json
+msgctxt "block keyword"
+msgid "tabs"
+msgstr ""
+
+#: build/modules/interactive/tabs/block.json
+msgctxt "block keyword"
+msgid "advanced tabs"
+msgstr ""
+
+#: build/modules/interactive/tabs/block.json
+#: build/modules/interactive/toggle/block.json
+msgctxt "block keyword"
+msgid "switcher"
+msgstr ""
+
+#: build/modules/interactive/tabs/block.json
+msgctxt "block keyword"
+msgid "panels"
+msgstr ""
+
+#: build/modules/interactive/timeline/block.json
+msgctxt "block title"
+msgid "Timeline"
+msgstr ""
+
+#: build/modules/interactive/timeline/block.json
+msgctxt "block description"
+msgid "A vertical timeline of milestones — one-sided or alternating — with dot, number or icon markers."
+msgstr ""
+
+#: build/modules/interactive/timeline/block.json
+msgctxt "block keyword"
+msgid "timeline"
+msgstr ""
+
+#: build/modules/interactive/timeline/block.json
+msgctxt "block keyword"
+msgid "history"
+msgstr ""
+
+#: build/modules/interactive/timeline/block.json
+msgctxt "block keyword"
+msgid "milestones"
+msgstr ""
+
+#: build/modules/interactive/timeline/block.json
+msgctxt "block keyword"
+msgid "roadmap"
+msgstr ""
+
+#: build/modules/interactive/timeline-item/block.json
+msgctxt "block title"
+msgid "Timeline Item"
+msgstr ""
+
+#: build/modules/interactive/timeline-item/block.json
+msgctxt "block description"
+msgid "One milestone: date, title and content."
+msgstr ""
+
+#: build/modules/interactive/toggle/block.json
+msgctxt "block title"
+msgid "Content Toggle"
+msgstr ""
+
+#: build/modules/interactive/toggle/block.json
+msgctxt "block description"
+msgid "Switch between two sets of content with a toggle — e.g. monthly and yearly pricing, or before and after."
+msgstr ""
+
+#: build/modules/interactive/toggle/block.json
+msgctxt "block keyword"
+msgid "switch"
+msgstr ""
+
+#: build/modules/interactive/toggle/block.json
+msgctxt "block keyword"
+msgid "pricing"
+msgstr ""
+
+#: build/modules/interactive/toggle/block.json
+msgctxt "block keyword"
+msgid "monthly"
+msgstr ""
+
+#: build/modules/interactive/toggle/block.json
+msgctxt "block keyword"
+msgid "yearly"
+msgstr ""
+
+#: build/modules/interactive/toggle-panel/block.json
+msgctxt "block title"
+msgid "Toggle Panel"
+msgstr ""
+
+#: build/modules/interactive/toggle-panel/block.json
+msgctxt "block description"
+msgid "One side of a Content Toggle. Holds any blocks."
+msgstr ""
+
+#: build/modules/marketing/call-to-action/block.json
+msgctxt "block title"
+msgid "Call to Action"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/block.json
+msgctxt "block description"
+msgid "A conversion banner: eyebrow, headline, supporting text and buttons on a dark, brand, tinted or image background."
+msgstr ""
+
+#: build/modules/marketing/call-to-action/block.json
+msgctxt "block keyword"
+msgid "call to action"
+msgstr ""
+
+#: build/modules/marketing/call-to-action/block.json
+msgctxt "block keyword"
+msgid "conversion"
+msgstr ""
+
+#: build/modules/marketing/counter/block.json
+msgctxt "block title"
+msgid "Counter"
+msgstr ""
+
+#: build/modules/marketing/counter/block.json
+msgctxt "block description"
+msgid "An animated statistic that counts up when scrolled into view, with prefix, suffix and optional icon badge."
+msgstr ""
+
+#: build/modules/marketing/counter/block.json
+msgctxt "block keyword"
+msgid "counter"
+msgstr ""
+
+#: build/modules/marketing/counter/block.json
+msgctxt "block keyword"
+msgid "number"
+msgstr ""
+
+#: build/modules/marketing/counter/block.json
+msgctxt "block keyword"
+msgid "statistic"
+msgstr ""
+
+#: build/modules/marketing/counter/block.json
+msgctxt "block keyword"
+msgid "fun fact"
+msgstr ""
+
+#: build/modules/marketing/flip-box/block.json
+msgctxt "block title"
+msgid "Flip Box"
+msgstr ""
+
+#: build/modules/marketing/flip-box/block.json
+msgctxt "block description"
+msgid "A card that flips on hover, focus or tap to reveal a message and a call to action."
+msgstr ""
+
+#: build/modules/marketing/flip-box/block.json
+msgctxt "block keyword"
+msgid "flip"
+msgstr ""
+
+#: build/modules/marketing/flip-box/block.json
+msgctxt "block keyword"
+msgid "hover"
+msgstr ""
+
+#: build/modules/marketing/flip-box/block.json
+#: build/modules/media/before-after/block.json
+msgctxt "block keyword"
+msgid "reveal"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/block.json
+msgctxt "block title"
+msgid "Progress Bar"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/block.json
+msgctxt "block description"
+msgid "A labelled progress or skill bar that fills when scrolled into view."
+msgstr ""
+
+#: build/modules/marketing/progress-bar/block.json
+msgctxt "block keyword"
+msgid "skill"
+msgstr ""
+
+#: build/modules/marketing/progress-bar/block.json
+msgctxt "block keyword"
+msgid "bar"
+msgstr ""
+
+#: build/modules/media/before-after/block.json
+msgctxt "block title"
+msgid "Before / After"
+msgstr ""
+
+#: build/modules/media/before-after/block.json
+msgctxt "block description"
+msgid "Compare two images with a draggable divider — keyboard and touch friendly."
+msgstr ""
+
+#: build/modules/media/before-after/block.json
+msgctxt "block keyword"
+msgid "before after"
+msgstr ""
+
+#: build/modules/media/before-after/block.json
+msgctxt "block keyword"
+msgid "comparison"
+msgstr ""
+
+#: build/modules/media/before-after/block.json
+msgctxt "block keyword"
+msgid "compare"
+msgstr ""
+
+#: build/modules/media/before-after/block.json
+msgctxt "block keyword"
+msgid "image slider"
+msgstr ""
+
+#: build/modules/media/gallery/block.json
+msgctxt "block title"
+msgid "Gallery"
+msgstr ""
+
+#: build/modules/media/gallery/block.json
+msgctxt "block description"
+msgid "Images in a grid, masonry, carousel or slider — with an optional lightbox and a filter bar built from image tags."
+msgstr ""
+
+#: build/modules/media/gallery/block.json
+msgctxt "block keyword"
+msgid "gallery"
+msgstr ""
+
+#: build/modules/media/gallery/block.json
+msgctxt "block keyword"
+msgid "images"
+msgstr ""
+
+#: build/modules/media/gallery/block.json
+msgctxt "block keyword"
+msgid "photos"
+msgstr ""
+
+#: build/modules/media/gallery/block.json
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "masonry"
+msgstr ""
+
+#: build/modules/media/gallery/block.json
+#: build/modules/media/video-gallery/block.json
+msgctxt "block keyword"
+msgid "lightbox"
+msgstr ""
+
+#: build/modules/media/gallery/block.json
+msgctxt "block keyword"
+msgid "filterable gallery"
+msgstr ""
+
+#: build/modules/media/gallery/block.json
+msgctxt "block keyword"
+msgid "image carousel"
+msgstr ""
+
+#: build/modules/media/video-gallery/block.json
+msgctxt "block title"
+msgid "Video Gallery"
+msgstr ""
+
+#: build/modules/media/video-gallery/block.json
+msgctxt "block description"
+msgid "YouTube, Vimeo or self-hosted videos in a grid or carousel. Videos open in a lightbox or play in place, and load only when clicked."
+msgstr ""
+
+#: build/modules/media/video-gallery/block.json
+msgctxt "block keyword"
+msgid "video gallery"
+msgstr ""
+
+#: build/modules/media/video-gallery/block.json
+msgctxt "block keyword"
+msgid "videos"
+msgstr ""
+
+#: build/modules/media/video-gallery/block.json
+msgctxt "block keyword"
+msgid "playlist"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/block.json
+msgctxt "block title"
+msgid "Breadcrumbs"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/block.json
+msgctxt "block description"
+msgid "Shows where the visitor is: Home › Category › Post. Builds itself for every page, post, archive and search, with breadcrumb structured data for search engines."
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/block.json
+msgctxt "block keyword"
+msgid "breadcrumbs"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/block.json
+msgctxt "block keyword"
+msgid "breadcrumb"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/block.json
+#: build/modules/navigation/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "navigation"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/block.json
+msgctxt "block keyword"
+msgid "trail"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/block.json
+msgctxt "block keyword"
+msgid "path"
+msgstr ""
+
+#: build/modules/navigation/breadcrumbs/block.json
+msgctxt "block keyword"
+msgid "schema"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/block.json
+msgctxt "block title"
+msgid "Table of Contents"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/block.json
+msgctxt "block description"
+msgid "A list of the headings in your post that jumps to each section. Builds and updates itself; highlights the section being read."
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "table of contents"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "toc"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "contents"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "headings"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "jump links"
+msgstr ""
+
+#: build/modules/navigation/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "anchor"
+msgstr ""
+
+#: build/modules/people/team-member/block.json
+msgctxt "block title"
+msgid "Team Member"
+msgstr ""
+
+#: build/modules/people/team-member/block.json
+msgctxt "block description"
+msgid "A person's photo, name, role, short bio and social links — stacked, side by side or with the name over the photo."
+msgstr ""
+
+#: build/modules/people/team-member/block.json
+msgctxt "block keyword"
+msgid "team"
+msgstr ""
+
+#: build/modules/people/team-member/block.json
+msgctxt "block keyword"
+msgid "staff"
+msgstr ""
+
+#: build/modules/people/team-member/block.json
+msgctxt "block keyword"
+msgid "person"
+msgstr ""
+
+#: build/modules/people/team-member/block.json
+msgctxt "block keyword"
+msgid "people"
+msgstr ""
+
+#: build/modules/people/team-member/block.json
+#: build/modules/posts/author-box/block.json
+msgctxt "block keyword"
+msgid "about"
+msgstr ""
+
+#: build/modules/people/testimonials/block.json
+msgctxt "block title"
+msgid "Testimonials"
+msgstr ""
+
+#: build/modules/people/testimonials/block.json
+msgctxt "block description"
+msgid "What your customers say: quotes with name, role, photo and star rating, in a grid or a carousel."
+msgstr ""
+
+#: build/modules/people/testimonials/block.json
+msgctxt "block keyword"
+msgid "reviews"
+msgstr ""
+
+#: build/modules/people/testimonials/block.json
+msgctxt "block keyword"
+msgid "quotes"
+msgstr ""
+
+#: build/modules/people/testimonials/block.json
+msgctxt "block keyword"
+msgid "customers"
+msgstr ""
+
+#: build/modules/people/testimonials/block.json
+msgctxt "block keyword"
+msgid "feedback"
+msgstr ""
+
+#: build/modules/people/testimonials/block.json
+msgctxt "block keyword"
+msgid "rating"
+msgstr ""
+
+#: build/modules/posts/author-box/block.json
+msgctxt "block title"
+msgid "Author Box"
+msgstr ""
+
+#: build/modules/posts/author-box/block.json
+msgctxt "block description"
+msgid "The post author's avatar, name, bio, website and a link to their posts — or a chosen author."
+msgstr ""
+
+#: build/modules/posts/author-box/block.json
+msgctxt "block keyword"
+msgid "author"
+msgstr ""
+
+#: build/modules/posts/author-box/block.json
+msgctxt "block keyword"
+msgid "bio"
+msgstr ""
+
+#: build/modules/posts/author-box/block.json
+msgctxt "block keyword"
+msgid "byline"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/block.json
+msgctxt "block title"
+msgid "Dynamic Content"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/block.json
+msgctxt "block description"
+msgid "Show one field of the current post — title, date, author, terms, reading time, comment count or a custom field. Works in templates and inside the Query Loop."
+msgstr ""
+
+#: build/modules/posts/dynamic-content/block.json
+msgctxt "block keyword"
+msgid "dynamic"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/block.json
+msgctxt "block keyword"
+msgid "field"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/block.json
+msgctxt "block keyword"
+msgid "meta"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/block.json
+msgctxt "block keyword"
+msgid "custom field"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/block.json
+msgctxt "block keyword"
+msgid "acf"
+msgstr ""
+
+#: build/modules/posts/dynamic-content/block.json
+msgctxt "block keyword"
+msgid "post data"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block title"
+msgid "Posts"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block description"
+msgid "Dynamic posts in a grid, list, masonry, carousel or slider — with AJAX load more and category filters. Works with any public post type."
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "posts"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "blog"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "list"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "recent"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "related"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "query"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "post grid"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "post list"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "post carousel"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "post slider"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "recent posts"
+msgstr ""
+
+#: build/modules/posts/posts/block.json
+msgctxt "block keyword"
+msgid "related posts"
+msgstr ""
+
+#: build/modules/utilities/social-icons/block.json
+msgctxt "block title"
+msgid "Social Icons"
+msgstr ""
+
+#: build/modules/utilities/social-icons/block.json
+msgctxt "block description"
+msgid "Links to your social profiles as icons: 28 networks, brand colours or your own style, with optional names."
+msgstr ""
+
+#: build/modules/utilities/social-icons/block.json
+msgctxt "block keyword"
+msgid "social"
+msgstr ""
+
+#: build/modules/utilities/social-icons/block.json
+msgctxt "block keyword"
+msgid "icons"
+msgstr ""
+
+#: build/modules/utilities/social-icons/block.json
+msgctxt "block keyword"
+msgid "facebook"
+msgstr ""
+
+#: build/modules/utilities/social-icons/block.json
+msgctxt "block keyword"
+msgid "instagram"
+msgstr ""
+
+#: build/modules/utilities/social-icons/block.json
+msgctxt "block keyword"
+msgid "linkedin"
+msgstr ""
+
+#: build/modules/utilities/social-icons/block.json
+msgctxt "block keyword"
+msgid "follow"
+msgstr ""
+
+#: build/modules/utilities/social-icons/block.json
+msgctxt "block keyword"
+msgid "profiles"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/block.json
+msgctxt "block title"
+msgid "WhatsApp Chat"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/block.json
+msgctxt "block description"
+msgid "Lets visitors message you on WhatsApp: a floating chat button with an optional greeting card, or a button in your content. Nothing loads from WhatsApp until it is clicked."
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/block.json
+msgctxt "block keyword"
+msgid "whatsapp"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/block.json
+msgctxt "block keyword"
+msgid "chat"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/block.json
+msgctxt "block keyword"
+msgid "message"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/block.json
+msgctxt "block keyword"
+msgid "support"
+msgstr ""
+
+#: build/modules/utilities/whatsapp-chat/block.json
+msgctxt "block keyword"
+msgid "floating"
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/block.json
+msgctxt "block title"
+msgid "Add to Cart"
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/block.json
+msgctxt "block description"
+msgid "An add-to-cart button, with quantity and price, for any product or for the product being viewed."
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/block.json
+#: build/modules/woocommerce/mini-cart/block.json
+#: build/modules/woocommerce/product-categories/block.json
+#: build/modules/woocommerce/product-search/block.json
+#: build/modules/woocommerce/products/block.json
+#: build/modules/woocommerce/store-page/block.json
+msgctxt "block keyword"
+msgid "woocommerce"
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/block.json
+msgctxt "block keyword"
+msgid "add to cart"
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/block.json
+msgctxt "block keyword"
+msgid "buy button"
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/block.json
+msgctxt "block keyword"
+msgid "product"
+msgstr ""
+
+#: build/modules/woocommerce/add-to-cart/block.json
+#: build/modules/woocommerce/store-page/block.json
+msgctxt "block keyword"
+msgid "checkout"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/block.json
+msgctxt "block title"
+msgid "Mini Cart"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/block.json
+msgctxt "block description"
+msgid "A cart icon with item count and total that opens a cart drawer or links to the cart — ideal for headers."
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/block.json
+#: build/modules/woocommerce/store-page/block.json
+msgctxt "block keyword"
+msgid "cart"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/block.json
+msgctxt "block keyword"
+msgid "mini cart"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/block.json
+msgctxt "block keyword"
+msgid "basket"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/block.json
+msgctxt "block keyword"
+msgid "header"
+msgstr ""
+
+#: build/modules/woocommerce/mini-cart/block.json
+msgctxt "block keyword"
+msgid "drawer"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/block.json
+msgctxt "block title"
+msgid "Product Categories"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/block.json
+msgctxt "block description"
+msgid "WooCommerce product categories as image tiles in a grid or carousel."
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/block.json
+#: build/modules/woocommerce/product-search/block.json
+#: build/modules/woocommerce/products/block.json
+msgctxt "block keyword"
+msgid "shop"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/block.json
+msgctxt "block keyword"
+msgid "collections"
+msgstr ""
+
+#: build/modules/woocommerce/product-categories/block.json
+msgctxt "block keyword"
+msgid "product categories"
+msgstr ""
+
+#: build/modules/woocommerce/product-search/block.json
+msgctxt "block title"
+msgid "Product Search"
+msgstr ""
+
+#: build/modules/woocommerce/product-search/block.json
+msgctxt "block description"
+msgid "A WooCommerce product search box, with an optional category dropdown."
+msgstr ""
+
+#: build/modules/woocommerce/product-search/block.json
+msgctxt "block keyword"
+msgid "product search"
+msgstr ""
+
+#: build/modules/woocommerce/products/block.json
+msgctxt "block title"
+msgid "Products"
+msgstr ""
+
+#: build/modules/woocommerce/products/block.json
+msgctxt "block description"
+msgid "WooCommerce products in a grid, list, carousel or slider — latest, featured, on sale, best selling, top rated, hand-picked, related, upsells or cross-sells."
+msgstr ""
+
+#: build/modules/woocommerce/products/block.json
+msgctxt "block keyword"
+msgid "products"
+msgstr ""
+
+#: build/modules/woocommerce/products/block.json
+msgctxt "block keyword"
+msgid "product grid"
+msgstr ""
+
+#: build/modules/woocommerce/products/block.json
+msgctxt "block keyword"
+msgid "product list"
+msgstr ""
+
+#: build/modules/woocommerce/products/block.json
+msgctxt "block keyword"
+msgid "product carousel"
+msgstr ""
+
+#: build/modules/woocommerce/products/block.json
+msgctxt "block keyword"
+msgid "product slider"
+msgstr ""
+
+#: build/modules/woocommerce/products/block.json
+msgctxt "block keyword"
+msgid "related products"
+msgstr ""
+
+#: build/modules/woocommerce/products/block.json
+msgctxt "block keyword"
+msgid "upsells"
+msgstr ""
+
+#: build/modules/woocommerce/products/block.json
+msgctxt "block keyword"
+msgid "cross-sells"
+msgstr ""
+
+#: build/modules/woocommerce/store-page/block.json
+msgctxt "block title"
+msgid "Store Page"
+msgstr ""
+
+#: build/modules/woocommerce/store-page/block.json
+msgctxt "block description"
+msgid "WooCommerce’s cart, checkout or My Account, placed anywhere in your own page layout."
+msgstr ""
+
+#: build/modules/woocommerce/store-page/block.json
+msgctxt "block keyword"
+msgid "my account"
+msgstr ""
+
+#. translators: %d: number of modules
+#. translators: %d: number of blocks
+#: includes/admin/views/settings.php:137, includes/admin/views/settings.php:147
+msgid "of %d"
+msgstr ""
+
+#: includes/admin/views/settings.php:156
+msgid "blocks planned"
+msgstr ""
+
+#: btds/class-btds-kit.php:65, btds/class-btds-ui.php:221
+msgid "Dismiss"
+msgstr ""
+
+#: btds/class-btds-kit.php:67
+msgid "Continue"
+msgstr ""
+
+#: btds/class-btds-kit.php:68
+msgid "Are you sure?"
+msgstr ""
+
+#: btds/class-btds-kit.php:69
+msgid "Leave without saving?"
+msgstr ""
+
+#: btds/class-btds-kit.php:70
+msgid "Your changes on this screen will be lost."
+msgstr ""
+
+#: btds/class-btds-kit.php:71
+msgid "Leave"
+msgstr ""
+
+#: btds/class-btds-kit.php:72
+msgid "Table"
+msgstr ""
+
+#: btds/class-btds-kit.php:73
+msgid "Copied"
+msgstr ""
+
+#. translators: %d: number of selected items
+#: btds/class-btds-kit.php:75
+msgid "%d selected"
+msgstr ""
+
+#. translators: %d: page number
+#: btds/class-btds-kit.php:77
+msgid "Page %d"
+msgstr ""
+
+#. translators: %d: page number
+#: btds/class-btds-kit.php:78
+msgid "None selected"
+msgstr ""
+
+#: btds/class-btds-kit.php:80
+msgid "Hide"
+msgstr ""
+
+#: btds/class-btds-kit.php:81
+msgid "Expand menu"
+msgstr ""
+
+#. translators: %s: plugin name
+#: btds/class-btds-kit.php:82, btds/class-btds-kit.php:101, btds/class-btds-kit.php:284
+msgid "Collapse menu"
+msgstr ""
+
+#: btds/class-btds-kit.php:97, btds/class-btds-kit.php:191
+msgid "Menu"
+msgstr ""
+
+#. translators: %s: plugin name
+#. translators: %s: plugin name
+#: btds/class-btds-kit.php:100, btds/class-btds-kit.php:264
+msgid "%s sections"
+msgstr ""
+
+#: btds/class-btds-kit.php:102, btds/class-btds-kit.php:216
+msgid "Free"
+msgstr ""
+
+#. translators: 1: plugin name, 2: version
+#. translators: 1: plugin name, 2: version
+#: btds/class-btds-kit.php:106, btds/class-btds-kit.php:375
+msgid "%1$s %2$s by BrigadeThemes"
+msgstr ""
+
+#: btds/class-btds-kit.php:331
+msgid "(leaves this dashboard)"
+msgstr ""
+
+#. translators: %s: section name
+#: btds/class-btds-kit.php:336
+msgid "Pages in %s"
+msgstr ""
+
+#: btds/class-btds-kit.php:361
+msgid "Support"
+msgstr ""
+
+#: btds/class-btds-kit.php:362
+msgid "Feedback"
+msgstr ""
+
+#: btds/class-btds-kit.php:363
+msgid "Changelog"
+msgstr ""
+
+#: btds/class-btds-ui.php:170
+msgid "More information"
+msgstr ""
+
+#: btds/class-btds-ui.php:269
+msgid "Loading…"
+msgstr ""
+
+#: btds/class-btds-ui.php:509
+msgid "(required)"
+msgstr ""
+
+#: btds/class-btds-ui.php:693
+msgid "Color code"
+msgstr ""
+
+#: btds/class-btds-ui.php:700
+msgid "Choose a file or drop it here"
+msgstr ""
+
+#: btds/class-btds-ui.php:752
+msgid "Font"
+msgstr ""
+
+#: btds/class-btds-ui.php:756
+msgid "System"
+msgstr ""
+
+#: btds/class-btds-ui.php:758
+msgid "Monospace"
+msgstr ""
+
+#: btds/class-btds-ui.php:772
+msgid "Line height"
+msgstr ""
+
+#: btds/class-btds-ui.php:773
+msgid "Letter spacing (em)"
+msgstr ""
+
+#: btds/class-btds-ui.php:796
+msgid "Welcome back. Log in to continue."
+msgstr ""
+
+#: btds/class-btds-ui.php:881
+msgid "Copy"
+msgstr ""
+
+#: btds/class-btds-ui.php:943
+msgid "Discard"
+msgstr ""
+
+#: btds/class-btds-ui.php:952
+msgid "You have unsaved changes"
+msgstr ""
+
+#: btds/class-btds-ui.php:1076
+msgid "Nothing matches"
+msgstr ""
+
+#: btds/class-btds-ui.php:1115
+msgid "Select all rows"
+msgstr ""
+
+#. translators: %s: row name
+#: btds/class-btds-ui.php:1144
+msgid "Select %s"
+msgstr ""
+
+#: btds/class-btds-ui.php:1171
+msgid "Clear the search or pick another filter."
+msgstr ""
+
+#: btds/class-btds-ui.php:1177
+msgid "Pages"
+msgstr ""
+
+#: btds/class-btds-ui.php:1220
+msgid "Done:"
+msgstr ""
+
+#: btds/class-btds-ui.php:1220
+msgid "To do:"
+msgstr ""
+
+#: btds/class-btds-ui.php:1223
+msgid "Set up"
+msgstr ""
+
+#: btds/class-btds-ui.php:1553
+msgid "Fewer"
+msgstr ""
+
+#: btds/class-btds-ui.php:1553
+msgid "More"
+msgstr ""
+
+#. translators: 1: plugin name, 2: version, 3: author
+#. translators: 1: plugin name, 2: version, 3: author
+#: btds/class-btds-kit.php:106, btds/class-btds-kit.php:375
+msgid "%1$s %2$s by %3$s"
+msgstr ""

@@ -1,0 +1,220 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/team-member",
+  "version": "1.0.0",
+  "title": "Team Member",
+  "category": "brigade-blocks-addons",
+  "description": "A person's photo, name, role, short bio and social links — stacked, side by side or with the name over the photo.",
+  "keywords": [
+    "brigade",
+    "team",
+    "member",
+    "staff",
+    "person",
+    "profile",
+    "people",
+    "about"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "id": {
+      "type": "integer",
+      "default": 0
+    },
+    "url": {
+      "type": "string",
+      "default": ""
+    },
+    "alt": {
+      "type": "string",
+      "default": ""
+    },
+    "sizeSlug": {
+      "type": "string",
+      "default": "large"
+    },
+    "name": {
+      "type": "string",
+      "default": ""
+    },
+    "nameTag": {
+      "type": "string",
+      "enum": [
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6",
+        "p"
+      ],
+      "default": "h3"
+    },
+    "role": {
+      "type": "string",
+      "default": ""
+    },
+    "bio": {
+      "type": "string",
+      "default": ""
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "stacked",
+        "horizontal",
+        "overlay"
+      ],
+      "default": "stacked"
+    },
+    "textAlign": {
+      "type": "string",
+      "enum": [
+        "left",
+        "center"
+      ],
+      "default": "center"
+    },
+    "imageShape": {
+      "type": "string",
+      "enum": [
+        "rectangle",
+        "circle"
+      ],
+      "default": "rectangle"
+    },
+    "aspectRatio": {
+      "type": "string",
+      "enum": [
+        "1/1",
+        "4/5",
+        "3/4",
+        "4/3"
+      ],
+      "default": "4/5"
+    },
+    "cardStyle": {
+      "type": "string",
+      "enum": [
+        "card",
+        "tint",
+        "plain"
+      ],
+      "default": "card"
+    },
+    "social": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "object"
+      }
+    },
+    "socialStyle": {
+      "type": "string",
+      "enum": [
+        "brand",
+        "dark",
+        "tint",
+        "outline",
+        "plain"
+      ],
+      "default": "tint"
+    },
+    "socialShape": {
+      "type": "string",
+      "enum": [
+        "circle",
+        "rounded",
+        "square"
+      ],
+      "default": "circle"
+    },
+    "socialSize": {
+      "type": "integer",
+      "default": 16
+    },
+    "newTab": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "wpbbStyle": {
+      "root": {
+        "label": "Card",
+        "groups": [
+          "@container"
+        ],
+        "states": [
+          "hover"
+        ]
+      },
+      "elements": {
+        "media": {
+          "label": "Photo",
+          "selector": ".wpbb-team__media",
+          "groups": [
+            "radius",
+            "border",
+            "shadow",
+            "dimensions"
+          ]
+        },
+        "body": {
+          "label": "Content area",
+          "selector": ".wpbb-team__body",
+          "groups": [
+            "background",
+            "padding"
+          ]
+        },
+        "name": {
+          "label": "Name",
+          "selector": ".wpbb-team__name",
+          "groups": [
+            "@text"
+          ],
+          "default": true
+        },
+        "role": {
+          "label": "Role",
+          "selector": ".wpbb-team__role",
+          "groups": [
+            "@text"
+          ]
+        },
+        "bio": {
+          "label": "Bio",
+          "selector": ".wpbb-team__bio",
+          "groups": [
+            "@text"
+          ]
+        },
+        "social": {
+          "label": "Social icons",
+          "selector": ".wpbb-social__link",
+          "groups": [
+            "@control"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "wpbb-social",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

@@ -1,0 +1,107 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/divider",
+	"version": "1.0.0",
+	"title": "Divider",
+	"category": "brigade-blocks-addons",
+	"description": "A horizontal rule with style, weight and width options, and an optional centered label or icon.",
+	"keywords": [
+		"brigade",
+		"separator",
+		"line",
+		"hr",
+		"rule"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"lineStyle": {
+			"type": "string",
+			"enum": [
+				"solid",
+				"dashed",
+				"dotted",
+				"double"
+			],
+			"default": "solid"
+		},
+		"weight": {
+			"type": "integer",
+			"default": 1
+		},
+		"width": {
+			"type": "integer",
+			"default": 100
+		},
+		"color": {
+			"type": "string",
+			"enum": [
+				"border",
+				"brand",
+				"ink"
+			],
+			"default": "border"
+		},
+		"justify": {
+			"type": "string",
+			"enum": [
+				"left",
+				"center",
+				"right"
+			],
+			"default": "center"
+		},
+		"element": {
+			"type": "string",
+			"enum": [
+				"none",
+				"text",
+				"icon"
+			],
+			"default": "none"
+		},
+		"text": {
+			"type": "string",
+			"default": ""
+		},
+		"icon": {
+			"type": "string",
+			"default": "star"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@outer",
+					"padding"
+				]
+			},
+			"elements": {
+				"label": {
+					"label": "Label text",
+					"selector": ".wpbb-divider__text",
+					"groups": [
+						"@text"
+					]
+				},
+				"icon": {
+					"label": "Icon",
+					"selector": ".wpbb-divider__icon",
+					"groups": [
+						"color"
+					]
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "wpbb-editor",
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

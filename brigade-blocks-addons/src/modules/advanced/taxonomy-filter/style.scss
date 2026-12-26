@@ -1,0 +1,136 @@
+// Taxonomy Filter — chips, list or dropdown of terms.
+
+.wpbb-terms {
+	font-family: var(--wpbb-font-family);
+	color: var(--wpbb-ink);
+}
+
+.wpbb-terms__label {
+	margin: 0 0 8px;
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+}
+
+.wpbb-terms__list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+
+	li {
+		margin: 0;
+	}
+}
+
+.wpbb-terms__link {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	text-decoration: none;
+	color: var(--wpbb-ink);
+	transition: all var(--wpbb-duration) var(--wpbb-ease);
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+}
+
+.wpbb-terms__count {
+	font-weight: var(--wpbb-weight-regular);
+	opacity: 0.7;
+}
+
+// List.
+.is-display-list .wpbb-terms__list {
+	flex-direction: column;
+	gap: 0;
+}
+
+.is-display-list .wpbb-terms__link {
+	display: flex;
+	justify-content: space-between;
+	padding: 10px 0;
+	border-bottom: 1px solid var(--wpbb-border);
+	font-weight: var(--wpbb-weight-regular);
+}
+
+// Chips.
+.is-display-chips .wpbb-terms__link {
+	min-height: 36px;
+	padding: 0 16px;
+	border: 1px solid var(--wpbb-border);
+	border-radius: var(--wpbb-radius-round);
+	background: var(--wpbb-surface);
+}
+
+// States, after both base styles.
+.is-display-list .wpbb-terms__link:hover,
+.is-display-list .wpbb-terms__link[aria-current] {
+	color: var(--wpbb-brand-text);
+}
+
+.is-display-list .wpbb-terms__link[aria-current] {
+	font-weight: var(--wpbb-weight-semibold);
+}
+
+.is-display-chips .wpbb-terms__link:hover {
+	border-color: var(--wpbb-ink);
+}
+
+.is-display-chips .wpbb-terms__link[aria-current] {
+	border-color: var(--wpbb-ink);
+	background: var(--wpbb-ink);
+	color: var(--wpbb-surface);
+}
+
+// Dropdown.
+.wpbb-terms__form {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+
+	.wpbb-terms__label {
+		flex-basis: 100%;
+	}
+}
+
+.wpbb-terms__select {
+	min-width: 200px;
+	min-height: 44px;
+	padding: 0 12px;
+	border: 1px solid var(--wpbb-border);
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-surface);
+	font-family: inherit;
+	font-size: var(--wpbb-body);
+	color: var(--wpbb-ink);
+
+	&:focus {
+		border-color: var(--wpbb-ink);
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 1px;
+	}
+}
+
+.wpbb-terms__go {
+	min-height: 44px;
+	padding: 0 16px;
+	border: 0;
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-ink);
+	font-family: inherit;
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-surface);
+	cursor: pointer;
+
+	.is-enhanced & {
+		display: none;
+	}
+}

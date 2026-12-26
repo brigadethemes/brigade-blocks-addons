@@ -1,0 +1,236 @@
+// Flip Box — two faces stacked in one grid cell; the effect decides how they
+// swap.
+.wpbb-flip {
+	--wpbb-flip-height: 320px;
+	perspective: 1200px;
+	font-family: var(--wpbb-font-family);
+	border-radius: var(--wpbb-radius);
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 3px;
+	}
+}
+
+.wpbb-flip__inner {
+	display: grid;
+	min-height: var(--wpbb-flip-height);
+	transition: transform 600ms var(--wpbb-ease);
+	transform-style: preserve-3d;
+}
+
+.wpbb-flip__face {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	grid-area: 1 / 1;
+	justify-content: center;
+	gap: var(--wpbb-space-md);
+	padding: var(--wpbb-space-xl);
+	box-sizing: border-box;
+	overflow: hidden;
+	border-radius: var(--wpbb-radius);
+	backface-visibility: hidden;
+	transition:
+		opacity 400ms var(--wpbb-ease),
+		transform 400ms var(--wpbb-ease);
+
+	.has-text-align-center & {
+		align-items: center;
+		text-align: center;
+	}
+}
+
+.wpbb-flip .wpbb-flip__title {
+	margin: 0;
+	font-family: inherit;
+	font-size: var(--wpbb-heading-md);
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: -0.01em;
+	line-height: 1.3;
+	color: inherit;
+}
+
+.wpbb-flip .wpbb-flip__text {
+	margin: 0;
+	font-size: var(--wpbb-body);
+	line-height: 1.55;
+	opacity: 0.85;
+}
+
+// Faces.
+.wpbb-flip__front {
+
+	&.is-style-light {
+		border: 1px solid var(--wpbb-border);
+		background: var(--wpbb-surface);
+		color: var(--wpbb-ink);
+
+		.wpbb-flip__text {
+			color: var(--wpbb-body-text);
+			opacity: 1;
+		}
+	}
+
+	&.is-style-tint {
+		background: var(--wpbb-surface-tint);
+		color: var(--wpbb-ink);
+	}
+
+	&.is-style-dark {
+		background: var(--wpbb-ink);
+		color: var(--wpbb-surface);
+	}
+
+	&.is-style-image {
+		justify-content: flex-end;
+		background-color: var(--wpbb-ink);
+		background-position: center;
+		background-size: cover;
+		color: var(--wpbb-surface);
+
+		&::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background: linear-gradient(to top, var(--wpbb-overlay), rgba(11, 18, 24, 0.1));
+		}
+
+		> * {
+			position: relative;
+		}
+	}
+}
+
+.wpbb-flip__back {
+	// Both faces are positioned; the back must paint above the front (the image
+	// front's overlay and text are positioned too) for the fade and slide effects.
+	z-index: 1;
+
+	// Brand background uses ink text: white on coral would fail contrast.
+	&.is-style-brand {
+		background: var(--wpbb-brand);
+		color: var(--wpbb-ink);
+	}
+
+	&.is-style-dark {
+		background: var(--wpbb-ink);
+		color: var(--wpbb-surface);
+	}
+
+	&.is-style-tint {
+		background: var(--wpbb-brand-tint);
+		color: var(--wpbb-ink);
+	}
+}
+
+.wpbb-flip__button {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--wpbb-space-sm);
+	margin-top: var(--wpbb-space-sm);
+	padding: 12px var(--wpbb-space-lg);
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-ink);
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-surface);
+	text-decoration: none;
+
+	&:hover,
+	&:focus {
+		background: var(--wpbb-ink-alt);
+		color: var(--wpbb-surface);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-surface);
+		outline-offset: 2px;
+	}
+
+	.is-style-dark & {
+		background: var(--wpbb-brand);
+		color: var(--wpbb-ink);
+	}
+}
+
+// Effects. The effect class sits on the .wpbb-flip root itself, so the
+// "flipped" state (hover, keyboard/tap focus inside, or the editor's Back view)
+// must be matched on that same element: `.wpbb-flip.is-effect-x:hover .part`.
+// Use this mixin directly inside `.wpbb-flip.is-effect-…`.
+@mixin flipped {
+
+	&:hover,
+	&:focus-within,
+	&.is-flipped {
+		@content;
+	}
+}
+
+.wpbb-flip.is-effect-flip-y {
+
+	.wpbb-flip__back {
+		transform: rotateY(180deg);
+	}
+
+	@include flipped {
+
+		.wpbb-flip__inner {
+			transform: rotateY(180deg);
+		}
+	}
+}
+
+.wpbb-flip.is-effect-flip-x {
+
+	.wpbb-flip__back {
+		transform: rotateX(180deg);
+	}
+
+	@include flipped {
+
+		.wpbb-flip__inner {
+			transform: rotateX(180deg);
+		}
+	}
+}
+
+.wpbb-flip.is-effect-slide .wpbb-flip__back {
+	transform: translateY(24px);
+}
+
+.wpbb-flip.is-effect-fade,
+.wpbb-flip.is-effect-slide {
+
+	.wpbb-flip__back {
+		opacity: 0;
+		pointer-events: none;
+	}
+
+	@include flipped {
+
+		.wpbb-flip__back {
+			opacity: 1;
+			transform: none;
+			pointer-events: auto;
+		}
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	// 3D flips become a simple cross-fade.
+	.wpbb-flip .wpbb-flip__inner {
+		transform: none !important;
+		transition: none;
+	}
+
+	.wpbb-flip .wpbb-flip__back {
+		opacity: 0;
+		transform: none;
+	}
+
+	.wpbb-flip:hover .wpbb-flip__back,
+	.wpbb-flip:focus-within .wpbb-flip__back,
+	.wpbb-flip.is-flipped .wpbb-flip__back {
+		opacity: 1;
+	}
+}

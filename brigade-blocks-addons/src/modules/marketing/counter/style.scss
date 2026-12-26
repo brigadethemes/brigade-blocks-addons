@@ -1,0 +1,55 @@
+// Counter — the Dinox stat row: tinted badge, big SemiBold number, grey label.
+.wpbb-counter {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-md);
+	font-family: var(--wpbb-font-family);
+
+	&.has-text-align-center {
+		align-items: center;
+		text-align: center;
+	}
+
+	&.is-layout-inline {
+		flex-direction: row;
+		align-items: center;
+		text-align: left;
+
+		&.has-text-align-center {
+			justify-content: center;
+		}
+	}
+}
+
+.wpbb-counter__body {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-xs);
+}
+
+.wpbb-counter__number {
+	font-size: var(--wpbb-display-md);
+	font-weight: var(--wpbb-weight-semibold);
+	letter-spacing: -0.02em;
+	line-height: 1.1;
+	font-variant-numeric: tabular-nums;
+	color: var(--wpbb-ink);
+
+	// brand-text: plain coral is 2.9:1 on white, below the 3:1 large-text
+	// minimum.
+	.is-number-brand & {
+		color: var(--wpbb-brand-text);
+	}
+}
+
+.wpbb-counter__value {
+	display: inline-block;
+	text-align: end; // Width is reserved at the final value; digits grow leftwards while counting.
+}
+
+.wpbb-counter .wpbb-counter__title {
+	margin: 0;
+	font-size: var(--wpbb-body);
+	line-height: 1.5;
+	color: var(--wpbb-body-text);
+}

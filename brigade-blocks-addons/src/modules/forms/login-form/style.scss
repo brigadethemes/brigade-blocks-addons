@@ -1,0 +1,143 @@
+// Login Form — login, register and lost-password panels.
+@use "../../../shared/forms";
+
+.wpbb-account {
+	box-sizing: border-box;
+	font-family: var(--wpbb-font-family);
+	color: var(--wpbb-ink);
+
+	@include forms.field-variants;
+
+	&.is-style-card {
+		padding: var(--wpbb-space-xl);
+		border: 1px solid var(--wpbb-border);
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface);
+		box-shadow: var(--wpbb-shadow-card);
+	}
+
+	.wpbb-account__title {
+		margin: 0 0 8px;
+		font-family: inherit;
+		font-size: var(--wpbb-heading-md);
+		font-weight: var(--wpbb-weight-bold);
+		line-height: 1.25;
+		color: var(--wpbb-ink);
+	}
+
+	.wpbb-account__intro {
+		margin: 0 0 var(--wpbb-space-md);
+		font-size: var(--wpbb-small);
+		line-height: 1.6;
+		color: var(--wpbb-body-text);
+	}
+
+	.wpbb-account__form {
+		display: flex;
+		flex-direction: column;
+		gap: var(--wpbb-space-md);
+		margin: var(--wpbb-space-md) 0 0;
+
+		> p {
+			margin: 0;
+		}
+	}
+
+	.wpbb-account__label {
+
+		@include forms.label;
+	}
+
+	.wpbb-account__input {
+
+		@include forms.field;
+	}
+
+	.wpbb-account__remember label {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		font-size: var(--wpbb-small);
+		color: var(--wpbb-body-text);
+		cursor: pointer;
+
+		input {
+			width: 18px;
+			height: 18px;
+			margin: 0;
+			accent-color: var(--wpbb-ink);
+		}
+	}
+
+	.wpbb-account__button {
+
+		@include forms.button;
+	}
+
+	&.has-full-width-button .wpbb-account__button {
+		width: 100%;
+	}
+
+	.wpbb-account__message {
+
+		@include forms.notice;
+
+		&[hidden] {
+			display: none;
+		}
+
+		&.is-error {
+			border: 1px solid color-mix(in srgb, #d63638 35%, transparent);
+			background: color-mix(in srgb, #d63638 8%, var(--wpbb-surface));
+			color: #8a1f21;
+		}
+
+		&.is-success {
+			border: 1px solid color-mix(in srgb, #1a7f37 35%, transparent);
+			background: color-mix(in srgb, #1a7f37 8%, var(--wpbb-surface));
+			color: #14532d;
+		}
+
+		a {
+			color: inherit;
+		}
+	}
+
+	.wpbb-account__logged-in {
+		margin: 0;
+
+		a {
+			color: var(--wpbb-ink);
+		}
+	}
+
+	.wpbb-account__links {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		gap: 8px 16px;
+		margin: var(--wpbb-space-md) 0 0;
+		font-size: var(--wpbb-small);
+		color: var(--wpbb-body-text);
+
+		a {
+			font-weight: var(--wpbb-weight-semibold);
+			color: var(--wpbb-ink);
+			text-decoration: underline;
+			text-underline-offset: 3px;
+
+			&:hover {
+				color: var(--wpbb-brand-text);
+			}
+
+			&:focus-visible {
+				outline: 2px solid var(--wpbb-focus);
+				outline-offset: 2px;
+			}
+		}
+	}
+
+	.wpbb-account__panel[hidden] {
+		display: none;
+	}
+}

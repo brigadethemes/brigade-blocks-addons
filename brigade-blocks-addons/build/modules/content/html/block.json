@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/html",
+  "version": "1.0.0",
+  "title": "HTML",
+  "category": "brigade-blocks-addons",
+  "description": "Custom HTML with a live preview. Users without the unfiltered_html capability have unsafe markup removed on save.",
+  "keywords": [
+    "brigade",
+    "html",
+    "code",
+    "embed",
+    "custom"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "content": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "className": true,
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "render": "file:./render.php"
+}

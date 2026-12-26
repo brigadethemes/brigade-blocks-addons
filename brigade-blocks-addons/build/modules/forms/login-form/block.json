@@ -1,0 +1,166 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/login-form",
+  "version": "1.0.0",
+  "title": "Login Form",
+  "category": "brigade-blocks-addons",
+  "description": "Log in, register and reset a password on your own page — without reloading, and with WordPress’s standard login as a fallback.",
+  "keywords": [
+    "brigade",
+    "login",
+    "log in",
+    "sign in",
+    "register",
+    "registration",
+    "sign up",
+    "lost password",
+    "reset password",
+    "account",
+    "ajax login"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "form": {
+      "type": "string",
+      "enum": [
+        "login",
+        "register",
+        "lost-password"
+      ],
+      "default": "login"
+    },
+    "showTitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "showRemember": {
+      "type": "boolean",
+      "default": true
+    },
+    "showLostPassword": {
+      "type": "boolean",
+      "default": true
+    },
+    "showRegister": {
+      "type": "boolean",
+      "default": true
+    },
+    "ajax": {
+      "type": "boolean",
+      "default": true
+    },
+    "redirect": {
+      "type": "string",
+      "enum": [
+        "current",
+        "home",
+        "custom"
+      ],
+      "default": "current"
+    },
+    "redirectUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "loggedIn": {
+      "type": "string",
+      "enum": [
+        "message",
+        "hide"
+      ],
+      "default": "message"
+    },
+    "cardStyle": {
+      "type": "string",
+      "enum": [
+        "card",
+        "plain"
+      ],
+      "default": "card"
+    },
+    "fieldStyle": {
+      "type": "string",
+      "enum": [
+        "outline",
+        "filled",
+        "underline"
+      ],
+      "default": "outline"
+    },
+    "buttonFullWidth": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "title": {
+          "label": "Title",
+          "selector": ".wpbb-account__title",
+          "groups": [
+            "@text"
+          ]
+        },
+        "label": {
+          "label": "Labels",
+          "selector": ".wpbb-account__label",
+          "groups": [
+            "@text"
+          ]
+        },
+        "field": {
+          "label": "Fields",
+          "selector": ".wpbb-account__input",
+          "groups": [
+            "@control"
+          ],
+          "states": [
+            "focus"
+          ],
+          "default": true
+        },
+        "button": {
+          "label": "Button",
+          "selector": ".wpbb-account__button",
+          "groups": [
+            "@control"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ]
+        },
+        "links": {
+          "label": "Links",
+          "selector": ".wpbb-account__links a",
+          "groups": [
+            "@text"
+          ],
+          "states": [
+            "hover"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

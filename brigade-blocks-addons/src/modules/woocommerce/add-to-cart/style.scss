@@ -1,0 +1,124 @@
+// Add to Cart — price, quantity stepper field and button.
+
+.wpbb-add-to-cart {
+	display: flex;
+	flex-direction: column;
+	// Don't stretch children: WooCommerce's "Select options" / "Read more" link
+	// (variable, grouped or out-of-stock products) is a direct child.
+	align-items: flex-start;
+	gap: 12px;
+	font-family: var(--wpbb-font-family);
+}
+
+.wpbb-add-to-cart__price {
+	font-size: var(--wpbb-heading-md);
+	font-weight: var(--wpbb-weight-bold);
+	color: var(--wpbb-ink);
+
+	del {
+		margin-right: 8px;
+		font-size: 0.7em;
+		font-weight: var(--wpbb-weight-regular);
+		color: var(--wpbb-body-text);
+	}
+
+	ins {
+		text-decoration: none;
+	}
+}
+
+.wpbb-add-to-cart__form {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: stretch;
+	gap: 12px;
+	margin: 0;
+
+	.quantity {
+		display: flex;
+		margin: 0;
+
+		.qty {
+			width: 5em;
+			min-height: 48px;
+			margin: 0;
+			padding: 0 8px;
+			border: 1px solid var(--wpbb-border);
+			border-radius: var(--wpbb-radius);
+			background: var(--wpbb-surface);
+			font-family: inherit;
+			font-size: var(--wpbb-body);
+			text-align: center;
+			color: var(--wpbb-ink);
+
+			&:focus {
+				border-color: var(--wpbb-ink);
+				outline: 2px solid var(--wpbb-focus);
+				outline-offset: 1px;
+			}
+		}
+	}
+}
+
+.wpbb-add-to-cart .wpbb-add-to-cart__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 48px;
+	margin: 0;
+	padding: 0 28px;
+	border: 1px solid var(--wpbb-ink);
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-ink);
+	font-family: inherit;
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1.2;
+	text-decoration: none;
+	white-space: nowrap;
+	color: var(--wpbb-surface);
+	cursor: pointer;
+	transition: all var(--wpbb-duration) var(--wpbb-ease);
+
+	&:hover {
+		border-color: var(--wpbb-brand);
+		background: var(--wpbb-brand);
+		color: var(--wpbb-ink);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+
+	&.loading {
+		opacity: 0.6;
+		pointer-events: none;
+	}
+
+	&.added::after {
+		content: "\2713";
+	}
+}
+
+.wpbb-add-to-cart .added_to_cart {
+	align-self: center;
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	color: var(--wpbb-brand-text);
+}
+
+.wpbb-add-to-cart.is-full-width {
+	align-items: stretch;
+
+	.wpbb-add-to-cart__button {
+		flex: 1;
+		width: 100%;
+	}
+
+	.added_to_cart {
+		flex-basis: 100%;
+		text-align: center;
+	}
+}

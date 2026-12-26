@@ -1,0 +1,66 @@
+// Image — 6px radius, soft hover, grey caption.
+.wpbb-image {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-sm);
+	margin: 0;
+
+	&.is-justify-center {
+		align-items: center;
+	}
+
+	&.is-justify-right {
+		align-items: flex-end;
+	}
+}
+
+.wpbb-image__frame {
+	display: block;
+	width: 100%;
+	overflow: hidden;
+	transition:
+		box-shadow var(--wpbb-duration) var(--wpbb-ease),
+		transform var(--wpbb-duration) var(--wpbb-ease);
+
+	.is-rounded & {
+		border-radius: var(--wpbb-radius);
+	}
+
+	img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		max-width: none;
+		object-fit: cover;
+		transition: transform 600ms var(--wpbb-ease);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 3px;
+	}
+}
+
+.wpbb-image.has-hover-zoom .wpbb-image__frame:hover img {
+	transform: scale(1.05);
+}
+
+.wpbb-image.has-hover-lift .wpbb-image__frame:hover {
+	box-shadow: var(--wpbb-shadow-hover);
+	transform: translateY(-4px);
+}
+
+.wpbb-image__caption {
+	margin: 0;
+	font-family: var(--wpbb-font-family);
+	font-size: var(--wpbb-small);
+	line-height: 1.5;
+	color: var(--wpbb-body-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wpbb-image__frame img {
+		transition: none;
+	}
+}

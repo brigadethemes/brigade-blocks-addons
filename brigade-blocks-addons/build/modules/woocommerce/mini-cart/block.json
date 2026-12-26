@@ -1,0 +1,101 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/mini-cart",
+  "version": "1.0.0",
+  "title": "Mini Cart",
+  "category": "brigade-blocks-addons",
+  "description": "A cart icon with item count and total that opens a cart drawer or links to the cart — ideal for headers.",
+  "keywords": [
+    "brigade",
+    "woocommerce",
+    "cart",
+    "mini cart",
+    "basket",
+    "header",
+    "drawer"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "behavior": {
+      "type": "string",
+      "enum": [
+        "drawer",
+        "link"
+      ],
+      "default": "drawer"
+    },
+    "openOnAdd": {
+      "type": "boolean",
+      "default": false
+    },
+    "showCount": {
+      "type": "boolean",
+      "default": true
+    },
+    "hideEmptyCount": {
+      "type": "boolean",
+      "default": false
+    },
+    "showTotal": {
+      "type": "boolean",
+      "default": false
+    },
+    "label": {
+      "type": "string",
+      "default": ""
+    },
+    "drawerTitle": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "toggle": {
+          "label": "Cart button",
+          "selector": ".wpbb-minicart__toggle",
+          "groups": [
+            "@control"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ],
+          "default": true
+        },
+        "count": {
+          "label": "Count bubble",
+          "selector": ".wpbb-minicart__count",
+          "groups": [
+            "@text",
+            "background"
+          ]
+        },
+        "drawer": {
+          "label": "Drawer",
+          "selector": ".wpbb-minicart__panel",
+          "groups": [
+            "@box"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "wpbb-editor",
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

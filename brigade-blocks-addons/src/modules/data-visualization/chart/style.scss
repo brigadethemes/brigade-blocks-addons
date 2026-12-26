@@ -1,0 +1,526 @@
+// Chart — SVG shapes with HTML labels (see class-chart.php).
+
+.wpbb-chart {
+	// Series palette: Dinox coral and ink first, then colours that stay distinct
+	// from each other and readable on white.
+	--wpbb-chart-1: var(--wpbb-brand);
+	--wpbb-chart-2: var(--wpbb-ink);
+	--wpbb-chart-3: #2a9d8f;
+	--wpbb-chart-4: #e9a23b;
+	--wpbb-chart-5: #4f7fd6;
+	--wpbb-chart-6: #9b6bc6;
+	--wpbb-chart-7: #6d7174;
+	--wpbb-chart-8: #d9486f;
+	--wpbb-chart-height: 320px;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-md);
+	margin: 0;
+	font-family: var(--wpbb-font-family);
+	color: var(--wpbb-ink);
+}
+
+.wpbb-chart__title {
+	margin: 0;
+	font-size: 1.125rem;
+	font-weight: var(--wpbb-weight-bold);
+	line-height: 1.3;
+}
+
+.wpbb-chart__caption {
+	margin: 0;
+	font-size: var(--wpbb-small);
+	color: var(--wpbb-body-text);
+}
+
+// ----------------------------------------------------------- Axes and plot
+
+.wpbb-chart__frame {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	grid-template-rows: var(--wpbb-chart-height) auto;
+	column-gap: 10px;
+	row-gap: 8px;
+}
+
+@media (max-width: 599px) {
+
+	.wpbb-chart__frame {
+		grid-template-rows: max(180px, calc(var(--wpbb-chart-height) * 0.72)) auto;
+	}
+}
+
+.wpbb-chart__plot {
+	position: relative;
+	grid-column: 2;
+	grid-row: 1;
+	min-width: 0;
+
+	svg {
+		position: absolute;
+		inset: 0;
+		display: block;
+		width: 100%;
+		height: 100%;
+		overflow: visible;
+	}
+}
+
+.wpbb-chart__axis {
+	position: relative;
+	font-size: 0.75rem;
+	line-height: 1.2;
+	white-space: nowrap;
+	color: var(--wpbb-body-text);
+
+	> span:not(.wpbb-chart__sizer) {
+		position: absolute;
+	}
+}
+
+.wpbb-chart__sizer {
+	display: block;
+	height: 0;
+	overflow: hidden;
+	visibility: hidden;
+}
+
+// Vertical charts: values on the left, categories below.
+.wpbb-chart__axis.is-value {
+	grid-column: 1;
+	grid-row: 1;
+	text-align: right;
+
+	> span:not(.wpbb-chart__sizer) {
+		right: 0;
+		bottom: var(--wpbb-at);
+		transform: translateY(50%);
+	}
+}
+
+.wpbb-chart__axis.is-category {
+	grid-column: 2;
+	grid-row: 2;
+	min-height: 1.2em;
+
+	> span:not(.wpbb-chart__sizer) {
+		top: 0;
+		left: var(--wpbb-at);
+		overflow: hidden;
+		max-width: 8em;
+		text-overflow: ellipsis;
+		transform: translateX(-50%);
+	}
+
+	> .wpbb-chart__sizer {
+		width: 0;
+	}
+}
+
+@media (max-width: 599px) {
+
+	.wpbb-chart__axis.is-category.has-many > span:nth-of-type(odd):not(.wpbb-chart__sizer) {
+		visibility: hidden;
+	}
+}
+
+// Horizontal bars: categories on the left, values below.
+.is-type-bar-horizontal {
+
+	// Room for the last value tick, centred on the right edge.
+	.wpbb-chart__frame {
+		padding-right: 1.25em;
+	}
+
+	.wpbb-chart__axis.is-category {
+		grid-column: 1;
+		grid-row: 1;
+		text-align: right;
+
+		> span:not(.wpbb-chart__sizer) {
+			top: var(--wpbb-at);
+			right: 0;
+			left: auto;
+			transform: translateY(-50%);
+		}
+
+		> .wpbb-chart__sizer {
+			width: auto;
+			max-width: 12em;
+		}
+	}
+
+	.wpbb-chart__axis.is-value {
+		grid-column: 2;
+		grid-row: 2;
+		min-height: 1.2em;
+		text-align: left;
+
+		> span:not(.wpbb-chart__sizer) {
+			right: auto;
+			bottom: auto;
+			left: var(--wpbb-at);
+			transform: translateX(-50%);
+		}
+
+		> .wpbb-chart__sizer {
+			width: 0;
+		}
+	}
+}
+
+.wpbb-chart__grid {
+	stroke: var(--wpbb-border);
+	stroke-width: 1;
+}
+
+.wpbb-chart__zero {
+	stroke: var(--wpbb-body-text);
+	stroke-width: 1;
+}
+
+.wpbb-chart__bar {
+	transition: opacity var(--wpbb-duration) var(--wpbb-ease);
+}
+
+.wpbb-chart__line {
+	stroke-width: 2.5;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.wpbb-chart__area {
+	opacity: 0.14;
+}
+
+.wpbb-chart__point {
+	position: absolute;
+	top: var(--wpbb-y);
+	left: var(--wpbb-x);
+	box-sizing: border-box;
+	width: 10px;
+	height: 10px;
+	border: 2px solid var(--wpbb-c);
+	border-radius: 50%;
+	background: var(--wpbb-surface);
+	transform: translate(-50%, -50%);
+	transition: transform var(--wpbb-duration) var(--wpbb-ease);
+
+	&:hover {
+		transform: translate(-50%, -50%) scale(1.4);
+	}
+}
+
+.wpbb-chart__value {
+	position: absolute;
+	top: var(--wpbb-y);
+	left: var(--wpbb-x);
+	font-size: 0.75rem;
+	font-weight: var(--wpbb-weight-semibold);
+	white-space: nowrap;
+	color: var(--wpbb-ink);
+	transform: translate(-50%, calc(-100% - 6px));
+	pointer-events: none;
+
+	&.is-negative {
+		transform: translate(-50%, 6px);
+	}
+
+	&.is-h {
+		transform: translate(6px, -50%);
+	}
+
+	&.is-h.is-negative {
+		transform: translate(calc(-100% - 6px), -50%);
+	}
+}
+
+// -------------------------------------------------------- Pie and doughnut
+
+.wpbb-chart__circle-wrap {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: var(--wpbb-space-lg) var(--wpbb-space-xl);
+}
+
+.wpbb-chart__circle {
+	position: relative;
+	container-type: inline-size;
+	flex: 0 1 auto;
+	width: min(var(--wpbb-chart-height), 100%);
+	aspect-ratio: 1;
+
+	svg {
+		display: block;
+		width: 100%;
+		height: 100%;
+		overflow: visible;
+	}
+}
+
+.wpbb-chart__slice {
+	transition:
+		opacity var(--wpbb-duration) var(--wpbb-ease),
+		stroke-width var(--wpbb-duration) var(--wpbb-ease);
+}
+
+.wpbb-chart__center {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	pointer-events: none;
+
+	strong {
+		font-size: clamp(1.25rem, 9cqi, 2.5rem);
+		font-weight: var(--wpbb-weight-bold);
+		line-height: 1.1;
+	}
+
+	small {
+		font-size: var(--wpbb-small);
+		color: var(--wpbb-body-text);
+	}
+}
+
+// ------------------------------------------------------------------- Radar
+
+.wpbb-chart__radar {
+	position: relative;
+	width: min(var(--wpbb-chart-height), calc(100% - 10em));
+	aspect-ratio: 1;
+	margin: 1.25em auto;
+
+	svg {
+		position: absolute;
+		inset: 0;
+		display: block;
+		width: 100%;
+		height: 100%;
+		overflow: visible;
+	}
+}
+
+.wpbb-chart__radar-text {
+	position: absolute;
+	inset: 0;
+	font-size: 0.75rem;
+	line-height: 1.2;
+	color: var(--wpbb-body-text);
+	pointer-events: none;
+}
+
+.wpbb-chart__radar-label {
+	position: absolute;
+	top: var(--wpbb-y);
+	left: var(--wpbb-x);
+	font-weight: var(--wpbb-weight-semibold);
+	white-space: nowrap;
+	color: var(--wpbb-ink);
+	transform: translate(-50%, -50%);
+
+	&.is-left {
+		transform: translate(-100%, -50%);
+	}
+
+	&.is-right {
+		transform: translate(0, -50%);
+	}
+
+	&.is-top {
+		transform: translate(-50%, -100%);
+	}
+
+	&.is-bottom {
+		transform: translate(-50%, 0);
+	}
+}
+
+.wpbb-chart__radar-tick {
+	position: absolute;
+	top: var(--wpbb-y);
+	left: 50%;
+	font-size: 0.6875rem;
+	transform: translate(4px, -50%);
+}
+
+.wpbb-chart__radar-area {
+	fill-opacity: 0.18;
+	stroke-width: 2;
+	stroke-linejoin: round;
+}
+
+.wpbb-chart__notice {
+	margin: 0 0 8px;
+	padding: 8px 12px;
+	border-left: 3px solid #dba617;
+	background: #fcf9e8;
+	font-size: 13px;
+	color: #1e1e1e;
+}
+
+// ------------------------------------------------------------------ Legend
+
+.wpbb-chart__legend {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 8px 18px;
+	margin: 0;
+	padding: 0;
+	font-size: var(--wpbb-small);
+	list-style: none;
+
+	li {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		margin: 0;
+	}
+}
+
+.wpbb-chart__swatch {
+	flex: 0 0 auto;
+	width: 12px;
+	height: 12px;
+	border-radius: 3px;
+	background: var(--wpbb-c);
+}
+
+.wpbb-chart__legend-value {
+	margin-left: auto;
+	padding-left: 12px;
+	font-weight: var(--wpbb-weight-semibold);
+}
+
+.is-type-pie .wpbb-chart__legend,
+.is-type-doughnut .wpbb-chart__legend {
+	flex-direction: column;
+	gap: 8px;
+}
+
+// ------------------------------------------------------- Tooltip (view.js)
+
+.wpbb-chart__tip {
+	position: absolute;
+	z-index: 10;
+	top: 0;
+	left: 0;
+	padding: 6px 10px;
+	border-radius: var(--wpbb-radius);
+	background: var(--wpbb-ink);
+	font-size: 0.8125rem;
+	font-weight: var(--wpbb-weight-semibold);
+	white-space: nowrap;
+	color: var(--wpbb-surface);
+	box-shadow: var(--wpbb-shadow-card);
+	transform: translate(-50%, calc(-100% - 12px));
+	pointer-events: none;
+
+	&[hidden] {
+		display: none;
+	}
+}
+
+// ------------------------------------------------------ Entrance animation
+// view.js adds .is-armed (start state) and then .is-visible when the chart
+// scrolls into view. Without JavaScript nothing is hidden.
+
+.wpbb-chart.is-armed {
+
+	.wpbb-chart__bar {
+		transform-box: fill-box;
+		transform-origin: 50% 100%;
+		transition: transform 700ms var(--wpbb-ease) calc(var(--wpbb-i) * 40ms);
+
+		&.is-negative {
+			transform-origin: 50% 0;
+		}
+	}
+
+	&.is-type-bar-horizontal .wpbb-chart__bar {
+		transform-origin: 0 50%;
+
+		&.is-negative {
+			transform-origin: 100% 50%;
+		}
+	}
+
+	.wpbb-chart__line {
+		stroke-dasharray: 1;
+		transition: stroke-dashoffset 1100ms var(--wpbb-ease);
+	}
+
+	.wpbb-chart__area,
+	.wpbb-chart__point,
+	.wpbb-chart__value {
+		transition: opacity 500ms var(--wpbb-ease) 500ms;
+	}
+
+	.wpbb-chart__circle svg {
+		transition:
+			transform 900ms var(--wpbb-ease),
+			opacity 600ms var(--wpbb-ease);
+	}
+
+	.wpbb-chart__radar-area {
+		transform-box: view-box;
+		transform-origin: 50% 50%;
+		transition: transform 800ms var(--wpbb-ease) calc(var(--wpbb-i) * 120ms);
+	}
+}
+
+.wpbb-chart.is-armed:not(.is-visible) {
+
+	// Snap to the start state; only the way in animates.
+	.wpbb-chart__bar,
+	.wpbb-chart__line,
+	.wpbb-chart__area,
+	.wpbb-chart__point,
+	.wpbb-chart__value,
+	.wpbb-chart__circle svg,
+	.wpbb-chart__radar-area {
+		transition: none;
+	}
+
+	.wpbb-chart__bar {
+		transform: scaleY(0);
+	}
+
+	&.is-type-bar-horizontal .wpbb-chart__bar {
+		transform: scaleX(0);
+	}
+
+	.wpbb-chart__line {
+		stroke-dashoffset: 1;
+	}
+
+	.wpbb-chart__area,
+	.wpbb-chart__point,
+	.wpbb-chart__value {
+		opacity: 0;
+	}
+
+	.wpbb-chart__circle svg {
+		opacity: 0;
+		transform: rotate(-90deg) scale(0.85);
+	}
+
+	.wpbb-chart__radar-area {
+		transform: scale(0);
+	}
+}
+
+// ------------------------------------------------------------------- Hover
+// Dim the other bars or slices while one is hovered.
+
+.wpbb-chart .wpbb-chart__plot svg:has(.wpbb-chart__bar:hover) .wpbb-chart__bar:not(:hover),
+.wpbb-chart .wpbb-chart__circle svg:has(.wpbb-chart__slice:hover) .wpbb-chart__slice:not(:hover) {
+	opacity: 0.55;
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/text-editor",
+  "version": "1.0.0",
+  "title": "Text Editor",
+  "category": "brigade-blocks-addons",
+  "description": "Rich text content — paragraphs, lists and quotes — set in Dinox body type, with optional columns and drop cap.",
+  "keywords": [
+    "brigade",
+    "text",
+    "paragraph",
+    "content",
+    "columns"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "columns": {
+      "type": "integer",
+      "default": 1
+    },
+    "size": {
+      "type": "string",
+      "enum": [
+        "body",
+        "lg"
+      ],
+      "default": "body"
+    },
+    "dropCap": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container",
+          "@textLinks"
+        ]
+      },
+      "elements": {
+        "headings": {
+          "label": "Headings",
+          "selector": "h1, h2, h3, h4, h5, h6",
+          "groups": [
+            "@text",
+            "margin"
+          ]
+        },
+        "quote": {
+          "label": "Quotes",
+          "selector": "blockquote",
+          "groups": [
+            "@box",
+            "@text",
+            "margin"
+          ]
+        },
+        "lists": {
+          "label": "Lists",
+          "selector": "ul, ol",
+          "groups": [
+            "@text",
+            "margin",
+            "padding"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "wpbb-editor",
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

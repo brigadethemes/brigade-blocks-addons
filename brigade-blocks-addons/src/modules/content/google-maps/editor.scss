@@ -1,0 +1,20 @@
+// Editor only: a transparent shield keeps the block selectable over the map
+// iframe.
+.wpbb-map__shield {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	cursor: pointer;
+}
+
+.wpbb-map__frame .wpbb-editor-placeholder {
+	height: 100%;
+	border: 0;
+	border-radius: 0;
+}
+
+.wpbb-map__note {
+	margin: 8px 0 0;
+	font-size: 12px;
+	color: #6d7174;
+}

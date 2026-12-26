@@ -1,0 +1,126 @@
+// Table of Contents — a tinted panel with an ink title and grey links;
+// the section being read turns coral. Nested levels are indented.
+
+.wpbb-toc {
+	font-family: var(--wpbb-font-family);
+	font-size: var(--wpbb-small);
+	line-height: 1.5;
+
+	&.is-style-tint {
+		padding: var(--wpbb-space-lg) var(--wpbb-space-xl);
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface-tint);
+	}
+
+	&.is-style-card {
+		padding: var(--wpbb-space-lg) var(--wpbb-space-xl);
+		border: 1px solid var(--wpbb-border);
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface);
+	}
+}
+
+.wpbb-toc__title {
+	margin: 0 0 var(--wpbb-space-sm);
+	color: var(--wpbb-ink);
+	font-size: var(--wpbb-body);
+	font-weight: var(--wpbb-weight-semibold);
+}
+
+// Collapsible: the title is the toggle.
+.wpbb-toc__details {
+
+	> summary {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: var(--wpbb-space-sm);
+		margin: 0;
+		cursor: pointer;
+		list-style: none;
+
+		&::-webkit-details-marker {
+			display: none;
+		}
+
+		&::after {
+			content: "";
+			flex-shrink: 0;
+			width: 8px;
+			height: 8px;
+			border-right: 2px solid currentcolor;
+			border-bottom: 2px solid currentcolor;
+			transform: translateY(-2px) rotate(45deg);
+			transition: transform var(--wpbb-duration) var(--wpbb-ease);
+		}
+
+		&:focus-visible {
+			outline: 2px solid var(--wpbb-focus);
+			outline-offset: 2px;
+		}
+	}
+
+	&[open] > summary {
+		margin-bottom: var(--wpbb-space-sm);
+
+		&::after {
+			transform: translateY(2px) rotate(-135deg);
+		}
+	}
+}
+
+.wpbb-toc__list {
+	margin: 0;
+	padding: 0 0 0 1.4em;
+
+	.wpbb-toc__list {
+		margin-top: 4px;
+	}
+}
+
+.wpbb-toc.is-list-plain .wpbb-toc__list {
+	padding-left: 0;
+	list-style: none;
+
+	.wpbb-toc__list {
+		padding-left: 1em;
+	}
+}
+
+.wpbb-toc__item {
+	margin: 0 0 4px;
+	color: var(--wpbb-body-text);
+
+	&::marker {
+		color: var(--wpbb-body-text);
+	}
+}
+
+.wpbb-toc__link {
+	color: var(--wpbb-body-text);
+	text-decoration: none;
+	transition: color var(--wpbb-duration) var(--wpbb-ease);
+
+	&:hover {
+		color: var(--wpbb-ink);
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+
+	&.is-active {
+		color: var(--wpbb-brand-text);
+		font-weight: var(--wpbb-weight-semibold);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wpbb-toc__details > summary::after {
+		transition: none;
+	}
+}

@@ -1,0 +1,135 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/image",
+  "version": "1.0.0",
+  "title": "Image",
+  "category": "brigade-blocks-addons",
+  "description": "A responsive image with aspect-ratio cropping, hover effects, caption and link.",
+  "keywords": [
+    "brigade",
+    "image",
+    "photo",
+    "picture"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "id": {
+      "type": "integer",
+      "default": 0
+    },
+    "url": {
+      "type": "string",
+      "default": ""
+    },
+    "alt": {
+      "type": "string",
+      "default": ""
+    },
+    "caption": {
+      "type": "string",
+      "default": ""
+    },
+    "sizeSlug": {
+      "type": "string",
+      "default": "large"
+    },
+    "aspectRatio": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "1/1",
+        "4/3",
+        "3/2",
+        "16/9",
+        "3/4"
+      ],
+      "default": "auto"
+    },
+    "hover": {
+      "type": "string",
+      "enum": [
+        "none",
+        "zoom",
+        "lift"
+      ],
+      "default": "none"
+    },
+    "rounded": {
+      "type": "boolean",
+      "default": true
+    },
+    "justify": {
+      "type": "string",
+      "enum": [
+        "left",
+        "center",
+        "right"
+      ],
+      "default": "left"
+    },
+    "maxWidth": {
+      "type": "integer",
+      "default": 0
+    },
+    "href": {
+      "type": "string",
+      "default": ""
+    },
+    "newTab": {
+      "type": "boolean",
+      "default": false
+    },
+    "nofollow": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@outer"
+        ]
+      },
+      "elements": {
+        "frame": {
+          "label": "Image",
+          "selector": ".wpbb-image__frame",
+          "groups": [
+            "border",
+            "radius",
+            "shadow",
+            "dimensions",
+            "opacity"
+          ],
+          "states": [
+            "hover"
+          ],
+          "default": true
+        },
+        "caption": {
+          "label": "Caption",
+          "selector": ".wpbb-image__caption",
+          "groups": [
+            "@text",
+            "margin"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "wpbb-editor",
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

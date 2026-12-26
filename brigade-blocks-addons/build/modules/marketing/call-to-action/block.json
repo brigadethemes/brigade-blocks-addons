@@ -1,0 +1,151 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/call-to-action",
+  "version": "1.0.0",
+  "title": "Call to Action",
+  "category": "brigade-blocks-addons",
+  "description": "A conversion banner: eyebrow, headline, supporting text and buttons on a dark, brand, tinted or image background.",
+  "keywords": [
+    "brigade",
+    "cta",
+    "banner",
+    "call to action",
+    "conversion"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "eyebrow": {
+      "type": "string",
+      "default": ""
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "text": {
+      "type": "string",
+      "default": ""
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "stacked",
+        "split"
+      ],
+      "default": "split"
+    },
+    "background": {
+      "type": "string",
+      "enum": [
+        "ink",
+        "brand",
+        "tint",
+        "image"
+      ],
+      "default": "ink"
+    },
+    "imageId": {
+      "type": "integer",
+      "default": 0
+    },
+    "imageUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "overlay": {
+      "type": "integer",
+      "default": 60
+    },
+    "focalPoint": {
+      "type": "object",
+      "default": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "imageFit": {
+      "type": "string",
+      "enum": [
+        "cover",
+        "contain",
+        "auto"
+      ],
+      "default": "cover"
+    },
+    "imageRepeat": {
+      "type": "boolean",
+      "default": false
+    },
+    "imageFixed": {
+      "type": "boolean",
+      "default": false
+    },
+    "textAlign": {
+      "type": "string",
+      "enum": [
+        "left",
+        "center"
+      ],
+      "default": "left"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container",
+          "@text"
+        ]
+      },
+      "elements": {
+        "eyebrow": {
+          "label": "Eyebrow",
+          "selector": ".wpbb-cta__eyebrow",
+          "groups": [
+            "@text"
+          ]
+        },
+        "title": {
+          "label": "Title",
+          "selector": ".wpbb-cta__title",
+          "groups": [
+            "@text"
+          ]
+        },
+        "text": {
+          "label": "Text",
+          "selector": ".wpbb-cta__text",
+          "groups": [
+            "@text",
+            "dimensions"
+          ]
+        },
+        "actions": {
+          "label": "Buttons area",
+          "selector": ".wpbb-cta__actions",
+          "groups": [
+            "flex",
+            "margin"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

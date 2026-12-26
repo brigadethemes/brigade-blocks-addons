@@ -1,0 +1,47 @@
+// Dynamic Content — inherits typography; only layout and Dinox link styling
+// here.
+.wpbb-dynamic {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.35em;
+	font-family: var(--wpbb-font-family);
+
+	&.has-text-align-center {
+		justify-content: center;
+	}
+
+	&.has-text-align-right {
+		justify-content: flex-end;
+	}
+
+	.wpbb-icon {
+		align-self: center;
+		color: var(--wpbb-brand);
+	}
+
+	a {
+		color: inherit;
+		text-decoration-color: var(--wpbb-brand);
+		text-decoration-thickness: 2px;
+		text-underline-offset: 3px;
+
+		&:hover {
+			color: var(--wpbb-brand-text);
+		}
+	}
+}
+
+.wpbb-dynamic__prefix,
+.wpbb-dynamic__suffix {
+	opacity: 0.75;
+}
+
+.wpbb-dynamic.is-field-terms .wpbb-dynamic__term {
+	text-decoration: none;
+	color: var(--wpbb-brand-text);
+
+	&:hover {
+		color: var(--wpbb-ink);
+	}
+}

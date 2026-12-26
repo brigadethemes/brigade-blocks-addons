@@ -1,0 +1,127 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/button",
+	"version": "1.0.0",
+	"title": "Button",
+	"category": "brigade-blocks-addons",
+	"description": "A call-to-action button in the Dinox style: primary, dark, outline or text, with an optional icon.",
+	"keywords": [
+		"brigade",
+		"cta",
+		"link",
+		"button"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"text": {
+			"type": "string",
+			"default": "Start a Project"
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"nofollow": {
+			"type": "boolean",
+			"default": false
+		},
+		"variant": {
+			"type": "string",
+			"enum": [
+				"primary",
+				"dark",
+				"outline",
+				"text"
+			],
+			"default": "primary"
+		},
+		"size": {
+			"type": "string",
+			"enum": [
+				"sm",
+				"md",
+				"lg"
+			],
+			"default": "md"
+		},
+		"icon": {
+			"type": "string",
+			"default": "arrow-right"
+		},
+		"iconPosition": {
+			"type": "string",
+			"enum": [
+				"after",
+				"before"
+			],
+			"default": "after"
+		},
+		"justify": {
+			"type": "string",
+			"enum": [
+				"left",
+				"center",
+				"right"
+			],
+			"default": "left"
+		},
+		"fullWidth": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"margin",
+					"position",
+					"visibility",
+					"transition",
+					"attributes"
+				]
+			},
+			"elements": {
+				"link": {
+					"label": "Button",
+					"selector": ".wpbb-button__link",
+					"groups": [
+						"@control"
+					],
+					"states": [
+						"hover",
+						"focus",
+						"active"
+					],
+					"default": true
+				},
+				"icon": {
+					"label": "Icon",
+					"selector": ".wpbb-button__link .wpbb-icon",
+					"groups": [
+						"color",
+						"dimensions"
+					],
+					"states": [
+						"hover"
+					],
+					"stateHost": "root"
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "wpbb-editor",
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

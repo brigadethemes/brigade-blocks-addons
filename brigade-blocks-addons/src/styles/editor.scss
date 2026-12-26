@@ -1,0 +1,121 @@
+// Style system — inspector UI (editor document, outside the canvas).
+
+.wpbb-sc-header .components-base-control + .components-base-control,
+.wpbb-sc-header .components-toggle-group-control {
+	margin-top: 12px;
+}
+
+.wpbb-sc-devices {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px;
+	margin-top: 12px;
+
+	.components-button.is-pressed {
+		background: #232439;
+		color: #fff;
+	}
+
+	&__note {
+		flex-basis: 100%;
+		margin-top: 4px;
+		font-size: 12px;
+		color: #6d7174;
+	}
+}
+
+.wpbb-sc-chip {
+	margin-left: 8px;
+	padding: 1px 8px;
+	border-radius: 999px;
+	background: #fdf3f3;
+	font-size: 11px;
+	font-weight: 500;
+	color: #c4451f;
+}
+
+.wpbb-sc-help {
+	margin: 4px 0 12px;
+	font-size: 12px;
+	color: #6d7174;
+}
+
+.wpbb-sc-reset.components-button {
+	margin-top: 12px;
+}
+
+.wpbb-sc-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+
+	> :first-child {
+		flex: 1;
+	}
+}
+
+.wpbb-sc-section {
+	margin-top: 16px;
+	padding-top: 16px;
+	border-top: 1px solid #e0e0e0;
+}
+
+.wpbb-sc-color {
+	margin-bottom: 8px;
+
+	&__toggle.components-button {
+		width: 100%;
+		height: auto;
+		min-height: 40px;
+		border: 1px solid #ddd;
+		border-radius: 2px;
+	}
+
+	&__value {
+		margin-left: auto;
+		font-size: 11px;
+		color: #757575;
+	}
+
+	.component-color-indicator.is-empty {
+		background: linear-gradient(-45deg, transparent 48%, #ddd 48%, #ddd 52%, transparent 52%);
+	}
+
+	&__popover {
+		width: 260px;
+		padding: 16px;
+	}
+}
+
+// Controls inside panels get consistent vertical rhythm.
+.block-editor-block-inspector .components-panel__body {
+
+	.wpbb-sc-color,
+	.components-border-box-control,
+	.components-box-control,
+	.components-font-size-picker,
+	.components-toggle-group-control,
+	.components-focal-point-picker-wrapper,
+	.components-custom-gradient-picker,
+	.components-circular-option-picker {
+		margin-bottom: 16px;
+	}
+}
+
+.wpbb-sc-shadow {
+	margin-bottom: 16px;
+	padding: 12px;
+	border: 1px solid #e0e0e0;
+	border-radius: 2px;
+}
+
+.wpbb-sc-pair {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 8px;
+}
+
+.wpbb-sc-preset-length > * + * {
+	margin-top: 8px;
+}

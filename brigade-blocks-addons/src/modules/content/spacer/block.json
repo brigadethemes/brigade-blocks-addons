@@ -1,0 +1,52 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/spacer",
+	"version": "1.0.0",
+	"title": "Spacer",
+	"category": "brigade-blocks-addons",
+	"description": "Vertical white space with separate heights for desktop, tablet and mobile.",
+	"keywords": [
+		"brigade",
+		"space",
+		"gap",
+		"responsive"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"height": {
+			"type": "integer",
+			"default": 48
+		},
+		"heightTablet": {
+			"type": "integer",
+			"default": 0
+		},
+		"heightMobile": {
+			"type": "integer",
+			"default": 0
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"visibility",
+					"attributes"
+				]
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"wpbb-editor",
+		"file:./index.css"
+	],
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

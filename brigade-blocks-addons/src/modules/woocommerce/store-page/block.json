@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/store-page",
+	"version": "1.0.0",
+	"title": "Store Page",
+	"category": "brigade-blocks-addons",
+	"description": "WooCommerce’s cart, checkout or My Account, placed anywhere in your own page layout.",
+	"keywords": [ "brigade", "woocommerce", "cart", "checkout", "my account", "account", "login" ],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"page": {
+			"type": "string",
+			"enum": [ "cart", "checkout", "account" ],
+			"default": "cart"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"multiple": false,
+		"align": [ "wide", "full" ],
+		"wpbbStyle": {
+			"root": {
+				"groups": [ "@container" ]
+			},
+			"elements": {
+				"buttons": {
+					"label": "Buttons",
+					"selector": ".button",
+					"groups": [ "@control" ],
+					"states": [ "hover", "focus" ],
+					"default": true
+				},
+				"fields": {
+					"label": "Fields",
+					"selector": ".input-text, select",
+					"groups": [ "@control" ],
+					"states": [ "focus" ]
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [ "wpbb-editor", "file:./index.css" ],
+	"style": [ "wpbb-tokens", "file:./style-index.css" ],
+	"render": "file:./render.php"
+}

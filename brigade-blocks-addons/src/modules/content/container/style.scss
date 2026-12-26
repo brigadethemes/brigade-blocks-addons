@@ -1,0 +1,62 @@
+// Container — structural defaults only; every visual choice comes from the
+// style system.
+// Everything here is single-class specificity so the engine's scoped rules
+// always win.
+.wpbb-container {
+	position: relative; // Absolute children stay inside their container.
+	box-sizing: border-box;
+	font-family: var(--wpbb-font-family);
+
+	> * {
+		box-sizing: border-box;
+	}
+}
+
+// Layout types. Direction, wrap, alignment and gaps are per-device style
+// values.
+.wpbb-container--flex {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-container-gap, 24px);
+}
+
+.wpbb-container--grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: var(--wpbb-container-gap, 24px);
+}
+
+// Items are spaced by the gap, not by theme margins (explicit margins still
+// apply).
+.wpbb-container--flex,
+.wpbb-container--grid {
+
+	> *,
+	> .wpbb-container__inner > * {
+		margin-block: 0;
+	}
+}
+
+// Boxed content: the container (and its background) spans the full width; the
+// inner
+// wrapper centres the content at the content width and takes over the layout.
+.wpbb-container__inner {
+	display: inherit;
+	flex-direction: inherit;
+	flex-wrap: inherit;
+	justify-content: inherit;
+	align-items: inherit;
+	align-content: inherit;
+	gap: inherit;
+	row-gap: inherit;
+	column-gap: inherit;
+	grid-template-columns: inherit;
+	flex: 1 1 auto;
+	align-self: stretch;
+	grid-column: 1 / -1;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: var(--wpbb-content-width, var(--wpbb-container-width, 1200px));
+	margin-inline: auto;
+	min-width: 0;
+}

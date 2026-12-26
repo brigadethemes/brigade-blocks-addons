@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/slide",
+	"version": "1.0.0",
+	"title": "Slide",
+	"category": "brigade-blocks-addons",
+	"parent": [ "wpbb/slider" ],
+	"description": "One slide of a Slider. Holds any blocks; set its background image, colour and overlay in the Styles tab.",
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"verticalAlign": {
+			"type": "string",
+			"enum": [ "top", "center", "bottom" ],
+			"default": "center"
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"reusable": false,
+		"wpbbStyle": {
+			"root": {
+				"label": "Slide",
+				"groups": [ "@container", "@textLinks" ],
+				"states": [ "hover" ],
+				"overlay": true
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}

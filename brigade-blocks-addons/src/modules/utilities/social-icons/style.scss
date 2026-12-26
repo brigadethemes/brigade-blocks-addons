@@ -1,0 +1,13 @@
+// Social Icons — the shared icon list (assets/css/social.css), aligned. The gap
+// (--wpbb-social-gap) is set on the wrapper and read by the list.
+
+.wpbb-social-icons {
+
+	&.is-justify-center .wpbb-social {
+		justify-content: center;
+	}
+
+	&.is-justify-right .wpbb-social {
+		justify-content: flex-end;
+	}
+}

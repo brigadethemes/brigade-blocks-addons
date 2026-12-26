@@ -1,0 +1,40 @@
+/* Generated from blocks-addons.css by the BTDS build. */
+[data-btds="BlocksAddons"] .wpbb-modules {
+	align-items: stretch;
+}
+[data-btds="BlocksAddons"] .wpbb-module {
+	gap: var(--BT-BlocksAddons-Space-3);
+}
+[data-btds="BlocksAddons"] .wpbb-module__head {
+	display: flex; align-items: center; gap: var(--BT-BlocksAddons-Space-3);
+}
+[data-btds="BlocksAddons"] .wpbb-module__head > .btds-card__heading {
+	flex: 1;
+}
+[data-btds="BlocksAddons"] .wpbb-module__title {
+	display: flex; flex-wrap: wrap; align-items: center; gap: var(--BT-BlocksAddons-Space-1) var(--BT-BlocksAddons-Space-2);
+}
+[data-btds="BlocksAddons"] .wpbb-module__foot {
+	display: flex; flex-direction: column; gap: var(--BT-BlocksAddons-Space-3); margin-top: auto;
+}
+[data-btds="BlocksAddons"] .wpbb-module .btds-chip svg {
+	flex: none;
+}
+[data-btds="BlocksAddons"] .wpbb-module.is-off .btds-tile {
+	background: var(--BT-BlocksAddons-Color-SurfaceSunken); color: var(--BT-BlocksAddons-Text-Muted);
+}
+[data-btds="BlocksAddons"] .wpbb-module.is-off .btds-chip:has(input:checked) {
+	border-color: var(--BT-BlocksAddons-Border-Strong); background: var(--BT-BlocksAddons-Color-SurfaceSunken); color: var(--BT-BlocksAddons-Text-Secondary);
+}
+[data-btds="BlocksAddons"] .wpbb-locked {
+	display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--BT-BlocksAddons-Space-2) var(--BT-BlocksAddons-Space-3); padding: var(--BT-BlocksAddons-Space-3); border-radius: var(--BT-BlocksAddons-Radius-Medium); background: var(--BT-BlocksAddons-Color-SurfaceSunken);
+}
+[data-btds="BlocksAddons"] .wpbb-locked p {
+	display: flex; align-items: center; gap: var(--BT-BlocksAddons-Space-2);
+}
+[data-btds="BlocksAddons"] .wpbb-locked svg {
+	flex: none;
+}
+[data-btds="BlocksAddons"] .wpbb-section {
+	scroll-margin-top: calc(2 * var(--BT-BlocksAddons-Space-10) + var(--BT-BlocksAddons-Space-8));
+}

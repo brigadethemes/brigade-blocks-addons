@@ -1,0 +1,18 @@
+// Editor: make the invisible block visible and selectable.
+.editor-styles-wrapper .wpbb-spacer {
+	position: relative;
+	min-height: 20px;
+	border: 1px dashed var(--wpbb-border, #ebeced);
+	border-radius: 6px;
+	background: repeating-linear-gradient(-45deg, transparent 0 6px, rgba(242, 100, 64, 0.06) 6px 12px);
+}
+
+.wpbb-spacer__label {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	font-size: 11px;
+	white-space: nowrap;
+	color: #6d7174;
+	transform: translate(-50%, -50%);
+}

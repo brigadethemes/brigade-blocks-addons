@@ -1,0 +1,169 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/stat-cards",
+  "version": "1.0.0",
+  "title": "Statistics Cards",
+  "category": "brigade-blocks-addons",
+  "description": "Key numbers as cards — each with a label, a count-up value, a trend badge and an optional sparkline.",
+  "keywords": [
+    "brigade",
+    "statistics",
+    "stats",
+    "kpi",
+    "metrics",
+    "numbers",
+    "dashboard",
+    "sparkline",
+    "trend",
+    "cards"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "items": {
+      "type": "array",
+      "default": [
+        {
+          "label": "Revenue",
+          "value": 48250,
+          "prefix": "$",
+          "suffix": "",
+          "change": "+12.4%",
+          "trend": "up",
+          "goodWhen": "up",
+          "icon": "dollar",
+          "sparkline": "12, 15, 14, 18, 22, 21, 26"
+        },
+        {
+          "label": "Active users",
+          "value": 3842,
+          "prefix": "",
+          "suffix": "",
+          "change": "+8.1%",
+          "trend": "up",
+          "goodWhen": "up",
+          "icon": "users",
+          "sparkline": "30, 28, 33, 35, 34, 38, 41"
+        },
+        {
+          "label": "Churn rate",
+          "value": 2.4,
+          "prefix": "",
+          "suffix": "%",
+          "change": "−0.6%",
+          "trend": "down",
+          "goodWhen": "down",
+          "icon": "trending-up",
+          "sparkline": "3.4, 3.2, 3.1, 2.9, 2.8, 2.6, 2.4"
+        },
+        {
+          "label": "Avg. response",
+          "value": 1.8,
+          "prefix": "",
+          "suffix": "h",
+          "change": "+0.2h",
+          "trend": "up",
+          "goodWhen": "down",
+          "icon": "clock",
+          "sparkline": "1.4, 1.5, 1.5, 1.6, 1.7, 1.6, 1.8"
+        }
+      ],
+      "items": {
+        "type": "object"
+      }
+    },
+    "columns": {
+      "type": "integer",
+      "default": 4
+    },
+    "columnsTablet": {
+      "type": "integer",
+      "default": 2
+    },
+    "columnsMobile": {
+      "type": "integer",
+      "default": 1
+    },
+    "cardStyle": {
+      "type": "string",
+      "enum": [
+        "card",
+        "tint",
+        "plain"
+      ],
+      "default": "card"
+    },
+    "showIcons": {
+      "type": "boolean",
+      "default": true
+    },
+    "showSparklines": {
+      "type": "boolean",
+      "default": true
+    },
+    "animate": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "card": {
+          "label": "Card",
+          "selector": ".wpbb-stat",
+          "groups": [
+            "@box"
+          ],
+          "states": [
+            "hover"
+          ],
+          "default": true
+        },
+        "value": {
+          "label": "Value",
+          "selector": ".wpbb-stat__value",
+          "groups": [
+            "@text"
+          ]
+        },
+        "label": {
+          "label": "Label",
+          "selector": ".wpbb-stat__label",
+          "groups": [
+            "@text"
+          ]
+        },
+        "icon": {
+          "label": "Icon",
+          "selector": ".wpbb-stat__icon",
+          "groups": [
+            "color",
+            "background",
+            "radius",
+            "dimensions"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "wpbb-editor",
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

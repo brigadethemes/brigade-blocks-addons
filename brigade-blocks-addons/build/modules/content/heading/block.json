@@ -1,0 +1,116 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/heading",
+  "version": "1.0.0",
+  "title": "Heading",
+  "category": "brigade-blocks-addons",
+  "description": "A section heading with an optional eyebrow label, accent separator and supporting paragraph.",
+  "keywords": [
+    "brigade",
+    "title",
+    "headline",
+    "section"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "content": {
+      "type": "string",
+      "default": ""
+    },
+    "level": {
+      "type": "integer",
+      "default": 2
+    },
+    "size": {
+      "type": "string",
+      "enum": [
+        "md",
+        "lg",
+        "xl"
+      ],
+      "default": "lg"
+    },
+    "eyebrow": {
+      "type": "string",
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "separator": {
+      "type": "boolean",
+      "default": false
+    },
+    "textAlign": {
+      "type": "string",
+      "enum": [
+        "left",
+        "center",
+        "right"
+      ],
+      "default": "left"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container",
+          "@text"
+        ]
+      },
+      "elements": {
+        "title": {
+          "label": "Title",
+          "selector": ".wpbb-heading__title",
+          "groups": [
+            "@text",
+            "margin"
+          ],
+          "default": true
+        },
+        "eyebrow": {
+          "label": "Eyebrow",
+          "selector": ".wpbb-heading__eyebrow",
+          "groups": [
+            "@text",
+            "background",
+            "radius",
+            "padding",
+            "border"
+          ]
+        },
+        "separator": {
+          "label": "Separator",
+          "selector": ".wpbb-heading__separator",
+          "groups": [
+            "background",
+            "dimensions",
+            "radius",
+            "margin"
+          ]
+        },
+        "description": {
+          "label": "Description",
+          "selector": ".wpbb-heading__description",
+          "groups": [
+            "@text",
+            "margin",
+            "dimensions"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "wpbb-editor",
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

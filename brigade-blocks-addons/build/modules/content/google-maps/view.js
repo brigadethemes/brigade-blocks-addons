@@ -1,0 +1,1 @@
+document.addEventListener("click",e=>{const t=e.target.closest(".wpbb-map__load[data-embed]");if(!t)return;e.preventDefault();const r=document.createElement("iframe");r.src=t.dataset.embed,r.title=t.dataset.title||"",r.allowFullscreen=!0,r.referrerPolicy="no-referrer-when-downgrade",t.closest(".wpbb-map__consent").replaceWith(r),r.focus()});

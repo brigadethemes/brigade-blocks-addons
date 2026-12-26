@@ -1,0 +1,102 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/timeline",
+	"version": "1.0.0",
+	"title": "Timeline",
+	"category": "brigade-blocks-addons",
+	"description": "A vertical timeline of milestones — one-sided or alternating — with dot, number or icon markers.",
+	"keywords": [
+		"brigade",
+		"timeline",
+		"history",
+		"milestones",
+		"roadmap"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"layout": {
+			"type": "string",
+			"enum": [
+				"left",
+				"alternate"
+			],
+			"default": "alternate"
+		},
+		"marker": {
+			"type": "string",
+			"enum": [
+				"dot",
+				"number",
+				"icon"
+			],
+			"default": "icon"
+		}
+	},
+	"providesContext": {
+		"wpbb/timelineMarker": "marker"
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [
+			"wide"
+		],
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@container"
+				]
+			},
+			"elements": {
+				"card": {
+					"label": "Card",
+					"selector": ".wpbb-timeline__card",
+					"groups": [
+						"@box",
+						"@text"
+					],
+					"states": [
+						"hover"
+					],
+					"default": true
+				},
+				"marker": {
+					"label": "Marker",
+					"selector": ".wpbb-timeline__marker",
+					"groups": [
+						"color",
+						"background",
+						"border",
+						"radius",
+						"dimensions",
+						"shadow"
+					]
+				},
+				"date": {
+					"label": "Date",
+					"selector": ".wpbb-timeline__date",
+					"groups": [
+						"@text"
+					]
+				},
+				"title": {
+					"label": "Title",
+					"selector": ".wpbb-timeline__title",
+					"groups": [
+						"@text"
+					]
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"wpbb-editor"
+	],
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

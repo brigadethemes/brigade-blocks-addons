@@ -1,0 +1,187 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/icon-box",
+  "version": "1.0.0",
+  "title": "Icon Box",
+  "category": "brigade-blocks-addons",
+  "description": "A feature or service card: tinted icon badge, title, description and an optional link.",
+  "keywords": [
+    "brigade",
+    "feature",
+    "service",
+    "card",
+    "icon"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "icon": {
+      "type": "string",
+      "default": "lightbulb"
+    },
+    "iconStyle": {
+      "type": "string",
+      "enum": [
+        "warm",
+        "cool",
+        "brand",
+        "dark",
+        "outline",
+        "plain"
+      ],
+      "default": "warm"
+    },
+    "iconShape": {
+      "type": "string",
+      "enum": [
+        "circle",
+        "square"
+      ],
+      "default": "circle"
+    },
+    "iconSize": {
+      "type": "integer",
+      "default": 26
+    },
+    "badgeSize": {
+      "type": "integer",
+      "default": 64
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "titleTag": {
+      "type": "string",
+      "enum": [
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6",
+        "p"
+      ],
+      "default": "h3"
+    },
+    "text": {
+      "type": "string",
+      "default": ""
+    },
+    "url": {
+      "type": "string",
+      "default": ""
+    },
+    "newTab": {
+      "type": "boolean",
+      "default": false
+    },
+    "nofollow": {
+      "type": "boolean",
+      "default": false
+    },
+    "linkText": {
+      "type": "string",
+      "default": ""
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "top",
+        "left"
+      ],
+      "default": "top"
+    },
+    "textAlign": {
+      "type": "string",
+      "enum": [
+        "left",
+        "center"
+      ],
+      "default": "left"
+    },
+    "variant": {
+      "type": "string",
+      "enum": [
+        "card",
+        "plain",
+        "tinted"
+      ],
+      "default": "card"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "wpbbStyle": {
+      "root": {
+        "label": "Card",
+        "groups": [
+          "@container"
+        ],
+        "states": [
+          "hover"
+        ]
+      },
+      "elements": {
+        "badge": {
+          "label": "Icon",
+          "selector": ".wpbb-badge",
+          "groups": [
+            "color",
+            "background",
+            "border",
+            "radius",
+            "shadow",
+            "dimensions",
+            "margin"
+          ],
+          "states": {
+            "hover": ".wpbb-icon-box:hover &"
+          }
+        },
+        "title": {
+          "label": "Title",
+          "selector": ".wpbb-icon-box__title",
+          "groups": [
+            "@text"
+          ],
+          "states": {
+            "hover": ".wpbb-icon-box:hover &"
+          }
+        },
+        "text": {
+          "label": "Text",
+          "selector": ".wpbb-icon-box__text",
+          "groups": [
+            "@text"
+          ]
+        },
+        "link": {
+          "label": "Link",
+          "selector": ".wpbb-icon-box__more",
+          "groups": [
+            "@text"
+          ],
+          "states": {
+            "hover": ".wpbb-icon-box:hover &"
+          }
+        }
+      }
+    }
+  },
+  "example": {
+    "attributes": {
+      "title": "Strategy & Planning",
+      "text": "We map your goals to a clear plan, so every step moves the project forward.",
+      "linkText": "Learn more",
+      "url": "#"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "wpbb-editor",
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

@@ -1,0 +1,141 @@
+/**
+ * Brigade Blocks — shared social icon list (Social Icons, Team Member).
+ * Markup comes from \WPBB\Social::render_list(). Each link carries its network's
+ * colours as --wpbb-social-brand / --wpbb-social-on-brand.
+ */
+
+.wpbb-social {
+	--wpbb-social-size: 20px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--wpbb-social-gap, 10px);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.wpbb-social__item {
+	margin: 0;
+	padding: 0;
+}
+
+.wpbb-social__link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-width: calc(var(--wpbb-social-size) * 2);
+	height: calc(var(--wpbb-social-size) * 2);
+	padding: 0;
+	border: 1px solid transparent;
+	border-radius: var(--wpbb-radius-round);
+	font-family: var(--wpbb-font-family);
+	font-size: var(--wpbb-small);
+	font-weight: var(--wpbb-weight-semibold);
+	line-height: 1;
+	text-decoration: none;
+	transition: background-color var(--wpbb-duration) var(--wpbb-ease), color var(--wpbb-duration) var(--wpbb-ease), border-color var(--wpbb-duration) var(--wpbb-ease), transform var(--wpbb-duration) var(--wpbb-ease);
+}
+
+.wpbb-social__link:hover {
+	transform: translateY(-2px);
+}
+
+.wpbb-social__link:focus-visible {
+	outline: 2px solid var(--wpbb-focus);
+	outline-offset: 2px;
+}
+
+.wpbb-social__icon {
+	display: inline-flex;
+	flex-shrink: 0;
+}
+
+.wpbb-social__svg {
+	display: block;
+	width: var(--wpbb-social-size);
+	height: var(--wpbb-social-size);
+}
+
+/* With names: a pill with the icon and the label. */
+.wpbb-social.has-labels .wpbb-social__link {
+	padding: 0 calc(var(--wpbb-social-size) * 0.7) 0 calc(var(--wpbb-social-size) * 0.5);
+}
+
+/* Shapes. */
+.wpbb-social.is-shape-rounded .wpbb-social__link {
+	border-radius: var(--wpbb-radius);
+}
+
+.wpbb-social.is-shape-square .wpbb-social__link {
+	border-radius: 0;
+}
+
+/* Brand: each network's own colour. */
+.wpbb-social.is-style-brand .wpbb-social__link {
+	background: var(--wpbb-social-brand, var(--wpbb-ink));
+	color: var(--wpbb-social-on-brand, #fff);
+}
+
+.wpbb-social.is-style-brand .wpbb-social__link:hover {
+	filter: brightness(1.08);
+}
+
+/* Dark: ink badges that turn coral on hover. */
+.wpbb-social.is-style-dark .wpbb-social__link {
+	background: var(--wpbb-ink);
+	color: var(--wpbb-surface);
+}
+
+.wpbb-social.is-style-dark .wpbb-social__link:hover {
+	background: var(--wpbb-brand);
+}
+
+/* Tint: Dinox tinted badges. */
+.wpbb-social.is-style-tint .wpbb-social__link {
+	background: var(--wpbb-brand-tint);
+	color: var(--wpbb-ink);
+}
+
+.wpbb-social.is-style-tint .wpbb-social__link:hover {
+	background: var(--wpbb-brand);
+	color: var(--wpbb-surface);
+}
+
+/* Outline. */
+.wpbb-social.is-style-outline .wpbb-social__link {
+	border-color: var(--wpbb-border);
+	background: transparent;
+	color: var(--wpbb-ink);
+}
+
+.wpbb-social.is-style-outline .wpbb-social__link:hover {
+	border-color: var(--wpbb-ink);
+}
+
+/* Plain: icons only, no badge. */
+.wpbb-social.is-style-plain .wpbb-social__link {
+	min-width: 0;
+	height: auto;
+	padding: 4px;
+	background: transparent;
+	color: var(--wpbb-ink);
+}
+
+.wpbb-social.is-style-plain.has-labels .wpbb-social__link {
+	padding: 4px;
+}
+
+.wpbb-social.is-style-plain .wpbb-social__link:hover {
+	color: var(--wpbb-brand-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wpbb-social__link,
+	.wpbb-social__link:hover {
+		transform: none;
+		transition: none;
+	}
+}

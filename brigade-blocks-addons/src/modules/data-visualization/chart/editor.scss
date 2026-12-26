@@ -1,0 +1,120 @@
+// Chart — editor: preview, "Edit data" button and the data modal.
+
+.wpbb-chart-editor {
+	position: relative;
+
+	.wpbb-chart-editor__edit {
+		position: absolute;
+		top: 0;
+		right: 0;
+		opacity: 0;
+		transition: opacity 150ms;
+	}
+
+	&:hover .wpbb-chart-editor__edit,
+	&.is-selected .wpbb-chart-editor__edit,
+	.wpbb-chart-editor__edit:focus {
+		opacity: 1;
+	}
+}
+
+.wpbb-chart-editor__affixes {
+	display: flex;
+	gap: 12px;
+	margin-bottom: 16px;
+
+	> * {
+		flex: 1;
+	}
+}
+
+.wpbb-chart-data {
+
+	.wpbb-chart-data__scroll {
+		overflow: auto;
+		max-height: 55vh;
+		border: 1px solid #e0e0e0;
+		border-radius: 4px;
+	}
+
+	.wpbb-chart-data__table {
+		width: 100%;
+		border-collapse: collapse;
+
+		th,
+		td {
+			padding: 4px;
+			border-bottom: 1px solid #f0f0f0;
+			font-weight: 400;
+			text-align: left;
+			vertical-align: middle;
+		}
+
+		thead th {
+			position: sticky;
+			top: 0;
+			z-index: 1;
+			background: #f6f7f7;
+			font-size: 12px;
+			font-weight: 600;
+		}
+
+		input[type="text"],
+		input[type="number"] {
+			box-sizing: border-box;
+			width: 100%;
+			min-width: 90px;
+			min-height: 32px;
+			padding: 4px 8px;
+			border: 1px solid #ddd;
+			border-radius: 2px;
+		}
+	}
+
+	.wpbb-chart-data__series {
+		display: flex;
+		align-items: center;
+		gap: 4px;
+
+		input[type="color"] {
+			flex: 0 0 28px;
+			width: 28px;
+			height: 28px;
+			padding: 0;
+			border: 1px solid #ddd;
+			border-radius: 4px;
+			background: none;
+			cursor: pointer;
+
+			&.is-auto {
+				opacity: 0.5;
+			}
+		}
+	}
+
+	.wpbb-chart-data__actions,
+	.wpbb-chart-data__footer {
+		display: flex;
+		gap: 8px;
+		margin-top: 12px;
+	}
+
+	.wpbb-chart-data__footer {
+		justify-content: flex-end;
+		margin-top: 20px;
+	}
+
+	.wpbb-chart-data__paste {
+		margin-top: 16px;
+
+		summary {
+			margin-bottom: 8px;
+			font-weight: 600;
+			cursor: pointer;
+		}
+
+		.components-button {
+			margin-top: 8px;
+		}
+	}
+}

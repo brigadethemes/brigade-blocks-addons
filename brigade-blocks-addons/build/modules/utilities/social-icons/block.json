@@ -1,0 +1,138 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/social-icons",
+  "version": "1.0.0",
+  "title": "Social Icons",
+  "category": "brigade-blocks-addons",
+  "description": "Links to your social profiles as icons: 28 networks, brand colours or your own style, with optional names.",
+  "keywords": [
+    "brigade",
+    "social",
+    "icons",
+    "facebook",
+    "instagram",
+    "linkedin",
+    "follow",
+    "profiles"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "items": {
+      "type": "array",
+      "default": [
+        {
+          "service": "facebook",
+          "url": "",
+          "label": ""
+        },
+        {
+          "service": "x",
+          "url": "",
+          "label": ""
+        },
+        {
+          "service": "instagram",
+          "url": "",
+          "label": ""
+        },
+        {
+          "service": "linkedin",
+          "url": "",
+          "label": ""
+        }
+      ],
+      "items": {
+        "type": "object"
+      }
+    },
+    "iconStyle": {
+      "type": "string",
+      "enum": [
+        "brand",
+        "dark",
+        "tint",
+        "outline",
+        "plain"
+      ],
+      "default": "brand"
+    },
+    "shape": {
+      "type": "string",
+      "enum": [
+        "circle",
+        "rounded",
+        "square"
+      ],
+      "default": "circle"
+    },
+    "size": {
+      "type": "integer",
+      "default": 18
+    },
+    "gap": {
+      "type": "integer",
+      "default": 10
+    },
+    "showLabels": {
+      "type": "boolean",
+      "default": false
+    },
+    "newTab": {
+      "type": "boolean",
+      "default": true
+    },
+    "justify": {
+      "type": "string",
+      "enum": [
+        "left",
+        "center",
+        "right"
+      ],
+      "default": "left"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "link": {
+          "label": "Icons",
+          "selector": ".wpbb-social__link",
+          "groups": [
+            "@control"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ],
+          "default": true
+        },
+        "label": {
+          "label": "Names",
+          "selector": ".wpbb-social__label",
+          "groups": [
+            "@text"
+          ]
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "wpbb-social",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

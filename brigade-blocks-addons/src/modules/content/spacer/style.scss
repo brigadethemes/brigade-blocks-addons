@@ -1,0 +1,20 @@
+// Spacer — each breakpoint falls back to the next larger one.
+.wpbb-spacer {
+	height: var(--wpbb-spacer, 48px);
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+@media (max-width: 1023px) {
+
+	.wpbb-spacer {
+		height: var(--wpbb-spacer-tablet, var(--wpbb-spacer, 48px));
+	}
+}
+
+@media (max-width: 599px) {
+
+	.wpbb-spacer {
+		height: var(--wpbb-spacer-mobile, var(--wpbb-spacer-tablet, var(--wpbb-spacer, 48px)));
+	}
+}

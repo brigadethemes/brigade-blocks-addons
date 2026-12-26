@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/process-step",
+	"version": "1.0.0",
+	"title": "Process Step",
+	"category": "brigade-blocks-addons",
+	"parent": [ "wpbb/process-steps" ],
+	"description": "One step: marker, title and short description.",
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"icon": { "type": "string", "default": "star" },
+		"title": { "type": "string", "default": "" },
+		"text": { "type": "string", "default": "" }
+	},
+	"usesContext": [ "wpbb/stepsMarker" ],
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}

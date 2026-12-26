@@ -1,0 +1,201 @@
+// Slider — slides you design yourself. The row is a native scroll-snap
+// track that swipes without JavaScript; assets/js/carousel.js adds arrows,
+// dots, autoplay and the fade effect. Slide blocks get their backgrounds
+// and overlays from the style engine.
+
+.wpbb-slider {
+	--wpbb-per-view: 1;
+	--wpbb-per-view-t: var(--wpbb-per-view);
+	--wpbb-per-view-m: 1;
+	--wpbb-slider-gap: 24px;
+	--wpbb-slider-min-height: 0px; /* stylelint-disable-line length-zero-no-unit */
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: var(--wpbb-space-md);
+}
+
+.wpbb-slider__track {
+	--wpbb-slider-view: var(--wpbb-per-view);
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: calc((100% - (var(--wpbb-slider-view) - 1) * var(--wpbb-slider-gap)) / var(--wpbb-slider-view));
+	gap: var(--wpbb-slider-gap);
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+	scroll-behavior: smooth;
+	scrollbar-width: none;
+
+	&::-webkit-scrollbar {
+		display: none;
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--wpbb-focus);
+		outline-offset: 2px;
+	}
+
+	@media (max-width: 1023px) {
+		--wpbb-slider-view: var(--wpbb-per-view-t);
+	}
+
+	@media (max-width: 599px) {
+		--wpbb-slider-view: var(--wpbb-per-view-m);
+	}
+}
+
+// ---------------------------------------------------------------- Slide
+
+.wpbb-slide {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: var(--wpbb-space-md);
+	box-sizing: border-box;
+	min-width: 0;
+	min-height: var(--wpbb-slider-min-height);
+	overflow: hidden;
+	padding: var(--wpbb-space-2xl) var(--wpbb-space-xl);
+	border-radius: var(--wpbb-radius);
+	background-color: var(--wpbb-surface-tint);
+	scroll-snap-align: start;
+
+	> * {
+		margin-top: 0;
+		margin-bottom: 0;
+	}
+
+	&.is-valign-top {
+		justify-content: flex-start;
+	}
+
+	&.is-valign-bottom {
+		justify-content: flex-end;
+	}
+
+	@media (max-width: 599px) {
+		min-height: var(--wpbb-slider-min-height-m, var(--wpbb-slider-min-height));
+		padding: var(--wpbb-space-xl) var(--wpbb-space-lg);
+	}
+}
+
+// ---------------------------------------------------------------- Fade
+
+.wpbb-slider.is-effect-fade .wpbb-slider__track {
+	grid-auto-flow: row;
+	grid-template-columns: 100%;
+	overflow: hidden;
+	scroll-snap-type: none;
+
+	> .wpbb-slide {
+		grid-area: 1 / 1;
+		opacity: 0;
+		visibility: hidden;
+		transition: opacity 600ms var(--wpbb-ease), visibility 600ms var(--wpbb-ease);
+	}
+
+	> .wpbb-slide.is-active {
+		opacity: 1;
+		visibility: visible;
+	}
+}
+
+// Before the script runs (or without JavaScript): show the first slide.
+.wpbb-slider.is-effect-fade:not([data-wpbb-ready])
+.wpbb-slider__track > .wpbb-slide:first-child {
+	opacity: 1;
+	visibility: visible;
+}
+
+// ------------------------------------------------- Controls on the slides
+
+.wpbb-slider.is-controls-overlay {
+
+	> .wpbb-carousel__controls:not([hidden]) {
+		position: absolute;
+		inset: 0;
+		display: block;
+		pointer-events: none;
+	}
+
+	.wpbb-carousel__arrows {
+		position: absolute;
+		top: 50%;
+		right: var(--wpbb-space-md);
+		left: var(--wpbb-space-md);
+		justify-content: space-between;
+		margin: 0;
+		transform: translateY(-50%);
+	}
+
+	.wpbb-carousel__dots {
+		position: absolute;
+		bottom: var(--wpbb-space-md);
+		left: 50%;
+		justify-content: center;
+		transform: translateX(-50%);
+	}
+
+	.wpbb-carousel__pause {
+		position: absolute;
+		top: var(--wpbb-space-md);
+		right: var(--wpbb-space-md);
+	}
+
+	.wpbb-carousel__arrow,
+	.wpbb-carousel__pause,
+	.wpbb-carousel__dot {
+		pointer-events: auto;
+	}
+
+	.wpbb-carousel__arrow,
+	.wpbb-carousel__pause {
+		box-shadow: 0 2px 8px rgba(35, 36, 57, 0.18);
+	}
+
+	.wpbb-carousel__dot:not([aria-current="true"]) {
+		background: rgba(255, 255, 255, 0.75);
+		box-shadow: 0 0 0 1px rgba(35, 36, 57, 0.25);
+	}
+
+	@media (max-width: 599px) {
+
+		.wpbb-carousel__arrows {
+			display: none;
+		}
+	}
+
+	// Keep content clear of the arrows (hidden on phones). One slide: pad the
+	// slide, so a background still fills edge to edge. Several: narrow the
+	// row so the arrows sit beside it.
+	@media (min-width: 600px) {
+
+		&.is-single .wpbb-slide {
+			padding-right: 88px;
+			padding-left: 88px;
+		}
+
+		&:not(.is-single) > .wpbb-slider__track {
+			margin-right: 56px;
+			margin-left: 56px;
+		}
+
+		&:not(.is-single) .wpbb-carousel__arrows {
+			right: 6px;
+			left: 6px;
+		}
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wpbb-slider__track {
+		scroll-behavior: auto;
+	}
+
+	.wpbb-slider.is-effect-fade .wpbb-slider__track > .wpbb-slide {
+		transition: none;
+	}
+}

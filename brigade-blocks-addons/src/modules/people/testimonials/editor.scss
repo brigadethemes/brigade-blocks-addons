@@ -1,0 +1,33 @@
+// Editor only.
+.wpbb-testimonials__photo-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+
+	img {
+		width: 40px;
+		height: 40px;
+		border-radius: 50%;
+		object-fit: cover;
+	}
+}
+
+// RichText renders the quote as a <p> directly in the figure.
+.wpbb-testimonial p.wpbb-testimonial__quote {
+	flex: 1;
+	margin: 0;
+	color: var(--wpbb-ink);
+	font-size: var(--wpbb-paragraph-lg);
+	line-height: 1.6;
+}
+
+.wpbb-testimonial__stars > span {
+	display: inline-flex;
+}
+
+.wpbb-testimonials__note {
+	margin: 0;
+	color: var(--wpbb-body-text);
+	font-size: 12px;
+}

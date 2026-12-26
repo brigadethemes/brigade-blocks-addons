@@ -1,0 +1,84 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/progress-chart",
+	"version": "1.0.0",
+	"title": "Progress Chart",
+	"category": "brigade-blocks-addons",
+	"description": "One or more progress rings or half-circle gauges with the value in the middle.",
+	"keywords": [ "brigade", "progress", "circle", "ring", "gauge", "radial", "percentage", "skills", "meter", "chart" ],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{ "label": "Design", "value": 85, "max": 100, "color": "" },
+				{ "label": "Development", "value": 72, "max": 100, "color": "" },
+				{ "label": "Strategy", "value": 64, "max": 100, "color": "" }
+			],
+			"items": { "type": "object" }
+		},
+		"shape": {
+			"type": "string",
+			"enum": [ "ring", "semicircle" ],
+			"default": "ring"
+		},
+		"size": {
+			"type": "integer",
+			"default": 160
+		},
+		"thickness": {
+			"type": "integer",
+			"default": 10
+		},
+		"display": {
+			"type": "string",
+			"enum": [ "percent", "value" ],
+			"default": "percent"
+		},
+		"valuePrefix": {
+			"type": "string",
+			"default": ""
+		},
+		"valueSuffix": {
+			"type": "string",
+			"default": ""
+		},
+		"roundCaps": {
+			"type": "boolean",
+			"default": true
+		},
+		"animate": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [ "wide", "full" ],
+		"wpbbStyle": {
+			"root": {
+				"groups": [ "@container" ]
+			},
+			"elements": {
+				"value": {
+					"label": "Value",
+					"selector": ".wpbb-progress-chart__value",
+					"groups": [ "@text" ],
+					"default": true
+				},
+				"label": {
+					"label": "Label",
+					"selector": ".wpbb-progress-chart__label",
+					"groups": [ "@text" ]
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "wpbb-editor",
+	"style": [ "wpbb-tokens", "file:./style-index.css" ],
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

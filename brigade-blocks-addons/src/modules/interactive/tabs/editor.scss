@@ -1,0 +1,23 @@
+.wpbb-tabs__tab .block-editor-rich-text__editable {
+	cursor: text;
+}
+
+.wpbb-tabs__add.components-button {
+	flex-shrink: 0;
+	align-self: center;
+	color: #6d7174;
+}
+
+.wpbb-tabs__select-panel.components-button {
+	align-self: flex-start;
+	font-size: 12px;
+}
+
+// Vertical tabs: keep the helper link out of the two-column row.
+.wpbb-tabs.is-vertical {
+	flex-wrap: wrap;
+
+	> .wpbb-tabs__select-panel {
+		flex-basis: 100%;
+	}
+}

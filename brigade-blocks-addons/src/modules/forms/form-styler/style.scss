@@ -1,0 +1,158 @@
+// Form Styler — Dinox look for Contact Form 7 and WPForms markup.
+@use "../../../shared/forms";
+
+$wpbb-cf7-fields: ".wpcf7-text, .wpcf7-email, .wpcf7-url, .wpcf7-tel, .wpcf7-number, .wpcf7-date, .wpcf7-textarea, .wpcf7-select";
+$wpbb-wpforms-fields: "input:not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=hidden]), textarea, select";
+
+.wpbb-form-styler {
+	font-family: var(--wpbb-font-family);
+	color: var(--wpbb-ink);
+
+	@include forms.field-variants;
+
+	.wpbb-form-styler__empty {
+		margin: 0;
+		padding: var(--wpbb-space-lg);
+		border: 1px dashed var(--wpbb-border);
+		border-radius: var(--wpbb-radius);
+		color: var(--wpbb-body-text);
+	}
+}
+
+// -------------------------------------------------------- Contact Form 7
+
+.wpbb-form-styler .wpcf7 {
+
+	form {
+		display: flex;
+		flex-direction: column;
+		gap: var(--wpbb-space-md);
+
+		> p {
+			margin: 0;
+		}
+	}
+
+	label {
+
+		@include forms.label;
+	}
+
+	.wpcf7-form-control-wrap {
+		display: block;
+		margin-top: 6px;
+	}
+
+	:is(#{$wpbb-cf7-fields}) {
+
+		@include forms.field;
+	}
+
+	.wpcf7-textarea {
+		min-height: 140px;
+		resize: vertical;
+	}
+
+	.wpcf7-list-item {
+		margin: 0 16px 0 0;
+		font-weight: var(--wpbb-weight-regular);
+	}
+
+	input[type="checkbox"],
+	input[type="radio"] {
+		accent-color: var(--wpbb-ink);
+	}
+
+	.wpcf7-submit {
+
+		@include forms.button;
+	}
+
+	.wpcf7-spinner {
+		margin: 0 12px;
+		vertical-align: middle;
+	}
+
+	.wpcf7-not-valid-tip {
+		margin-top: 6px;
+		font-size: var(--wpbb-small);
+		color: #b32d2e;
+	}
+
+	.wpcf7-response-output {
+
+		@include forms.notice;
+		border: 1px solid var(--wpbb-border);
+	}
+
+	form.invalid .wpcf7-response-output,
+	form.unaccepted .wpcf7-response-output,
+	form.failed .wpcf7-response-output {
+		border-color: color-mix(in srgb, #d63638 35%, transparent);
+		background: color-mix(in srgb, #d63638 8%, var(--wpbb-surface));
+		color: #8a1f21;
+	}
+
+	form.sent .wpcf7-response-output {
+		border-color: color-mix(in srgb, #1a7f37 35%, transparent);
+		background: color-mix(in srgb, #1a7f37 8%, var(--wpbb-surface));
+		color: #14532d;
+	}
+}
+
+// ---------------------------------------------------------------- WPForms
+// Its "modern" markup reads CSS variables; the direct rules cover the
+// classic markup.
+
+.wpbb-form-styler .wpforms-container {
+	--wpforms-field-border-radius: var(--wpbb-radius);
+	--wpforms-field-border-color: var(--wpbb-border);
+	--wpforms-field-text-color: var(--wpbb-ink);
+	--wpforms-field-size-input-height: 48px;
+	--wpforms-label-color: var(--wpbb-ink);
+	--wpforms-label-sublabel-color: var(--wpbb-body-text);
+	--wpforms-button-background-color: var(--wpbb-ink);
+	--wpforms-button-text-color: var(--wpbb-surface);
+	--wpforms-button-border-radius: var(--wpbb-radius);
+	--wpforms-button-size-height: 48px;
+	--wpforms-button-size-font-size: var(--wpbb-body);
+	margin: 0;
+	font-family: inherit;
+
+	.wpforms-field-label {
+
+		@include forms.label;
+	}
+
+	.wpforms-field :is(#{$wpbb-wpforms-fields}) {
+
+		@include forms.field;
+	}
+
+	.wpforms-field textarea {
+		min-height: 140px;
+	}
+
+	.wpforms-submit {
+
+		@include forms.button;
+	}
+
+	label.wpforms-error,
+	em.wpforms-error {
+		font-size: var(--wpbb-small);
+		color: #b32d2e;
+	}
+
+	.wpforms-confirmation-container-full {
+
+		@include forms.notice;
+		border: 1px solid color-mix(in srgb, #1a7f37 35%, transparent);
+		background: color-mix(in srgb, #1a7f37 8%, var(--wpbb-surface));
+		color: #14532d;
+	}
+}
+
+.wpbb-form-styler.has-full-width-button :is(.wpcf7-submit, .wpforms-submit) {
+	width: 100%;
+}

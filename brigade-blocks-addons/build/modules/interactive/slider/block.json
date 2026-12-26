@@ -1,0 +1,146 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/slider",
+  "version": "1.0.0",
+  "title": "Slider",
+  "category": "brigade-blocks-addons",
+  "description": "A slider you design yourself: every slide holds any blocks, with its own background image, colour and overlay. Slide or fade, one or several slides at a time, arrows, dots and autoplay.",
+  "keywords": [
+    "brigade",
+    "slider",
+    "slideshow",
+    "carousel",
+    "hero",
+    "banner",
+    "testimonials",
+    "slides",
+    "fade"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "effect": {
+      "type": "string",
+      "enum": [
+        "slide",
+        "fade"
+      ],
+      "default": "slide"
+    },
+    "perView": {
+      "type": "integer",
+      "default": 1
+    },
+    "perViewTablet": {
+      "type": "integer",
+      "default": 1
+    },
+    "perViewMobile": {
+      "type": "integer",
+      "default": 1
+    },
+    "gap": {
+      "type": "integer",
+      "default": 24
+    },
+    "minHeight": {
+      "type": "integer",
+      "default": 420
+    },
+    "minHeightMobile": {
+      "type": "integer",
+      "default": 0
+    },
+    "controls": {
+      "type": "string",
+      "enum": [
+        "overlay",
+        "below"
+      ],
+      "default": "overlay"
+    },
+    "label": {
+      "type": "string",
+      "default": ""
+    },
+    "showArrows": {
+      "type": "boolean",
+      "default": true
+    },
+    "showDots": {
+      "type": "boolean",
+      "default": true
+    },
+    "loop": {
+      "type": "boolean",
+      "default": true
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": false
+    },
+    "autoplayDelay": {
+      "type": "integer",
+      "default": 5000
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "slide": {
+          "label": "All slides",
+          "selector": ".wpbb-slide",
+          "groups": [
+            "@box",
+            "@text"
+          ]
+        },
+        "arrow": {
+          "label": "Arrows",
+          "selector": ".wpbb-carousel__arrow",
+          "groups": [
+            "@control"
+          ],
+          "states": {
+            "hover": ":hover",
+            "focus": ":focus-visible"
+          }
+        },
+        "dot": {
+          "label": "Dots",
+          "selector": ".wpbb-carousel__dot",
+          "groups": [
+            "background",
+            "dimensions",
+            "radius"
+          ],
+          "states": {
+            "active": "[aria-current=\"true\"]"
+          }
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "wpbb-carousel",
+    "file:./style-index.css"
+  ],
+  "render": "file:./render.php"
+}

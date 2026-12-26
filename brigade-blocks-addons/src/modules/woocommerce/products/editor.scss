@@ -1,0 +1,17 @@
+// Products — editor: the preview is server-rendered inside <Disabled>; carousel
+// controls need the front-end script, so the row scrolls without them.
+.wpbb-products-editor {
+
+	.components-disabled {
+		pointer-events: none;
+	}
+
+	.wpbb-carousel__controls {
+		display: none;
+	}
+
+	.components-placeholder {
+		min-height: 180px;
+		border-radius: 6px;
+	}
+}

@@ -1,0 +1,111 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpbb/tabs",
+	"version": "1.0.0",
+	"title": "Tabs",
+	"category": "brigade-blocks-addons",
+	"description": "Accessible tabs — underline, pills or boxed, horizontal or vertical — with keyboard navigation and deep links.",
+	"keywords": [
+		"brigade",
+		"tabs",
+		"advanced tabs",
+		"switcher",
+		"panels"
+	],
+	"textdomain": "brigade-blocks-addons",
+	"attributes": {
+		"variant": {
+			"type": "string",
+			"enum": [
+				"underline",
+				"pills",
+				"boxed"
+			],
+			"default": "underline"
+		},
+		"orientation": {
+			"type": "string",
+			"enum": [
+				"horizontal",
+				"vertical"
+			],
+			"default": "horizontal"
+		},
+		"justify": {
+			"type": "string",
+			"enum": [
+				"left",
+				"center",
+				"stretch"
+			],
+			"default": "left"
+		},
+		"defaultTab": {
+			"type": "integer",
+			"default": 0
+		}
+	},
+	"providesContext": {
+		"wpbb/tabsDefault": "defaultTab"
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [
+			"wide"
+		],
+		"wpbbStyle": {
+			"root": {
+				"groups": [
+					"@container"
+				]
+			},
+			"elements": {
+				"tab": {
+					"label": "Tab",
+					"selector": ".wpbb-tabs__tab",
+					"groups": [
+						"@control"
+					],
+					"states": {
+						"hover": ":hover",
+						"focus": ":focus-visible",
+						"active": ".is-active"
+					},
+					"default": true
+				},
+				"list": {
+					"label": "Tab bar",
+					"selector": ".wpbb-tabs__list",
+					"groups": [
+						"background",
+						"border",
+						"radius",
+						"padding",
+						"margin"
+					]
+				},
+				"panel": {
+					"label": "Panel",
+					"selector": ".wpbb-tabs__panel",
+					"groups": [
+						"@box",
+						"@text"
+					]
+				}
+			}
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"wpbb-editor",
+		"file:./index.css"
+	],
+	"style": [
+		"wpbb-tokens",
+		"file:./style-index.css"
+	],
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,14 @@
+// Editor only: networks still waiting for a link are dimmed
+// (they are not shown on the site).
+.wpbb-social__item.is-empty {
+	opacity: 0.4;
+}
+
+.wpbb-social-icons__empty {
+	margin: 0;
+	padding: var(--wpbb-space-md);
+	border: 1px dashed var(--wpbb-border);
+	border-radius: var(--wpbb-radius);
+	color: var(--wpbb-body-text);
+	font-size: var(--wpbb-small);
+}

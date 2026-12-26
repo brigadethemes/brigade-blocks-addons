@@ -1,0 +1,109 @@
+/**
+ * Brigade Blocks — shared carousel controls (Posts, Gallery, Video Gallery).
+ * Markup comes from wpbb_carousel_controls(); behaviour from assets/js/carousel.js.
+ */
+
+.wpbb-carousel__controls {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--wpbb-space-md);
+}
+
+.wpbb-carousel__controls[hidden] {
+	display: none;
+}
+
+.wpbb-carousel__dots {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.wpbb-carousel__dot {
+	width: 10px;
+	height: 10px;
+	padding: 0;
+	border: 0;
+	border-radius: var(--wpbb-radius-round);
+	background: var(--wpbb-border);
+	cursor: pointer;
+	transition: all var(--wpbb-duration) var(--wpbb-ease);
+}
+
+.wpbb-carousel__dot[aria-current="true"] {
+	width: 28px;
+	background: var(--wpbb-brand);
+}
+
+.wpbb-carousel__dot:focus-visible {
+	outline: 2px solid var(--wpbb-focus);
+	outline-offset: 2px;
+}
+
+.wpbb-carousel__arrows {
+	display: flex;
+	gap: var(--wpbb-space-sm);
+	margin-left: auto;
+}
+
+.wpbb-carousel__arrow,
+.wpbb-carousel__pause {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	padding: 0;
+	border: 1px solid var(--wpbb-border);
+	border-radius: var(--wpbb-radius-round);
+	background: var(--wpbb-surface);
+	color: var(--wpbb-ink);
+	cursor: pointer;
+	transition: all var(--wpbb-duration) var(--wpbb-ease);
+}
+
+.wpbb-carousel__arrow:disabled,
+.wpbb-carousel__pause:disabled {
+	opacity: 0.35;
+	cursor: default;
+}
+
+.wpbb-carousel__arrow:focus-visible,
+.wpbb-carousel__pause:focus-visible {
+	outline: 2px solid var(--wpbb-focus);
+	outline-offset: 2px;
+}
+
+.wpbb-carousel__arrow:hover:not(:disabled),
+.wpbb-carousel__pause:hover:not(:disabled) {
+	border-color: var(--wpbb-brand);
+	background: var(--wpbb-brand);
+	color: var(--wpbb-ink);
+}
+
+/* Pause / play glyph drawn in CSS. */
+.wpbb-carousel__pause::before,
+.wpbb-carousel__pause::after {
+	content: "";
+	width: 3px;
+	height: 12px;
+	margin: 0 2px;
+	border-radius: 1px;
+	background: currentcolor;
+}
+
+.wpbb-carousel__pause.is-paused::before {
+	width: 0;
+	height: 0;
+	margin: 0 0 0 3px;
+	border-top: 7px solid transparent;
+	border-bottom: 7px solid transparent;
+	border-left: 11px solid currentcolor;
+	border-radius: 0;
+	background: none;
+}
+
+.wpbb-carousel__pause.is-paused::after {
+	display: none;
+}

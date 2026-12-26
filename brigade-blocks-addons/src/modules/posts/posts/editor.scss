@@ -1,0 +1,20 @@
+// Editor: the preview is server-rendered inside <Disabled>; carousel controls
+// need the
+// front-end script, so show the scrolling row without them.
+.wpbb-posts-editor {
+
+	.components-disabled {
+		pointer-events: none;
+	}
+
+	.wpbb-carousel__controls,
+	.wpbb-posts__more {
+		display: none;
+	}
+
+	// ServerSideRender's own placeholder while loading.
+	.components-placeholder {
+		min-height: 180px;
+		border-radius: 6px;
+	}
+}

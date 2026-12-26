@@ -1,0 +1,184 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wpbb/video-gallery",
+  "version": "1.0.0",
+  "title": "Video Gallery",
+  "category": "brigade-blocks-addons",
+  "description": "YouTube, Vimeo or self-hosted videos in a grid or carousel. Videos open in a lightbox or play in place, and load only when clicked.",
+  "keywords": [
+    "brigade",
+    "video gallery",
+    "videos",
+    "youtube",
+    "vimeo",
+    "playlist",
+    "lightbox"
+  ],
+  "textdomain": "brigade-blocks-addons",
+  "attributes": {
+    "videos": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "object"
+      }
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "grid",
+        "carousel"
+      ],
+      "default": "grid"
+    },
+    "columns": {
+      "type": "integer",
+      "default": 3
+    },
+    "columnsTablet": {
+      "type": "integer",
+      "default": 2
+    },
+    "columnsMobile": {
+      "type": "integer",
+      "default": 1
+    },
+    "gap": {
+      "type": "integer",
+      "default": 24
+    },
+    "aspectRatio": {
+      "type": "string",
+      "enum": [
+        "16/9",
+        "4/3",
+        "1/1",
+        "9/16"
+      ],
+      "default": "16/9"
+    },
+    "playIn": {
+      "type": "string",
+      "enum": [
+        "lightbox",
+        "inline"
+      ],
+      "default": "lightbox"
+    },
+    "showTitles": {
+      "type": "boolean",
+      "default": true
+    },
+    "showArrows": {
+      "type": "boolean",
+      "default": true
+    },
+    "showDots": {
+      "type": "boolean",
+      "default": true
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": false
+    },
+    "autoplayDelay": {
+      "type": "integer",
+      "default": 5000
+    },
+    "loop": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "wpbbStyle": {
+      "root": {
+        "groups": [
+          "@container"
+        ]
+      },
+      "elements": {
+        "media": {
+          "label": "Video thumbnail",
+          "selector": ".wpbb-vgallery__media",
+          "groups": [
+            "radius",
+            "border",
+            "shadow"
+          ],
+          "states": {
+            "hover": ".wpbb-vgallery__item:hover &"
+          },
+          "default": true
+        },
+        "play": {
+          "label": "Play button",
+          "selector": ".wpbb-vgallery__play",
+          "groups": [
+            "color",
+            "background",
+            "dimensions",
+            "radius",
+            "shadow"
+          ],
+          "states": {
+            "hover": ".wpbb-vgallery__item:hover &"
+          }
+        },
+        "title": {
+          "label": "Title",
+          "selector": ".wpbb-vgallery__title",
+          "groups": [
+            "@text"
+          ]
+        },
+        "arrows": {
+          "label": "Carousel arrows",
+          "selector": ".wpbb-carousel__arrow",
+          "groups": [
+            "color",
+            "background",
+            "border",
+            "radius",
+            "dimensions",
+            "shadow"
+          ],
+          "states": [
+            "hover",
+            "focus"
+          ]
+        },
+        "dots": {
+          "label": "Carousel dots",
+          "selector": ".wpbb-carousel__dot",
+          "groups": [
+            "background",
+            "dimensions",
+            "radius"
+          ],
+          "states": {
+            "active": "[aria-current=\"true\"]"
+          }
+        }
+      }
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "wpbb-editor",
+    "file:./index.css"
+  ],
+  "style": [
+    "wpbb-tokens",
+    "file:./style-index.css"
+  ],
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

@@ -1,0 +1,160 @@
+// Store Page — Dinox polish for WooCommerce's classic cart, checkout
+// and account markup. Scoped to the block so the rest of the store keeps
+// the theme's styling.
+
+.wpbb-store-page {
+	font-family: var(--wpbb-font-family);
+	color: var(--wpbb-ink);
+
+	h2,
+	h3 {
+		font-family: inherit;
+		font-weight: var(--wpbb-weight-bold);
+	}
+
+	.button,
+	button[type="submit"] {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 44px;
+		padding: 0 22px;
+		border: 1px solid var(--wpbb-ink);
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface);
+		font-family: inherit;
+		font-size: var(--wpbb-small);
+		font-weight: var(--wpbb-weight-semibold);
+		line-height: 1.2;
+		text-decoration: none;
+		color: var(--wpbb-ink);
+		cursor: pointer;
+		transition: all var(--wpbb-duration) var(--wpbb-ease);
+
+		&:hover {
+			border-color: var(--wpbb-brand);
+			background: var(--wpbb-brand);
+			color: var(--wpbb-ink);
+		}
+
+		&:focus-visible {
+			outline: 2px solid var(--wpbb-focus);
+			outline-offset: 2px;
+		}
+
+		&:disabled,
+		&.disabled {
+			opacity: 0.5;
+			cursor: not-allowed;
+		}
+	}
+
+	// Primary actions.
+	.checkout-button,
+	[name="woocommerce_checkout_place_order"],
+	.woocommerce-form-login__submit,
+	.woocommerce-form-register__submit {
+		border-color: var(--wpbb-ink);
+		background: var(--wpbb-ink);
+		color: var(--wpbb-surface);
+	}
+
+	.checkout-button,
+	[name="woocommerce_checkout_place_order"] {
+		width: 100%;
+		min-height: 52px;
+		font-size: var(--wpbb-body);
+	}
+
+	.input-text,
+	select,
+	textarea {
+		box-sizing: border-box;
+		min-height: 44px;
+		padding: 8px 14px;
+		border: 1px solid var(--wpbb-border);
+		border-radius: var(--wpbb-radius);
+		background: var(--wpbb-surface);
+		font-family: inherit;
+		font-size: var(--wpbb-body);
+		color: var(--wpbb-ink);
+
+		&:focus {
+			border-color: var(--wpbb-ink);
+			outline: 2px solid var(--wpbb-focus);
+			outline-offset: 1px;
+		}
+	}
+
+	label {
+		font-size: var(--wpbb-small);
+		font-weight: var(--wpbb-weight-semibold);
+	}
+
+	table.shop_table {
+		width: 100%;
+		border: 1px solid var(--wpbb-border);
+		border-radius: var(--wpbb-radius);
+		border-collapse: separate;
+		border-spacing: 0;
+		overflow: hidden;
+
+		th,
+		td {
+			padding: 14px 16px;
+			border: 0;
+			border-top: 1px solid var(--wpbb-border);
+			text-align: left;
+			vertical-align: middle;
+		}
+
+		thead th {
+			border-top: 0;
+			background: var(--wpbb-surface-tint);
+			font-size: var(--wpbb-small);
+			font-weight: var(--wpbb-weight-semibold);
+		}
+
+		img {
+			width: 64px;
+			height: auto;
+			border-radius: calc(var(--wpbb-radius) - 2px);
+		}
+
+		a {
+			color: var(--wpbb-ink);
+		}
+	}
+
+	// My Account navigation.
+	.woocommerce-MyAccount-navigation ul {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+
+		a {
+			display: block;
+			padding: 10px 14px;
+			border-radius: var(--wpbb-radius);
+			font-weight: var(--wpbb-weight-semibold);
+			text-decoration: none;
+			color: var(--wpbb-body-text);
+
+			&:hover {
+				background: var(--wpbb-surface-tint);
+				color: var(--wpbb-ink);
+			}
+		}
+
+		.is-active a {
+			background: var(--wpbb-surface-tint);
+			color: var(--wpbb-ink);
+		}
+	}
+
+	.woocommerce-message,
+	.woocommerce-info,
+	.woocommerce-error {
+		border-radius: var(--wpbb-radius);
+	}
+}
